@@ -3,5 +3,5 @@
 .hero_text_bg{padding: 1rem;}
 .genetix-hero__inline-image{display:inline-block;width:auto;height:var(--gx-inline-image-scale,1em);margin-inline:.1em;vertical-align:-.08em;object-fit:contain}
 .genetix-hero__verification-heading {
-    margin-bottom: 0.5rem !important;
+    margin-bottom: 0.7rem !important;
 }
