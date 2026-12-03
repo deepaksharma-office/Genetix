@@ -124,6 +124,7 @@
         },
         "subheading": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "<p>GHK-Cu Skin & Scalp Matrix</p>",
             "inline_image_scale": 100,
