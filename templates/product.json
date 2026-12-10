@@ -9,44 +9,156 @@
  */
 {
   "sections": {
-    "genetix_featured_product_a79zr4": {
-      "type": "genetix-featured-product",
+      "genetix_custom_featured_product_FgaJFm": {
+      "type": "genetix-custom-featured-product",
       "blocks": {
-            "gallery": { "type": "_genetix-product-gallery", "static": true, "settings": { "label": "GHK-Cu SCALP MATRIX", "show_thumbnails": true }, "blocks": {} },
-            "eyebrow": { "type": "genetix-product-eyebrow", "settings": { "text": "THE DAILY ESSENTIAL" }, "blocks": {} },
-            "title": { "type": "genetix-product-title", "settings": {}, "blocks": {} },
-            "meta": { "type": "genetix-product-text", "settings": { "text": "<p>2 fl oz / 60 ml · Skin + Scalp</p>", "style": "meta" }, "blocks": {} },
-            "price": { "type": "genetix-product-price", "settings": { "currency_label": "USD" }, "blocks": {} },
-            "description": { "type": "genetix-product-description", "settings": {}, "blocks": {} },
-            "impact_ghk": { "type": "genetix-product-impact", "settings": { "value": "2%", "label": "GHK-Cu" }, "blocks": {} },
-            "impact_pal": { "type": "genetix-product-impact", "settings": { "value": "6%", "label": "PAL-150" }, "blocks": {} },
-            "impact_niacinamide": { "type": "genetix-product-impact", "settings": { "value": "3%", "label": "Niacinamide" }, "blocks": {} },
-            "impact_pdrn": { "type": "genetix-product-impact", "settings": { "value": "0.25%", "label": "PDRN+" }, "blocks": {} },
-            "variant": { "type": "genetix-product-variant-selector", "settings": { "label": "Choose an option" }, "blocks": {} },
-            "quantity": { "type": "genetix-product-quantity", "settings": {}, "blocks": {} },
-            "add": { "type": "genetix-product-add-button", "settings": { "label": "Add to bag", "show_price": true, "show_arrow": true, "background": "#153640", "color": "#ffffff" }, "blocks": {} },
-            "buy": { "type": "genetix-product-buy-button", "settings": { "label": "Buy", "show_arrow": true }, "blocks": {} },
-            "secure_checkout": { "type": "genetix-product-icon-text", "settings": { "icon": "shield", "text": "Secure checkout" }, "blocks": {} },
-            "insured_shipping": { "type": "genetix-product-icon-text", "settings": { "icon": "truck", "text": "Free insured U.S. shipping" }, "blocks": {} },
-            "details": { "type": "genetix-product-accordion", "settings": { "heading": "Formula & ingredients", "content": "<p>Add product details here.</p>" }, "blocks": {} },
-            "quality": { "type": "genetix-product-accordion", "settings": { "heading": "Quality & laboratory testing", "content": "<p>Add product details here.</p>" }, "blocks": {} },
-            "shipping": { "type": "genetix-product-accordion", "settings": { "heading": "Shipping & fulfillment", "content": "<p>Add product details here.</p>" }, "blocks": {} }
+        "eyebrow_hUXBfC": {
+          "type": "eyebrow",
+          "settings": {
+            "text": "THE DAILY ESSENTIAL",
+            "font_size": 12,
+            "color": ""
+          }
+        },
+        "brand_image_J3nxdh": {
+          "type": "brand_image",
+          "settings": {
+            "image": "shopify://shop_images/ef7a204eecad8294f92f65a9558141e230facf17.png",
+            "content_size": 180,
+            "alignment": "left"
+          }
+        },
+        "meta_CbieUK": {
+          "type": "meta",
+          "settings": {
+            "text": "<p>GHK-Cu Skin & Scalp Matrix</p>",
+            "font_size": 24,
+            "color": ""
+          }
+        },
+        "meta_yDfJiY": {
+          "type": "meta",
+          "settings": {
+            "text": "<p>2 fl oz / 59 ml · Skin + Scalp</p>",
+            "font_size": 14,
+            "color": ""
+          }
+        },
+        "price_3e4hCx": {
+          "type": "price",
+          "settings": {
+            "font_size": 24,
+            "color": ""
+          }
+        },
+        "description_FpCqpM": {
+          "type": "description",
+          "settings": {
+            "source": "product",
+            "custom_text": "<p>Describe the formula, ingredients, and benefits.</p>",
+            "inline_image": "shopify://shop_images/ef7a204eecad8294f92f65a9558141e230facf17_ede90196-8c3d-4c64-b69c-56fa53144c6f.png",
+            "image_size": 72,
+            "font_size": 14,
+            "color": ""
+          }
+        },
+        "impact_metrics_BiihLJ": {
+          "type": "impact_metrics",
+          "settings": {
+            "number_1": "2%",
+            "label_1": "GHK-Cu",
+            "number_2": "6%",
+            "label_2": "PAL-150",
+            "number_3": "3%",
+            "label_3": "Niacinamide",
+            "number_4": "0.5%",
+            "label_4": "PDRN+",
+            "number_5": "",
+            "label_5": "",
+            "number_6": "",
+            "label_6": "",
+            "number_size": 18,
+            "label_size": 12,
+            "color": ""
+          }
+        },
+        "icon_text_BMB7fj": {
+          "type": "icon_text",
+          "settings": {
+            "icon": "shield",
+            "text": "Secure checkout",
+            "icon_size": 18,
+            "text_size": 14,
+            "color": ""
+          }
+        },
+        "icon_text_gfmEGR": {
+          "type": "icon_text",
+          "settings": {
+            "icon": "truck",
+            "text": "Free insured U.S. shipping",
+            "icon_size": 18,
+            "text_size": 14,
+            "color": ""
+          }
+        },
+        "buy_button_mQCAqC": {
+          "type": "buy_button",
+          "settings": {}
+        },
+        "accordion_77DqHi": {
+          "type": "accordion",
+          "settings": {
+            "heading": "Formula & ingredients",
+            "content": "<p>Add product details here.</p>",
+            "font_size": 14,
+            "color": ""
+          }
+        },
+        "accordion_rLfxMj": {
+          "type": "accordion",
+          "settings": {
+            "heading": "Quality & clinical testing",
+            "content": "<p>Add product details here.</p>",
+            "font_size": 14,
+            "color": ""
+          }
+        },
+        "accordion_yCjeCU": {
+          "type": "accordion",
+          "settings": {
+            "heading": "Shipping & fulfillment",
+            "content": "<p>Add product details here.</p>",
+            "font_size": 14,
+            "color": ""
+          }
+        }
       },
-      "block_order": ["eyebrow", "title", "meta", "price", "description", "impact_ghk", "impact_pal", "impact_niacinamide", "impact_pdrn", "variant", "quantity", "add", "buy", "secure_checkout", "insured_shipping", "details", "quality", "shipping"],
-      "disabled": true,
-      "name": "GENETIX featured product",
+      "block_order": [
+        "eyebrow_hUXBfC",
+        "brand_image_J3nxdh",
+        "meta_CbieUK",
+        "meta_yDfJiY",
+        "price_3e4hCx",
+        "description_FpCqpM",
+        "impact_metrics_BiihLJ",
+        "icon_text_BMB7fj",
+        "icon_text_gfmEGR",
+        "buy_button_mQCAqC",
+        "accordion_77DqHi",
+        "accordion_rLfxMj",
+        "accordion_yCjeCU"
+      ],
+      "name": "Custom Featured",
       "settings": {
-        "product": "{{ product }}",
-        "gallery_position": "left",
-        "sticky_gallery": true,
-        "section_width": "page",
+        "product": "genetix-peptides",
+        "gallery_label": "SKIN + SCALP MATRIX",
+        "add_label": "Add to bag",
         "background": "#ffffff",
-        "media_background": "#eef8fb",
         "text_color": "#173c48",
-        "padding_top": 0,
-        "padding_bottom": 52,
-        "padding_top_mobile": 40,
-        "padding_bottom_mobile": 40
+        "media_background": "#eef6f9",
+        "padding_top": 48,
+        "padding_bottom": 48
       }
     },
     "main": {
@@ -360,6 +472,7 @@
       "block_order": [
         "disclosures_g9mWze"
       ],
+      "disabled": true,
       "settings": {
         "content_width": "content-center-aligned",
         "desktop_media_position": "left",
@@ -419,7 +532,7 @@
     }
   },
   "order": [
-    "genetix_featured_product_a79zr4",
+    "genetix_custom_featured_product_FgaJFm",
     "main",
     "179207146133fe3ad2"
   ]

@@ -1,0 +1,9 @@
+{% doc %}
+  Renders a section eyebrow, heading, and rich text with independent inline brand image controls.
+  @param {section} section - The owning section.
+  @example
+  {% render 'genetix-section-heading', section: section %}
+{% enddoc %}
+{% if section.settings.eyebrow != blank %}<p class="gxi-eyebrow">{% render 'genetix-inline-image', content: section.settings.eyebrow, image: section.settings.eyebrow_inline_image, image_scale: section.settings.eyebrow_inline_image_scale, image_alt: section.settings.eyebrow_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'text' %}</p>{% endif %}
+{% if section.settings.heading != blank %}<h2 class="gxi-heading">{% render 'genetix-inline-image', content: section.settings.heading, image: section.settings.heading_inline_image, image_scale: section.settings.heading_inline_image_scale, image_alt: section.settings.heading_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'text' %}</h2>{% endif %}
+{% if section.settings.description != blank %}<div class="gxi-description rte">{% render 'genetix-inline-image', content: section.settings.description, image: section.settings.description_inline_image, image_scale: section.settings.description_inline_image_scale, image_alt: section.settings.description_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'richtext' %}</div>{% endif %}

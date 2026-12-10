@@ -1,0 +1,373 @@
+{{ 'genetix-ingredient.css' | asset_url | stylesheet_tag }}
+<section id="{{ section.settings.anchor_id | default: section.id }}" class="gx-ingredient gx-grid" style="--gxi-bg:{{ section.settings.background }};--gxi-text:{{ section.settings.text_color }};--gxi-accent:{{ section.settings.accent_color }};--gxi-pt:{{ section.settings.padding_top }}px;--gxi-pb:{{ section.settings.padding_bottom }}px;--gxi-ptm:{{ section.settings.padding_top_mobile }}px;--gxi-pbm:{{ section.settings.padding_bottom_mobile }}px;--gxi-width:{{ section.settings.content_width }}px;--gxi-h-size:{{ section.settings.heading_size }}px;--gxi-h-size-mobile:{{ section.settings.heading_size_mobile }}px;--gxi-body-size:{{ section.settings.body_size }}px;--gxi-gap:{{ section.settings.gap }}px;--gxi-radius:{{ section.settings.radius }}px;"><div class="gxi-wrap">{% if section.settings.eyebrow != blank %}<p class="gxi-eyebrow">{% render 'genetix-inline-image', content: section.settings.eyebrow, image: section.settings.eyebrow_inline_image, image_scale: section.settings.eyebrow_inline_image_scale, image_alt: section.settings.eyebrow_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'text' %}</p>{% endif %}<h2 class="gxi-heading">{% render 'genetix-inline-image', content: section.settings.heading, image: section.settings.heading_inline_image, image_scale: section.settings.heading_inline_image_scale, image_alt: section.settings.heading_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'text' %}</h2>{% if section.settings.description != blank %}<div class="gxi-description rte">{% render 'genetix-inline-image', content: section.settings.description, image: section.settings.description_inline_image, image_scale: section.settings.description_inline_image_scale, image_alt: section.settings.description_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'richtext' %}</div>{% endif %}<div class="gxi-grid" style="--gxi-columns:{{ section.settings.columns }}"{% if section.settings.mobile_slider %} data-mobile-slider{% endif %}>{% for block in section.blocks %}<article class="gxi-card" data-gxi-reveal {{ block.shopify_attributes }}><a class="gxi-card__link" href="#{{ block.settings.target | remove: '#' | escape }}" aria-label="{{ block.settings.link_label | escape }}: {{ block.settings.name | escape }}">{% if block.settings.image %}{{ block.settings.image | image_url: width: 900 | image_tag: widths: '300,500,700,900', sizes: '(min-width: 1000px) 30vw, (min-width: 750px) 45vw, 88vw', loading: 'lazy', alt: block.settings.name }}{% else %}<div class="gxi-card__visual" aria-hidden="true"><span>{{ block.settings.number }}</span></div>{% endif %}<span class="gxi-card__number">{{ block.settings.number | escape }}</span><h3>{{ block.settings.name | escape }}</h3><p class="gxi-card__subtitle">{% render 'genetix-inline-image', content: block.settings.subtitle, image: block.settings.subtitle_inline_image, image_scale: block.settings.subtitle_inline_image_scale, image_alt: block.settings.subtitle_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'text' %}</p><div class="gxi-small rte">{{ block.settings.text }}</div><span class="gxi-text-link">{{ block.settings.link_label | escape }} ?</span></a></article>{% endfor %}</div></div></section>
+{% schema %}
+{
+  "name": "Ingredient overview",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "THE FORMULA, DECONSTRUCTED"
+    },
+    {
+      "type": "image_picker",
+      "id": "eyebrow_inline_image",
+      "label": "Eyebrow inline image"
+    },
+    {
+      "type": "range",
+      "id": "eyebrow_inline_image_scale",
+      "label": "Eyebrow inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow_inline_image_alt",
+      "label": "Eyebrow inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Five Ingredients. One Advanced Formula."
+    },
+    {
+      "type": "image_picker",
+      "id": "heading_inline_image",
+      "label": "Heading inline image"
+    },
+    {
+      "type": "range",
+      "id": "heading_inline_image_scale",
+      "label": "Heading inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "heading_inline_image_alt",
+      "label": "Heading inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "<p>Explore the carefully selected ingredients behind our GHK-Cu + Salmon PDRN+ Skin & Scalp Serum.</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "description_inline_image",
+      "label": "Description inline image"
+    },
+    {
+      "type": "range",
+      "id": "description_inline_image_scale",
+      "label": "Description inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "description_inline_image_alt",
+      "label": "Description inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#F7F9FC"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#121E4E"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#3B93C4"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding top",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding top mobile",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding bottom mobile",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_width",
+      "label": "Content width",
+      "min": 300,
+      "max": 1800,
+      "step": 20,
+      "default": 1200,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading size",
+      "min": 20,
+      "max": 120,
+      "step": 1,
+      "default": 48,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "label": "Heading size mobile",
+      "min": 16,
+      "max": 72,
+      "step": 1,
+      "default": 34,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "body_size",
+      "label": "Body size",
+      "min": 12,
+      "max": 36,
+      "step": 1,
+      "default": 17,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "gap",
+      "label": "Gap",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "radius",
+      "label": "Radius",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 12,
+      "unit": "px"
+    },
+    {
+      "type": "text",
+      "id": "anchor_id",
+      "label": "Anchor id",
+      "default": "ingredient-overview"
+    },
+    {
+      "type": "checkbox",
+      "id": "animate",
+      "label": "Animate",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "columns",
+      "label": "Columns",
+      "options": [
+        {
+          "value": "2",
+          "label": "2"
+        },
+        {
+          "value": "3",
+          "label": "3"
+        },
+        {
+          "value": "4",
+          "label": "4"
+        }
+      ],
+      "default": "3"
+    },
+    {
+      "type": "checkbox",
+      "id": "mobile_slider",
+      "label": "Mobile slider",
+      "default": false
+    }
+  ],
+  "presets": [
+    {
+      "name": "Ingredient overview",
+      "blocks": [
+        {
+          "type": "ingredient",
+          "settings": {
+            "number": "01",
+            "name": "Ultra-Pure GHK-Cu",
+            "subtitle": "Copper Tripeptide-1",
+            "text": "<p>A copper-binding peptide selected as a key component of our advanced cosmetic formulation.</p>",
+            "target": "ghk-cu"
+          }
+        },
+        {
+          "type": "ingredient",
+          "settings": {
+            "number": "02",
+            "name": "Premium Salmon PDRN+",
+            "subtitle": "Salmon-Derived Ingredient Matrix",
+            "text": "<p>A selected salmon-derived ingredient incorporated into our biotechnology-inspired skin and scalp formulation.</p>",
+            "target": "salmon-pdrn"
+          }
+        },
+        {
+          "type": "ingredient",
+          "settings": {
+            "number": "03",
+            "name": "Advanced PAL-150",
+            "subtitle": "Peptide Complex",
+            "text": "<p>A peptide complex selected to complement the overall formulation.</p>",
+            "target": "pal-150"
+          }
+        },
+        {
+          "type": "ingredient",
+          "settings": {
+            "number": "04",
+            "name": "High-Purity Niacinamide",
+            "subtitle": "Vitamin B3",
+            "text": "<p>A widely used skincare ingredient known for supporting the skin barrier and the appearance of an even complexion.</p>",
+            "target": "niacinamide"
+          }
+        },
+        {
+          "type": "ingredient",
+          "settings": {
+            "number": "05",
+            "name": "Hyaluronic Acid",
+            "subtitle": "Hydration-Focused Ingredient",
+            "text": "<p>A moisture-binding ingredient used in cosmetic formulations to support skin hydration.</p>",
+            "target": "hyaluronic-acid"
+          }
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "ingredient",
+      "name": "Ingredient",
+      "settings": [
+        {
+          "type": "text",
+          "id": "number",
+          "label": "Number",
+          "default": "01"
+        },
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Name",
+          "default": "Ultra-Pure GHK-Cu"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "subtitle",
+          "label": "Subtitle",
+          "default": "Copper Tripeptide-1"
+        },
+        {
+          "type": "image_picker",
+          "id": "subtitle_inline_image",
+          "label": "Subtitle inline image"
+        },
+        {
+          "type": "range",
+          "id": "subtitle_inline_image_scale",
+          "label": "Subtitle inline image scale",
+          "min": 50,
+          "max": 200,
+          "step": 5,
+          "default": 100,
+          "unit": "%"
+        },
+        {
+          "type": "text",
+          "id": "subtitle_inline_image_alt",
+          "label": "Subtitle inline image alt",
+          "default": "GENETIX PEPTIDES"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>A selected ingredient in our considered cosmetic formulation.</p>"
+        },
+        {
+          "type": "text",
+          "id": "target",
+          "label": "Target",
+          "default": "ghk-cu"
+        },
+        {
+          "type": "text",
+          "id": "link_label",
+          "label": "Link label",
+          "default": "Explore ingredient"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

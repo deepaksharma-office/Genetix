@@ -1,0 +1,1066 @@
+{
+  "sections": {
+    "hero01": {
+      "type": "genetix-ingredient-hero",
+      "settings": {
+        "eyebrow": "THE SCIENCE BEHIND THE FORMULA",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX PEPTIDES",
+        "heading": "Purity. Precision. Performance.",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX PEPTIDES",
+        "description": "<p>Discover the science behind [image] and our advanced GHK-Cu + Salmon PDRN+ Skin &amp; Scalp Serum. A formulation developed around high-purity cosmetic-grade raw materials and a considered approach to skin and scalp care.</p>",
+        "description_inline_image_scale": 100,
+        "description_inline_image_alt": "GENETIX PEPTIDES",
+        "background": "#F7F9FC",
+        "text_color": "#121E4E",
+        "accent_color": "#3B93C4",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "content_width": 1200,
+        "animate": true,
+        "product_image_alt": "GENETIX PEPTIDES serum",
+        "hero_height": 700,
+        "hero_height_mobile": 550,
+        "overlay_opacity": 30,
+        "primary_label": "Explore the Ingredients",
+        "primary_target": "ingredient-overview",
+        "secondary_label": "Join the VIP List",
+        "secondary_target": "vip-access",
+        "anchor_id": "ingredient-hero",
+        "heading_size": 48,
+        "heading_size_mobile": 34,
+        "body_size": 17,
+        "gap": 32,
+        "radius": 12,
+        "product_width": 36
+      }
+    },
+    "stats01": {
+      "type": "genetix-formula-stats",
+      "settings": {
+        "eyebrow": "FORMULA AT A GLANCE",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX PEPTIDES",
+        "heading": "A considered formula",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX PEPTIDES",
+        "description": "<p>99% raw-material purity describes selected cosmetic-grade raw materials, not the concentration of the finished serum.</p>",
+        "description_inline_image_scale": 100,
+        "description_inline_image_alt": "GENETIX PEPTIDES",
+        "background": "#F7F9FC",
+        "text_color": "#121E4E",
+        "accent_color": "#3B93C4",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "content_width": 1200,
+        "animate": true,
+        "anchor_id": "formula-stats",
+        "columns": "4",
+        "mobile_columns": "2",
+        "dividers": true
+      },
+      "blocks": {
+        "block01": {
+          "type": "stat",
+          "settings": {
+            "value": "99%",
+            "label": "Raw Material Purity",
+            "description": "<p>Selected cosmetic-grade raw materials.</p>"
+          }
+        },
+        "block02": {
+          "type": "stat",
+          "settings": {
+            "value": "60 mL",
+            "label": "Full-Size Formula",
+            "description": "<p>A full 2 oz serum bottle.</p>"
+          }
+        },
+        "block03": {
+          "type": "stat",
+          "settings": {
+            "value": "5",
+            "label": "Featured Ingredients",
+            "description": "<p>Carefully selected formulation components.</p>"
+          }
+        },
+        "block04": {
+          "type": "stat",
+          "settings": {
+            "value": "Run 01",
+            "label": "Limited Production",
+            "description": "<p>Exclusive initial production release.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "block01",
+        "block02",
+        "block03",
+        "block04"
+      ]
+    },
+    "story01": {
+      "type": "genetix-formula-philosophy",
+      "settings": {
+        "eyebrow": "WHY WE FORMULATED [image]",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX PEPTIDES",
+        "heading": "A More Considered Approach to Skin & Scalp Care.",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX PEPTIDES",
+        "description": "<p>[image] was developed with a focus on ingredient quality, formulation precision, and a full-size serum experience. Our flagship formula brings together selected peptides, Salmon PDRN+, niacinamide, and hyaluronic acid in a 60 mL bottle.</p>",
+        "description_inline_image_scale": 100,
+        "description_inline_image_alt": "GENETIX PEPTIDES",
+        "background": "#F7F9FC",
+        "text_color": "#121E4E",
+        "accent_color": "#3B93C4",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "content_width": 1200,
+        "heading_size": 48,
+        "heading_size_mobile": 34,
+        "body_size": 17,
+        "gap": 32,
+        "radius": 12,
+        "anchor_id": "formula-philosophy",
+        "animate": true,
+        "image_alt": "Laboratory and serum",
+        "image_side": "left",
+        "image_width": 50,
+        "button_label": "Explore the formula"
+      }
+    },
+    "nav01": {
+      "type": "genetix-ingredient-nav",
+      "settings": {
+        "anchor_id": "ingredient-nav",
+        "background": "#FFFFFF",
+        "text_color": "#121E4E",
+        "accent_color": "#3B93C4",
+        "sticky": true,
+        "sticky_offset": 80
+      },
+      "blocks": {
+        "block01": {
+          "type": "item",
+          "settings": {
+            "label": "GHK-Cu",
+            "target": "ghk-cu",
+            "text_color": "#121E4E",
+            "active_color": "#3B93C4"
+          }
+        },
+        "block02": {
+          "type": "item",
+          "settings": {
+            "label": "Salmon PDRN+",
+            "target": "salmon-pdrn",
+            "text_color": "#121E4E",
+            "active_color": "#3B93C4"
+          }
+        },
+        "block03": {
+          "type": "item",
+          "settings": {
+            "label": "PAL-150",
+            "target": "pal-150",
+            "text_color": "#121E4E",
+            "active_color": "#3B93C4"
+          }
+        },
+        "block04": {
+          "type": "item",
+          "settings": {
+            "label": "Niacinamide",
+            "target": "niacinamide",
+            "text_color": "#121E4E",
+            "active_color": "#3B93C4"
+          }
+        },
+        "block05": {
+          "type": "item",
+          "settings": {
+            "label": "Hyaluronic Acid",
+            "target": "hyaluronic-acid",
+            "text_color": "#121E4E",
+            "active_color": "#3B93C4"
+          }
+        },
+        "block06": {
+          "type": "item",
+          "settings": {
+            "label": "Formula Synergy",
+            "target": "formula-synergy",
+            "text_color": "#121E4E",
+            "active_color": "#3B93C4"
+          }
+        },
+        "block07": {
+          "type": "item",
+          "settings": {
+            "label": "VIP Access",
+            "target": "vip-access",
+            "text_color": "#121E4E",
+            "active_color": "#3B93C4"
+          }
+        }
+      },
+      "block_order": [
+        "block01",
+        "block02",
+        "block03",
+        "block04",
+        "block05",
+        "block06",
+        "block07"
+      ]
+    },
+    "grid01": {
+      "type": "genetix-ingredient-grid",
+      "settings": {
+        "eyebrow": "THE FORMULA, DECONSTRUCTED",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX PEPTIDES",
+        "heading": "Five Ingredients. One Advanced Formula.",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX PEPTIDES",
+        "description": "<p>Explore the carefully selected ingredients behind our GHK-Cu + Salmon PDRN+ Skin & Scalp Serum.</p>",
+        "description_inline_image_scale": 100,
+        "description_inline_image_alt": "GENETIX PEPTIDES",
+        "background": "#F7F9FC",
+        "text_color": "#121E4E",
+        "accent_color": "#3B93C4",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "content_width": 1200,
+        "heading_size": 48,
+        "heading_size_mobile": 34,
+        "body_size": 17,
+        "gap": 32,
+        "radius": 12,
+        "anchor_id": "ingredient-overview",
+        "animate": true,
+        "columns": "3",
+        "mobile_slider": false
+      },
+      "blocks": {
+        "block01": {
+          "type": "ingredient",
+          "settings": {
+            "number": "01",
+            "name": "Ultra-Pure GHK-Cu",
+            "subtitle": "Copper Tripeptide-1",
+            "subtitle_inline_image_scale": 100,
+            "subtitle_inline_image_alt": "GENETIX PEPTIDES",
+            "text": "<p>A copper-binding peptide selected as a key component of our advanced cosmetic formulation.</p>",
+            "target": "ghk-cu",
+            "link_label": "Explore ingredient"
+          }
+        },
+        "block02": {
+          "type": "ingredient",
+          "settings": {
+            "number": "02",
+            "name": "Premium Salmon PDRN+",
+            "subtitle": "Salmon-Derived Ingredient Matrix",
+            "subtitle_inline_image_scale": 100,
+            "subtitle_inline_image_alt": "GENETIX PEPTIDES",
+            "text": "<p>A selected salmon-derived ingredient incorporated into our biotechnology-inspired skin and scalp formulation.</p>",
+            "target": "salmon-pdrn",
+            "link_label": "Explore ingredient"
+          }
+        },
+        "block03": {
+          "type": "ingredient",
+          "settings": {
+            "number": "03",
+            "name": "Advanced PAL-150",
+            "subtitle": "Peptide Complex",
+            "subtitle_inline_image_scale": 100,
+            "subtitle_inline_image_alt": "GENETIX PEPTIDES",
+            "text": "<p>A peptide complex selected to complement the overall formulation.</p>",
+            "target": "pal-150",
+            "link_label": "Explore ingredient"
+          }
+        },
+        "block04": {
+          "type": "ingredient",
+          "settings": {
+            "number": "04",
+            "name": "High-Purity Niacinamide",
+            "subtitle": "Vitamin B3",
+            "subtitle_inline_image_scale": 100,
+            "subtitle_inline_image_alt": "GENETIX PEPTIDES",
+            "text": "<p>A widely used skincare ingredient known for supporting the skin barrier and the appearance of an even complexion.</p>",
+            "target": "niacinamide",
+            "link_label": "Explore ingredient"
+          }
+        },
+        "block05": {
+          "type": "ingredient",
+          "settings": {
+            "number": "05",
+            "name": "Hyaluronic Acid",
+            "subtitle": "Hydration-Focused Ingredient",
+            "subtitle_inline_image_scale": 100,
+            "subtitle_inline_image_alt": "GENETIX PEPTIDES",
+            "text": "<p>A moisture-binding ingredient used in cosmetic formulations to support skin hydration.</p>",
+            "target": "hyaluronic-acid",
+            "link_label": "Explore ingredient"
+          }
+        }
+      },
+      "block_order": [
+        "block01",
+        "block02",
+        "block03",
+        "block04",
+        "block05"
+      ]
+    },
+    "ghkcu01": {
+      "type": "genetix-ingredient-detail",
+      "settings": {
+        "eyebrow": "01 / THE COPPER PEPTIDE",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX PEPTIDES",
+        "heading": "Ultra-Pure GHK-Cu",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX PEPTIDES",
+        "description": "<p>GHK-Cu is a copper-binding tripeptide used in advanced cosmetic formulations. It is a featured ingredient in our Skin &amp; Scalp Serum and reflects our focus on thoughtfully selected, high-purity cosmetic-grade raw materials.</p>",
+        "description_inline_image_scale": 100,
+        "description_inline_image_alt": "GENETIX PEPTIDES",
+        "background": "#F7F9FC",
+        "text_color": "#121E4E",
+        "accent_color": "#3B93C4",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "content_width": 1200,
+        "heading_size": 48,
+        "heading_size_mobile": 34,
+        "body_size": 17,
+        "gap": 32,
+        "radius": 12,
+        "anchor_id": "ghk-cu",
+        "animate": true,
+        "subtitle": "Copper Tripeptide-1",
+        "subtitle_inline_image_scale": 100,
+        "subtitle_inline_image_alt": "GENETIX PEPTIDES",
+        "image_side": "left",
+        "image_width": 50,
+        "category": "FEATURED INGREDIENT",
+        "disclaimer": "<p>For cosmetic formulation information only. Refer to the approved product label for the complete ingredient list.</p>"
+      },
+      "blocks": {
+        "feature11": {
+          "type": "feature",
+          "settings": {
+            "title": "Copper-binding peptide"
+          }
+        },
+        "feature12": {
+          "type": "feature",
+          "settings": {
+            "title": "Selected high-purity raw material"
+          }
+        },
+        "feature13": {
+          "type": "feature",
+          "settings": {
+            "title": "Advanced cosmetic formulation"
+          }
+        },
+        "feature14": {
+          "type": "feature",
+          "settings": {
+            "title": "Skin and scalp care"
+          }
+        }
+      },
+      "block_order": [
+        "feature11",
+        "feature12",
+        "feature13",
+        "feature14"
+      ]
+    },
+    "pdrn01": {
+      "type": "genetix-ingredient-detail",
+      "settings": {
+        "eyebrow": "02 / THE PDRN+ MATRIX",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX PEPTIDES",
+        "heading": "Premium Salmon PDRN+",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX PEPTIDES",
+        "description": "<p>Salmon PDRN+ is a selected ingredient in our biotechnology-inspired formula, incorporated alongside peptides and hydration-focused components.</p>",
+        "description_inline_image_scale": 100,
+        "description_inline_image_alt": "GENETIX PEPTIDES",
+        "background": "#F7F9FC",
+        "text_color": "#121E4E",
+        "accent_color": "#3B93C4",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "content_width": 1200,
+        "heading_size": 48,
+        "heading_size_mobile": 34,
+        "body_size": 17,
+        "gap": 32,
+        "radius": 12,
+        "anchor_id": "salmon-pdrn",
+        "animate": true,
+        "subtitle": "Salmon-Derived Ingredient Matrix",
+        "subtitle_inline_image_scale": 100,
+        "subtitle_inline_image_alt": "GENETIX PEPTIDES",
+        "image_side": "left",
+        "image_width": 50,
+        "category": "SALMON-DERIVED INGREDIENT",
+        "disclaimer": "<p>For cosmetic formulation information only. Refer to the approved product label for the complete ingredient list.</p>"
+      },
+      "blocks": {
+        "feature21": {
+          "type": "feature",
+          "settings": {
+            "title": "Salmon-derived ingredient"
+          }
+        },
+        "feature22": {
+          "type": "feature",
+          "settings": {
+            "title": "Biotechnology-inspired formulation"
+          }
+        },
+        "feature23": {
+          "type": "feature",
+          "settings": {
+            "title": "Complementary ingredient matrix"
+          }
+        },
+        "feature24": {
+          "type": "feature",
+          "settings": {
+            "title": "Selected cosmetic-grade raw material"
+          }
+        }
+      },
+      "block_order": [
+        "feature21",
+        "feature22",
+        "feature23",
+        "feature24"
+      ]
+    },
+    "pal15001": {
+      "type": "genetix-ingredient-detail",
+      "settings": {
+        "eyebrow": "03 / THE ADVANCED PEPTIDE COMPLEX",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX PEPTIDES",
+        "heading": "Advanced PAL-150",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX PEPTIDES",
+        "description": "<p>The PAL-150 Peptide Complex forms part of our considered ingredient selection, complementing the other components of the flagship serum.</p>",
+        "description_inline_image_scale": 100,
+        "description_inline_image_alt": "GENETIX PEPTIDES",
+        "background": "#F7F9FC",
+        "text_color": "#121E4E",
+        "accent_color": "#3B93C4",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "content_width": 1200,
+        "heading_size": 48,
+        "heading_size_mobile": 34,
+        "body_size": 17,
+        "gap": 32,
+        "radius": 12,
+        "anchor_id": "pal-150",
+        "animate": true,
+        "subtitle": "Selected Peptide Complex",
+        "subtitle_inline_image_scale": 100,
+        "subtitle_inline_image_alt": "GENETIX PEPTIDES",
+        "image_side": "left",
+        "image_width": 50,
+        "category": "PEPTIDE COMPLEX",
+        "disclaimer": "<p>For cosmetic formulation information only. Refer to the approved product label for the complete ingredient list.</p>"
+      },
+      "blocks": {
+        "feature31": {
+          "type": "feature",
+          "settings": {
+            "title": "Selected peptide complex"
+          }
+        },
+        "feature32": {
+          "type": "feature",
+          "settings": {
+            "title": "Complementary formulation component"
+          }
+        },
+        "feature33": {
+          "type": "feature",
+          "settings": {
+            "title": "Cosmetic-grade ingredient selection"
+          }
+        }
+      },
+      "block_order": [
+        "feature31",
+        "feature32",
+        "feature33"
+      ]
+    },
+    "nia01": {
+      "type": "genetix-ingredient-detail",
+      "settings": {
+        "eyebrow": "04 / THE VITAMIN B3 COMPONENT",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX PEPTIDES",
+        "heading": "High-Purity Niacinamide",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX PEPTIDES",
+        "description": "<p>Niacinamide is a well-known skincare ingredient used in cosmetic formulations to support the skin barrier and improve the appearance of uneven skin tone.</p>",
+        "description_inline_image_scale": 100,
+        "description_inline_image_alt": "GENETIX PEPTIDES",
+        "background": "#F7F9FC",
+        "text_color": "#121E4E",
+        "accent_color": "#3B93C4",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "content_width": 1200,
+        "heading_size": 48,
+        "heading_size_mobile": 34,
+        "body_size": 17,
+        "gap": 32,
+        "radius": 12,
+        "anchor_id": "niacinamide",
+        "animate": true,
+        "subtitle": "Vitamin B3",
+        "subtitle_inline_image_scale": 100,
+        "subtitle_inline_image_alt": "GENETIX PEPTIDES",
+        "image_side": "left",
+        "image_width": 50,
+        "category": "VITAMIN B3",
+        "disclaimer": "<p>For cosmetic formulation information only. Refer to the approved product label for the complete ingredient list.</p>"
+      },
+      "blocks": {
+        "feature41": {
+          "type": "feature",
+          "settings": {
+            "title": "Skin barrier support"
+          }
+        },
+        "feature42": {
+          "type": "feature",
+          "settings": {
+            "title": "Appearance of even skin tone"
+          }
+        },
+        "feature43": {
+          "type": "feature",
+          "settings": {
+            "title": "Everyday skincare compatibility"
+          }
+        },
+        "feature44": {
+          "type": "feature",
+          "settings": {
+            "title": "High-purity raw material"
+          }
+        }
+      },
+      "block_order": [
+        "feature41",
+        "feature42",
+        "feature43",
+        "feature44"
+      ]
+    },
+    "hyal01": {
+      "type": "genetix-ingredient-detail",
+      "settings": {
+        "eyebrow": "05 / THE HYDRATION COMPONENT",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX PEPTIDES",
+        "heading": "Deep-Hydration Hyaluronic Acid",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX PEPTIDES",
+        "description": "<p>Hyaluronic acid is a moisture-binding ingredient widely used in skincare formulations to support hydration and the appearance of smoother, more supple skin.</p>",
+        "description_inline_image_scale": 100,
+        "description_inline_image_alt": "GENETIX PEPTIDES",
+        "background": "#F7F9FC",
+        "text_color": "#121E4E",
+        "accent_color": "#3B93C4",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "content_width": 1200,
+        "heading_size": 48,
+        "heading_size_mobile": 34,
+        "body_size": 17,
+        "gap": 32,
+        "radius": 12,
+        "anchor_id": "hyaluronic-acid",
+        "animate": true,
+        "subtitle": "Moisture-Binding Ingredient",
+        "subtitle_inline_image_scale": 100,
+        "subtitle_inline_image_alt": "GENETIX PEPTIDES",
+        "image_side": "left",
+        "image_width": 50,
+        "category": "HYDRATION COMPONENT",
+        "disclaimer": "<p>For cosmetic formulation information only. Refer to the approved product label for the complete ingredient list.</p>"
+      },
+      "blocks": {
+        "feature51": {
+          "type": "feature",
+          "settings": {
+            "title": "Moisture retention"
+          }
+        },
+        "feature52": {
+          "type": "feature",
+          "settings": {
+            "title": "Hydration support"
+          }
+        },
+        "feature53": {
+          "type": "feature",
+          "settings": {
+            "title": "Supple-looking skin"
+          }
+        },
+        "feature54": {
+          "type": "feature",
+          "settings": {
+            "title": "Complementary serum ingredient"
+          }
+        }
+      },
+      "block_order": [
+        "feature51",
+        "feature52",
+        "feature53",
+        "feature54"
+      ]
+    },
+    "synergy01": {
+      "type": "genetix-formula-synergy",
+      "settings": {
+        "eyebrow": "DESIGNED TO WORK TOGETHER",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX PEPTIDES",
+        "heading": "A Thoughtfully Combined Formula.",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX PEPTIDES",
+        "description": "<p>The [image] formulation brings together selected peptides, Salmon PDRN+, niacinamide, and hyaluronic acid in a single skin and scalp serum.</p>",
+        "description_inline_image_scale": 100,
+        "description_inline_image_alt": "GENETIX PEPTIDES",
+        "background": "#F7F9FC",
+        "text_color": "#121E4E",
+        "accent_color": "#3B93C4",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "content_width": 1200,
+        "heading_size": 48,
+        "heading_size_mobile": 34,
+        "body_size": 17,
+        "gap": 32,
+        "radius": 12,
+        "anchor_id": "formula-synergy",
+        "animate": true,
+        "center_alt": "GENETIX PEPTIDES serum",
+        "center_width": 40
+      },
+      "blocks": {
+        "block01": {
+          "type": "node",
+          "settings": {
+            "name": "GHK-Cu",
+            "text": "<p>Featured formula component.</p>",
+            "target": "ghk-cu"
+          }
+        },
+        "block02": {
+          "type": "node",
+          "settings": {
+            "name": "Salmon PDRN+",
+            "text": "<p>Featured formula component.</p>",
+            "target": "salmon-pdrn"
+          }
+        },
+        "block03": {
+          "type": "node",
+          "settings": {
+            "name": "PAL-150",
+            "text": "<p>Featured formula component.</p>",
+            "target": "pal-150"
+          }
+        },
+        "block04": {
+          "type": "node",
+          "settings": {
+            "name": "Niacinamide",
+            "text": "<p>Featured formula component.</p>",
+            "target": "niacinamide"
+          }
+        },
+        "block05": {
+          "type": "node",
+          "settings": {
+            "name": "Hyaluronic Acid",
+            "text": "<p>Featured formula component.</p>",
+            "target": "hyaluronic-acid"
+          }
+        }
+      },
+      "block_order": [
+        "block01",
+        "block02",
+        "block03",
+        "block04",
+        "block05"
+      ]
+    },
+    "compare01": {
+      "type": "genetix-formula-compare",
+      "settings": {
+        "eyebrow": "THE SCIENCE BEHIND THE FORMULA",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX PEPTIDES",
+        "heading": "More Than a Standard Serum Experience.",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX PEPTIDES",
+        "description": "<p>Discover the formulation details and full-size bottle behind [image].</p>",
+        "description_inline_image_scale": 100,
+        "description_inline_image_alt": "GENETIX PEPTIDES",
+        "background": "#F7F9FC",
+        "text_color": "#121E4E",
+        "accent_color": "#3B93C4",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "content_width": 1200,
+        "heading_size": 48,
+        "heading_size_mobile": 34,
+        "body_size": 17,
+        "gap": 32,
+        "radius": 12,
+        "anchor_id": "formula-compare",
+        "animate": true,
+        "brand_heading": "GENETIX PEPTIDES",
+        "brand_heading_inline_image_scale": 100,
+        "standard_heading": "Standard 1 oz Format",
+        "highlight_brand": true,
+        "disclaimer": "Product details and prices may change; refer to the current product page. Mobile visitors can scroll the table horizontally."
+      },
+      "blocks": {
+        "block01": {
+          "type": "row",
+          "settings": {
+            "feature": "Bottle size",
+            "brand_value": "60 mL",
+            "standard_value": "30 mL"
+          }
+        },
+        "block02": {
+          "type": "row",
+          "settings": {
+            "feature": "Bottle volume",
+            "brand_value": "2 oz",
+            "standard_value": "1 oz"
+          }
+        },
+        "block03": {
+          "type": "row",
+          "settings": {
+            "feature": "Featured formulation",
+            "brand_value": "GHK-Cu + Salmon PDRN+",
+            "standard_value": "Varies by product"
+          }
+        },
+        "block04": {
+          "type": "row",
+          "settings": {
+            "feature": "VIP Founders pricing",
+            "brand_value": "$159",
+            "standard_value": "Not applicable"
+          }
+        },
+        "block05": {
+          "type": "row",
+          "settings": {
+            "feature": "Regular retail pricing",
+            "brand_value": "$189",
+            "standard_value": "Varies by product"
+          }
+        }
+      },
+      "block_order": [
+        "block01",
+        "block02",
+        "block03",
+        "block04",
+        "block05"
+      ]
+    },
+    "quality01": {
+      "type": "genetix-quality-standards",
+      "settings": {
+        "eyebrow": "OUR APPROACH TO QUALITY",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX PEPTIDES",
+        "heading": "Precision at Every Stage.",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX PEPTIDES",
+        "description": "<p>Our flagship formula is completing skin safety testing in Manchester, UK, ahead of planned U.S. manufacturing in an FDA-registered facility.</p>",
+        "description_inline_image_scale": 100,
+        "description_inline_image_alt": "GENETIX PEPTIDES",
+        "background": "#F7F9FC",
+        "text_color": "#121E4E",
+        "accent_color": "#3B93C4",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "content_width": 1200,
+        "heading_size": 48,
+        "heading_size_mobile": 34,
+        "body_size": 17,
+        "gap": 32,
+        "radius": 12,
+        "anchor_id": "quality-standards",
+        "animate": true,
+        "image_alt": "Laboratory setting"
+      },
+      "blocks": {
+        "block01": {
+          "type": "step",
+          "settings": {
+            "number": "01",
+            "title": "Ingredient Selection",
+            "text": "<p>A focus on selected high-purity cosmetic-grade raw materials.</p>",
+            "status": "complete"
+          }
+        },
+        "block02": {
+          "type": "step",
+          "settings": {
+            "number": "02",
+            "title": "Formula Development",
+            "text": "<p>A biotechnology-inspired formulation combining selected cosmetic ingredients.</p>",
+            "status": "complete"
+          }
+        },
+        "block03": {
+          "type": "step",
+          "settings": {
+            "number": "03",
+            "title": "Skin Safety Testing",
+            "text": "<p>Skin safety testing in Manchester, UK.</p>",
+            "status": "in_progress"
+          }
+        },
+        "block04": {
+          "type": "step",
+          "settings": {
+            "number": "04",
+            "title": "U.S. Manufacturing",
+            "text": "<p>Planned manufacturing in an FDA-registered facility.</p>",
+            "status": "planned"
+          }
+        },
+        "block05": {
+          "type": "step",
+          "settings": {
+            "number": "05",
+            "title": "Production Run 01",
+            "text": "<p>Inventory release following completion of applicable production and quality processes.</p>",
+            "status": "planned"
+          }
+        }
+      },
+      "block_order": [
+        "block01",
+        "block02",
+        "block03",
+        "block04",
+        "block05"
+      ]
+    },
+    "faq01": {
+      "type": "genetix-ingredient-faq",
+      "settings": {
+        "eyebrow": "COMMON QUESTIONS",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX PEPTIDES",
+        "heading": "Ingredient FAQs",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX PEPTIDES",
+        "description": "<p>More about our formula and Production Run 01.</p>",
+        "description_inline_image_scale": 100,
+        "description_inline_image_alt": "GENETIX PEPTIDES",
+        "background": "#F7F9FC",
+        "text_color": "#121E4E",
+        "accent_color": "#3B93C4",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "content_width": 1200,
+        "heading_size": 48,
+        "heading_size_mobile": 34,
+        "body_size": 17,
+        "gap": 32,
+        "radius": 12,
+        "anchor_id": "ingredient-faq",
+        "animate": true,
+        "first_open": false,
+        "allow_multiple": true
+      },
+      "blocks": {
+        "block01": {
+          "type": "faq",
+          "settings": {
+            "question": "What ingredients are featured in the serum?",
+            "question_inline_image_scale": 100,
+            "answer": "<p>The formula features GHK-Cu, Salmon PDRN+, PAL-150 Peptide Complex, niacinamide, and hyaluronic acid. Refer to the approved product label for the complete ingredient list.</p>",
+            "answer_inline_image_scale": 100
+          }
+        },
+        "block02": {
+          "type": "faq",
+          "settings": {
+            "question": "What does 99% purity mean?",
+            "question_inline_image_scale": 100,
+            "answer": "<p>The purity claim refers to selected cosmetic-grade raw materials and should not be interpreted as the concentration of those ingredients in the finished serum.</p>",
+            "answer_inline_image_scale": 100
+          }
+        },
+        "block03": {
+          "type": "faq",
+          "settings": {
+            "question": "How large is the serum bottle?",
+            "question_inline_image_scale": 100,
+            "answer": "<p>The flagship serum is supplied in a full 2 oz (60 mL) bottle.</p>",
+            "answer_inline_image_scale": 100
+          }
+        },
+        "block04": {
+          "type": "faq",
+          "settings": {
+            "question": "Is the formula currently undergoing testing?",
+            "question_inline_image_scale": 100,
+            "answer": "<p>The formula is currently completing skin safety testing in Manchester, UK, ahead of planned U.S. manufacturing.</p>",
+            "answer_inline_image_scale": 100
+          }
+        },
+        "block05": {
+          "type": "faq",
+          "settings": {
+            "question": "What is the VIP Founders Pre-Launch Rate?",
+            "question_inline_image_scale": 100,
+            "answer": "<p>The announced VIP Founders rate is $159, compared with the planned regular retail price of $189.</p>",
+            "answer_inline_image_scale": 100
+          }
+        },
+        "block06": {
+          "type": "faq",
+          "settings": {
+            "question": "How can I get early access?",
+            "question_inline_image_scale": 100,
+            "answer": "<p>Join the Production Run 01 VIP list to receive launch updates and priority access before the public release.</p>",
+            "answer_inline_image_scale": 100
+          }
+        }
+      },
+      "block_order": [
+        "block01",
+        "block02",
+        "block03",
+        "block04",
+        "block05",
+        "block06"
+      ]
+    },
+    "vip01": {
+      "type": "genetix-vip-signup",
+      "settings": {
+        "eyebrow": "EXCLUSIVE PRODUCTION RUN 01",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX PEPTIDES",
+        "heading": "JOIN THE RUN 01 VIP PRE-LAUNCH LIST",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX PEPTIDES",
+        "description": "<p>Be first in line for limited Production Run 01 access to our 99%-Pure GHK-Cu + Salmon PDRN+ Skin &amp; Scalp Serum?plus private VIP Founders pre-sale pricing before public release.</p>",
+        "description_inline_image_scale": 100,
+        "description_inline_image_alt": "GENETIX PEPTIDES",
+        "background": "#080F2D",
+        "text_color": "#FFFFFF",
+        "accent_color": "#3B93C4",
+        "padding_top": 80,
+        "padding_bottom": 80,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "content_width": 1200,
+        "heading_size": 48,
+        "heading_size_mobile": 34,
+        "body_size": 17,
+        "anchor_id": "vip-access",
+        "subheading": "Be first in line for limited Production Run 01 access to our 99%-Pure GHK-Cu + Salmon PDRN+ Skin & Scalp Serum?plus private VIP Founders pre-sale pricing before public release.",
+        "vip_price": "$159",
+        "retail_price": "$189",
+        "savings": "Save $30",
+        "supporting_text": "VIP members receive 24-hour early access before public launch, with the option to lock in the $159 rate on future Subscribe & Save deliveries.",
+        "email_placeholder": "Your email address",
+        "ask_first_name": false,
+        "button_label": "JOIN THE VIP LIST",
+        "consent": "<p>By subscribing, you agree to receive email updates. You can unsubscribe at any time.</p>",
+        "success_message": "Welcome to the Run 01 VIP List. You're officially on the list. Look out for exclusive launch updates in your inbox.",
+        "tags": "newsletter, genetix-vip, run-01",
+        "instagram_url": "https://www.instagram.com/genetixpeptides.official/",
+        "instagram_label": "Follow GENETIX on Instagram",
+        "button_background": "#3B93C4",
+        "button_text": "#FFFFFF",
+        "consent_label": "I agree to receive email marketing updates from GENETIX PEPTIDES."
+      }
+    }
+  },
+  "order": [
+    "hero01",
+    "stats01",
+    "story01",
+    "nav01",
+    "grid01",
+    "ghkcu01",
+    "pdrn01",
+    "pal15001",
+    "nia01",
+    "hyal01",
+    "synergy01",
+    "compare01",
+    "quality01",
+    "faq01",
+    "vip01"
+  ]
+}

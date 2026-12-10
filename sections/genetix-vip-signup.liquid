@@ -1,0 +1,295 @@
+{{ 'genetix-ingredient.css' | asset_url | stylesheet_tag }}
+<section id="{{ section.settings.anchor_id | default: section.id }}" class="gx-ingredient gx-vip" style="--gxi-bg:{{ section.settings.background }};--gxi-text:{{ section.settings.text_color }};--gxi-accent:{{ section.settings.accent_color }};--gxi-pt:{{ section.settings.padding_top }}px;--gxi-pb:{{ section.settings.padding_bottom }}px;--gxi-ptm:{{ section.settings.padding_top_mobile }}px;--gxi-pbm:{{ section.settings.padding_bottom_mobile }}px;--gxi-width:{{ section.settings.content_width }}px;--gxi-h-size:{{ section.settings.heading_size }}px;--gxi-h-size-mobile:{{ section.settings.heading_size_mobile }}px;--gxi-body-size:{{ section.settings.body_size }}px;--gxi-gap:{{ section.settings.gap }}px;--gxi-radius:{{ section.settings.radius }}px;"><div class="gxi-wrap"><p class="gxi-eyebrow">{% render 'genetix-inline-image', content: section.settings.eyebrow, image: section.settings.eyebrow_inline_image, image_scale: section.settings.eyebrow_inline_image_scale, image_alt: section.settings.eyebrow_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'text' %}</p><h2 class="gxi-heading">{% render 'genetix-inline-image', content: section.settings.heading, image: section.settings.heading_inline_image, image_scale: section.settings.heading_inline_image_scale, image_alt: section.settings.heading_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'text' %}</h2><div class="gxi-description rte">{% render 'genetix-inline-image', content: section.settings.description, image: section.settings.description_inline_image, image_scale: section.settings.description_inline_image_scale, image_alt: section.settings.description_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'richtext' %}</div><div class="gxi-pricing"><div><span>VIP Founders price</span><strong>{{ section.settings.vip_price | escape }}</strong></div><div><span>Regular retail</span><strong>{{ section.settings.retail_price | escape }}</strong></div><b>{{ section.settings.savings | escape }}</b></div><p class="gxi-vip-support">{{ section.settings.supporting_text | escape }}</p><ul class="gxi-vip-list"><li>Limited Production Run 01</li><li>24-hour priority access</li><li>Private Founders pricing</li><li>Full 60 mL bottle</li></ul>{% form 'customer', class: 'gxi-signup' %}<input type="hidden" name="contact[tags]" value="{{ section.settings.tags | escape }}">{% if section.settings.ask_first_name %}<label for="GxiName-{{ section.id }}">First name</label><input id="GxiName-{{ section.id }}" type="text" name="contact[first_name]" autocomplete="given-name">{% endif %}<label for="GxiEmail-{{ section.id }}">Email address</label><div class="gxi-signup__row"><input id="GxiEmail-{{ section.id }}" type="email" name="contact[email]" value="{{ form.email }}" placeholder="{{ section.settings.email_placeholder | escape }}" autocomplete="email" autocapitalize="off" required {% if form.errors %}aria-invalid="true" aria-describedby="GxiMessage-{{ section.id }}"{% endif %}><button type="submit" style="--gxi-button-bg:{{ section.settings.button_background }};--gxi-button-text:{{ section.settings.button_text }}">{{ section.settings.button_label | escape }}</button></div>{% if section.settings.consent != blank %}<div class="gxi-consent rte" id="GxiConsent-{{ section.id }}">{{ section.settings.consent }}</div>{% endif %}<div class="gxi-marketing-consent"><input id="GxiConsentCheck-{{ section.id }}" type="checkbox" name="contact[accepts_marketing]" value="true" required {% if section.settings.consent != blank %}aria-describedby="GxiConsent-{{ section.id }}"{% endif %}><label for="GxiConsentCheck-{{ section.id }}">{{ section.settings.consent_label | escape }}</label></div>{% if form.posted_successfully? %}<p id="GxiMessage-{{ section.id }}" role="status">{{ section.settings.success_message | escape }}</p>{% elsif form.errors %}<div id="GxiMessage-{{ section.id }}" role="alert">{{ form.errors | default_errors }}</div>{% endif %}{% endform %}{% if section.settings.instagram_url != blank %}<a class="gxi-instagram" href="{{ section.settings.instagram_url }}">{{ section.settings.instagram_label | escape }}</a>{% endif %}</div></section>
+{% schema %}
+{
+  "name": "VIP signup",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "EXCLUSIVE PRODUCTION RUN 01"
+    },
+    {
+      "type": "image_picker",
+      "id": "eyebrow_inline_image",
+      "label": "Eyebrow inline image"
+    },
+    {
+      "type": "range",
+      "id": "eyebrow_inline_image_scale",
+      "label": "Eyebrow inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow_inline_image_alt",
+      "label": "Eyebrow inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "JOIN THE RUN 01 VIP PRE-LAUNCH LIST"
+    },
+    {
+      "type": "image_picker",
+      "id": "heading_inline_image",
+      "label": "Heading inline image"
+    },
+    {
+      "type": "range",
+      "id": "heading_inline_image_scale",
+      "label": "Heading inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "heading_inline_image_alt",
+      "label": "Heading inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "<p>Be first in line for limited Production Run 01 access to our 99%-Pure GHK-Cu + Salmon PDRN+ Skin &amp; Scalp Serum?plus private VIP Founders pre-sale pricing before public release.</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "description_inline_image",
+      "label": "Description inline image"
+    },
+    {
+      "type": "range",
+      "id": "description_inline_image_scale",
+      "label": "Description inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "description_inline_image_alt",
+      "label": "Description inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#F7F9FC"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#121E4E"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#3B93C4"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding top",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding top mobile",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding bottom mobile",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_width",
+      "label": "Content width",
+      "min": 300,
+      "max": 1800,
+      "step": 20,
+      "default": 1200,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading size",
+      "min": 20,
+      "max": 120,
+      "step": 1,
+      "default": 48,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "label": "Heading size mobile",
+      "min": 16,
+      "max": 72,
+      "step": 1,
+      "default": 34,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "body_size",
+      "label": "Body size",
+      "min": 12,
+      "max": 36,
+      "step": 1,
+      "default": 17,
+      "unit": "px"
+    },
+    {
+      "type": "text",
+      "id": "anchor_id",
+      "label": "Anchor id",
+      "default": "vip-access"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Be first in line for limited Production Run 01 access to our 99%-Pure GHK-Cu + Salmon PDRN+ Skin & Scalp Serum?plus private VIP Founders pre-sale pricing before public release."
+    },
+    {
+      "type": "text",
+      "id": "vip_price",
+      "label": "Vip price",
+      "default": "$159"
+    },
+    {
+      "type": "text",
+      "id": "retail_price",
+      "label": "Retail price",
+      "default": "$189"
+    },
+    {
+      "type": "text",
+      "id": "savings",
+      "label": "Savings",
+      "default": "Save $30"
+    },
+    {
+      "type": "text",
+      "id": "supporting_text",
+      "label": "Supporting text",
+      "default": "VIP members receive 24-hour early access before public launch, with the option to lock in the $159 rate on future Subscribe & Save deliveries."
+    },
+    {
+      "type": "text",
+      "id": "email_placeholder",
+      "label": "Email placeholder",
+      "default": "Your email address"
+    },
+    {
+      "type": "checkbox",
+      "id": "ask_first_name",
+      "label": "Ask first name",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "JOIN THE VIP LIST"
+    },
+    {
+      "type": "richtext",
+      "id": "consent",
+      "label": "Consent",
+      "default": "<p>By subscribing, you agree to receive email updates. You can unsubscribe at any time.</p>"
+    },
+    {
+      "type": "text",
+      "id": "success_message",
+      "label": "Success message",
+      "default": "Welcome to the Run 01 VIP List. You're officially on the list. Look out for exclusive launch updates in your inbox."
+    },
+    {
+      "type": "text",
+      "id": "tags",
+      "label": "Tags",
+      "default": "newsletter, genetix-vip, run-01"
+    },
+    {
+      "type": "text",
+      "id": "instagram_url",
+      "label": "Instagram url",
+      "default": "https://www.instagram.com/genetixpeptides.official/"
+    },
+    {
+      "type": "text",
+      "id": "instagram_label",
+      "label": "Instagram label",
+      "default": "Follow GENETIX on Instagram"
+    },
+    {
+      "type": "color",
+      "id": "button_background",
+      "label": "Button background",
+      "default": "#3B93C4"
+    },
+    {
+      "type": "color",
+      "id": "button_text",
+      "label": "Button text",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "text",
+      "id": "consent_label",
+      "label": "Consent label",
+      "default": "I agree to receive email marketing updates from GENETIX PEPTIDES."
+    }
+  ],
+  "presets": [
+    {
+      "name": "VIP signup"
+    }
+  ]
+}
+{% endschema %}

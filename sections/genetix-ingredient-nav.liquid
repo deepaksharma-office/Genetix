@@ -1,0 +1,171 @@
+﻿{{ 'genetix-ingredient.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'genetix-ingredient.js' | asset_url }}" defer></script>
+<section id="{{ section.settings.anchor_id | default: section.id }}" class="gx-ingredient gx-nav{% if section.settings.sticky == false %} gx-nav--static{% endif %}" style="--gxi-bg:{{ section.settings.background }};--gxi-text:{{ section.settings.text_color }};--gxi-accent:{{ section.settings.accent_color }};--gxi-sticky-offset:{{ section.settings.sticky_offset }}px;">
+<nav class="gxi-nav" data-gxi-nav aria-label="Ingredient sections"><div class="gxi-nav__items">{% for block in section.blocks %}<a class="gxi-nav__link" href="{% if block.settings.link != blank %}{{ block.settings.link }}{% else %}#{{ block.settings.target | remove: '#' | escape }}{% endif %}" data-gxi-target="{{ block.settings.target | remove: '#' | escape }}" style="--gxi-link-color:{{ block.settings.text_color }};--gxi-link-active:{{ block.settings.active_color }}" {{ block.shopify_attributes }}>{% if block.settings.icon %}{{ block.settings.icon | image_url: width: 80 | image_tag: class: 'gxi-nav__icon', widths: '40,80', sizes: '1em', alt: '' }}{% endif %}{% render 'genetix-inline-image', content: block.settings.label, image: block.settings.inline_image, image_scale: block.settings.inline_image_scale, image_alt: block.settings.inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'text' %}</a>{% endfor %}</div></nav>
+</section>
+{% schema %}
+{
+  "name": "Ingredient navigation",
+  "settings": [
+    {
+      "type": "text",
+      "id": "anchor_id",
+      "label": "Anchor id",
+      "default": "ingredient-nav"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#121E4E"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#3B93C4"
+    },
+    {
+      "type": "checkbox",
+      "id": "sticky",
+      "label": "Sticky",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "sticky_offset",
+      "label": "Sticky offset",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 80,
+      "unit": "px"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Ingredient navigation",
+      "blocks": [
+        {
+          "type": "item",
+          "settings": {
+            "label": "GHK-Cu",
+            "target": "ghk-cu"
+          }
+        },
+        {
+          "type": "item",
+          "settings": {
+            "label": "Salmon PDRN+",
+            "target": "salmon-pdrn"
+          }
+        },
+        {
+          "type": "item",
+          "settings": {
+            "label": "PAL-150",
+            "target": "pal-150"
+          }
+        },
+        {
+          "type": "item",
+          "settings": {
+            "label": "Niacinamide",
+            "target": "niacinamide"
+          }
+        },
+        {
+          "type": "item",
+          "settings": {
+            "label": "Hyaluronic Acid",
+            "target": "hyaluronic-acid"
+          }
+        },
+        {
+          "type": "item",
+          "settings": {
+            "label": "Formula Synergy",
+            "target": "formula-synergy"
+          }
+        },
+        {
+          "type": "item",
+          "settings": {
+            "label": "VIP Access",
+            "target": "vip-access"
+          }
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label",
+          "default": "GHK-Cu"
+        },
+        {
+          "type": "text",
+          "id": "target",
+          "label": "Target",
+          "default": "ghk-cu"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link"
+        },
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "Text color",
+          "default": "#121E4E"
+        },
+        {
+          "type": "color",
+          "id": "active_color",
+          "label": "Active color",
+          "default": "#3B93C4"
+        },
+        {
+          "type": "image_picker",
+          "id": "inline_image",
+          "label": "Inline image"
+        },
+        {
+          "type": "range",
+          "id": "inline_image_scale",
+          "label": "Inline image scale",
+          "min": 50,
+          "max": 200,
+          "step": 5,
+          "default": 100,
+          "unit": "%"
+        },
+        {
+          "type": "text",
+          "id": "inline_image_alt",
+          "label": "Inline image alt",
+          "default": "GENETIX PEPTIDES"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

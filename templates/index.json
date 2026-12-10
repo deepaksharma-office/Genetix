@@ -40,7 +40,7 @@
           "type": "text",
           "name": "t:names.heading",
           "settings": {
-            "text": "<h2>Medical-Grade Skin Longevity Line</h2>",
+            "text": "<h2>Scientifically Formulated Skin Longevity Line</h2>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -124,6 +124,7 @@
         },
         "subheading": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "<p>GHK-Cu Skin & Scalp Matrix</p>",
             "inline_image_scale": 100,
@@ -138,12 +139,13 @@
         "description": {
           "type": "text",
           "settings": {
-            "text": "<p>Most skincare brands sell watered-down formulas that sit on the surface. GENETIX PEPTIDES engineers advanced, lipid-stabilized matrices designed to penetrate the oil barrier and remodel the skin from the deep dermis up.</p>",
+            "text": "<p>Most skincare brands sell watered-down formulas that sit on the surface. [image] PEPTIDES engineers high-purity GHK-Cu inside lipid-stabilized matrices designed to keep active peptides stable and support targeted delivery for visible skin vitality and longevity.</p>",
+            "inline_image": "shopify://shop_images/ef7a204eecad8294f92f65a9558141e230facf17_ede90196-8c3d-4c64-b69c-56fa53144c6f.png",
             "inline_image_scale": 100,
             "inline_image_alt": "GENETIX",
             "style": "body",
             "color": "#173c48",
-            "bg_color": "#ffffffa8",
+            "bg_color": "rgba(0,0,0,0)",
             "font_size": 14,
             "font_size_mobile": 14
           }
@@ -251,7 +253,7 @@
         "cruelty": {
           "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Cruelty-Free-Rabbit.png",
+            "image": "shopify://shop_images/Group_38.svg",
             "heading": "Cruelty free",
             "heading_font_size": 16,
             "text": "A considered approach to care, without unnecessary compromises.",
@@ -263,7 +265,7 @@
           "type": "item",
           "settings": {
             "image": "shopify://shop_images/Icon-flask-58.png",
-            "heading": "Laboratory Tested",
+            "heading": "Clinically Tested",
             "heading_font_size": 16,
             "text": "A focus on quality, consistency, and the details of the formula.",
             "link_label": "",
@@ -323,235 +325,156 @@
         "padding_bottom": 52
       }
     },
-    "genetix_product": {
-      "type": "genetix-featured-product",
+    "genetix_custom_featured_product_FgaJFm": {
+      "type": "genetix-custom-featured-product",
       "blocks": {
-        "eyebrow": {
-          "type": "genetix-product-eyebrow",
+        "eyebrow_hUXBfC": {
+          "type": "eyebrow",
           "settings": {
-            "text": "THE DAILY ESSENTIAL"
-          },
-          "blocks": {}
+            "text": "THE DAILY ESSENTIAL",
+            "font_size": 12,
+            "color": ""
+          }
         },
-        "image_btRiR7": {
-          "type": "image",
-          "name": "t:names.image",
+        "brand_image_J3nxdh": {
+          "type": "brand_image",
           "settings": {
             "image": "shopify://shop_images/ef7a204eecad8294f92f65a9558141e230facf17.png",
-            "link": "",
-            "image_ratio": "adapt",
-            "width": "fit-content",
-            "custom_width": 100,
-            "width_mobile": "fit-content",
-            "custom_width_mobile": 100,
-            "height": "fit",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_color": "",
-            "border_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
+            "content_size": 180,
+            "alignment": "left"
+          }
         },
-        "text_GHdNrL": {
-          "type": "text",
-          "name": "t:names.heading",
+        "meta_CbieUK": {
+          "type": "meta",
           "settings": {
             "text": "<p>GHK-Cu Skin & Scalp Matrix</p>",
-            "width": "fit-content",
-            "max_width": "none",
-            "alignment": "left",
-            "type_preset": "custom",
-            "font": "var(--font-body--family)",
-            "font_size": "2rem",
-            "line_height": "normal",
-            "letter_spacing": "normal",
-            "case": "none",
-            "wrap": "pretty",
-            "text_color": "",
-            "background": false,
-            "background_color": "#00000026",
-            "corner_radius": 0,
-            "padding-block-start": 0,
-            "padding-block-end": 0,
-            "padding-inline-start": 0,
-            "padding-inline-end": 0
-          },
-          "blocks": {}
+            "font_size": 24,
+            "color": ""
+          }
         },
-        "meta": {
-          "type": "genetix-product-text",
+        "meta_yDfJiY": {
+          "type": "meta",
           "settings": {
             "text": "<p>2 fl oz / 59 ml · Skin + Scalp</p>",
-            "style": "meta"
-          },
-          "blocks": {}
+            "font_size": 14,
+            "color": ""
+          }
         },
-        "price": {
-          "type": "genetix-product-price",
+        "price_3e4hCx": {
+          "type": "price",
           "settings": {
-            "currency_label": "USD"
-          },
-          "blocks": {}
+            "font_size": 24,
+            "color": ""
+          }
         },
-        "description": {
-          "type": "genetix-product-description",
+        "description_FpCqpM": {
+          "type": "description",
           "settings": {
+            "source": "custom",
+            "custom_text": "<p>THE [image] MATRIC SCIENCE, NOT WORDS 2% Pure GHK-Cu Complex: Reconstituted from 99% pure cosmetic-grade crystals into a high-performance Hyaluronic Acid matris base for rapid dermal absorption. 6% PAL-150 Matrikine Complex: Infused with lipophilic palmitic fatty acid tails that act like a Trojan Horse, seamlessly bypassing the skin's oil barrier.</p>",
             "inline_image": "shopify://shop_images/ef7a204eecad8294f92f65a9558141e230facf17_ede90196-8c3d-4c64-b69c-56fa53144c6f.png",
-            "inline_image_scale": 150
-          },
-          "blocks": {}
+            "image_size": 72,
+            "font_size": 14,
+            "color": ""
+          }
         },
-        "impact_ghk": {
-          "type": "genetix-product-impact",
+        "impact_metrics_BiihLJ": {
+          "type": "impact_metrics",
           "settings": {
-            "value": "2%",
-            "label": "GHK-Cu"
-          },
-          "blocks": {}
+            "number_1": "2%",
+            "label_1": "GHK-Cu",
+            "number_2": "6%",
+            "label_2": "PAL-150",
+            "number_3": "3%",
+            "label_3": "Niacinamide",
+            "number_4": "0.5%",
+            "label_4": "PDRN+",
+            "number_5": "",
+            "label_5": "",
+            "number_6": "",
+            "label_6": "",
+            "number_size": 18,
+            "label_size": 12,
+            "color": ""
+          }
         },
-        "impact_pal": {
-          "type": "genetix-product-impact",
-          "settings": {
-            "value": "6%",
-            "label": "PAL-150"
-          },
-          "blocks": {}
-        },
-        "impact_niacinamide": {
-          "type": "genetix-product-impact",
-          "settings": {
-            "value": "3%",
-            "label": "Niacinamide"
-          },
-          "blocks": {}
-        },
-        "impact_pdrn": {
-          "type": "genetix-product-impact",
-          "settings": {
-            "value": "0.25%",
-            "label": "PDRN+"
-          },
-          "blocks": {}
-        },
-        "variant": {
-          "type": "genetix-product-variant-selector",
-          "settings": {
-            "label": "Choose an option"
-          },
-          "blocks": {}
-        },
-        "quantity": {
-          "type": "genetix-product-quantity",
-          "settings": {},
-          "blocks": {}
-        },
-        "add": {
-          "type": "genetix-product-add-button",
-          "settings": {
-            "label": "Add to bag",
-            "show_price": true,
-            "show_arrow": true,
-            "background": "#153640",
-            "color": "#ffffff"
-          },
-          "blocks": {}
-        },
-        "buy": {
-          "type": "genetix-product-buy-button",
-          "settings": {
-            "label": "Buy",
-            "show_arrow": true
-          },
-          "blocks": {}
-        },
-        "secure_checkout": {
-          "type": "genetix-product-icon-text",
+        "icon_text_BMB7fj": {
+          "type": "icon_text",
           "settings": {
             "icon": "shield",
-            "text": "Secure checkout"
-          },
-          "blocks": {}
+            "text": "Secure checkout",
+            "icon_size": 18,
+            "text_size": 14,
+            "color": ""
+          }
         },
-        "insured_shipping": {
-          "type": "genetix-product-icon-text",
+        "icon_text_gfmEGR": {
+          "type": "icon_text",
           "settings": {
             "icon": "truck",
-            "text": "Free insured U.S. shipping"
-          },
-          "blocks": {}
+            "text": "Free insured U.S. shipping",
+            "icon_size": 18,
+            "text_size": 14,
+            "color": ""
+          }
         },
-        "details": {
-          "type": "genetix-product-accordion",
+        "buy_button_mQCAqC": {
+          "type": "buy_button",
+          "settings": {}
+        },
+        "accordion_77DqHi": {
+          "type": "accordion",
           "settings": {
             "heading": "Formula & ingredients",
-            "content": "<p>Add product details here.</p>"
-          },
-          "blocks": {}
+            "content": "<p>Add product details here.</p>",
+            "font_size": 14,
+            "color": ""
+          }
         },
-        "quality": {
-          "type": "genetix-product-accordion",
+        "accordion_rLfxMj": {
+          "type": "accordion",
           "settings": {
-            "heading": "Quality & laboratory testing",
-            "content": "<p>Add product details here.</p>"
-          },
-          "blocks": {}
+            "heading": "Quality & clinical testing",
+            "content": "<p>Add product details here.</p>",
+            "font_size": 14,
+            "color": ""
+          }
         },
-        "shipping": {
-          "type": "genetix-product-accordion",
+        "accordion_yCjeCU": {
+          "type": "accordion",
           "settings": {
             "heading": "Shipping & fulfillment",
-            "content": "<p>Add product details here.</p>"
-          },
-          "blocks": {}
-        },
-        "gallery": {
-          "type": "_genetix-product-gallery",
-          "static": true,
-          "settings": {
-            "label": "GHK-Cu SCALP MATRIX",
-            "show_thumbnails": true
-          },
-          "blocks": {}
+            "content": "<p>Add product details here.</p>",
+            "font_size": 14,
+            "color": ""
+          }
         }
       },
       "block_order": [
-        "eyebrow",
-        "image_btRiR7",
-        "text_GHdNrL",
-        "meta",
-        "price",
-        "description",
-        "impact_ghk",
-        "impact_pal",
-        "impact_niacinamide",
-        "impact_pdrn",
-        "variant",
-        "quantity",
-        "add",
-        "buy",
-        "secure_checkout",
-        "insured_shipping",
-        "details",
-        "quality",
-        "shipping"
+        "eyebrow_hUXBfC",
+        "brand_image_J3nxdh",
+        "meta_CbieUK",
+        "meta_yDfJiY",
+        "price_3e4hCx",
+        "description_FpCqpM",
+        "impact_metrics_BiihLJ",
+        "icon_text_BMB7fj",
+        "icon_text_gfmEGR",
+        "buy_button_mQCAqC",
+        "accordion_77DqHi",
+        "accordion_rLfxMj",
+        "accordion_yCjeCU"
       ],
+      "name": "Custom Featured",
       "settings": {
         "product": "genetix-peptides",
-        "gallery_position": "left",
-        "sticky_gallery": true,
-        "section_width": "page",
+        "gallery_label": "SKIN + SCALP MATRIX",
+        "add_label": "Add to bag",
         "background": "#ffffff",
-        "media_background": "#eef8fb",
         "text_color": "#173c48",
-        "padding_top": 52,
-        "padding_bottom": 52,
-        "padding_top_mobile": 40,
-        "padding_bottom_mobile": 40
+        "media_background": "#eef6f9",
+        "padding_top": 48,
+        "padding_bottom": 48
       }
     },
     "genetix_ledger": {
@@ -793,7 +716,7 @@
         "eyebrow_image_alt": "GENETIX",
         "title_image_width": 100,
         "heading": "Less noise.\nMore intention.",
-        "text": "<p>We believe true skin longevity begins with a precision, scientifically crafted formula.</p>",
+        "text": "<p>We believe true skin longevity begins with a precision, scientifically crafted formula. Our approach goes beyond choosing high-purity ingredients—we focus on how they’re preserved and delivered to the skin. Carefully selected ingredients. One precision formula, engineered for results.</p>",
         "text_inline_image_scale": 100,
         "text_inline_image_alt": "GENETIX",
         "secondary_text": "<p>Precision in formulation. Purpose in every ingredient.</p>",
@@ -828,7 +751,7 @@
         "two": {
           "type": "entry",
           "settings": {
-            "heading": "Laboratory Tested",
+            "heading": "Clinically Tested",
             "text": "Quality at the core of the matrix."
           }
         },
@@ -883,7 +806,7 @@
           "type": "evidence",
           "settings": {
             "icon": "flask",
-            "text": "Laboratory tested"
+            "text": "Clinically Tested"
           }
         },
         "documentation": {
@@ -894,7 +817,7 @@
             "eyebrow_image_scale": 100,
             "eyebrow_image_alt": "GENETIX",
             "icon": "document",
-            "heading": "Laboratory testing\n& lab reports",
+            "heading": "Clinically tested",
             "text": "<p>Explore our testing documentation when the reports are published.</p>",
             "status_icon": "clock",
             "status_text": "Reports coming soon",
@@ -916,9 +839,9 @@
         "documentation"
       ],
       "settings": {
-        "eyebrow": "QUALITY + LABORATORY TESTING",
+        "eyebrow": "QUALITY CLINICAL TESTING",
         "heading": "Evidence matters.\nQuality comes first.",
-        "text": "<p>Our manufacturing and testing standards are central to the GENETIX PEPTIDES matrix. Laboratory testing and lab reports will be published in this dedicated section.</p>",
+        "text": "<p>Our manufacturing and testing standards are central to the GENETIX PEPTIDES matrix. Clinically testing and lab reports will be published in this dedicated section.</p>",
         "text_inline_image_scale": 100,
         "text_inline_image_alt": "GENETIX",
         "background": "#eef8fb",
@@ -1253,7 +1176,7 @@
     "section_bHjYh6",
     "genetix_hero",
     "genetix_icons",
-    "genetix_product",
+    "genetix_custom_featured_product_FgaJFm",
     "genetix_ledger",
     "genetix_vault",
     "genetix_daily",

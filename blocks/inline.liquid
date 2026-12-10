@@ -1,0 +1,311 @@
+
+{%- liquid
+  assign bs = block.settings
+  assign image_scale = bs.image_size | divided_by: 100.0
+  assign mobile_image_scale = bs.mobile_image_size | divided_by: 100.0
+-%}
+
+{%- capture inline_image -%}
+  {%- if bs.image != blank -%}
+    <img
+      src="{{ bs.image | image_url: width: 600 }}"
+      alt="{{ bs.image.alt | escape }}"
+      width="{{ bs.image.width }}"
+      height="{{ bs.image.height }}"
+      class="inline-image-block__image"
+      loading="lazy"
+    >
+  {%- endif -%}
+{%- endcapture -%}
+
+<div
+  id="InlineImage-{{ block.id }}"
+  class="inline-image-block"
+  style="
+    --ii-text-size: {{ bs.text_size }}px;
+    --ii-mobile-text-size: {{ bs.mobile_text_size }}px;
+    --ii-image-size: {{ image_scale }}em;
+    --ii-mobile-image-size: {{ mobile_image_scale }}em;
+    --ii-image-spacing: {{ bs.image_spacing }}px;
+    --ii-image-radius: {{ bs.image_radius }}px;
+    --ii-text-align: {{ bs.text_alignment }};
+    --ii-image-align: {{ bs.image_alignment }};
+    --ii-line-height: {{ bs.line_height }};
+    --ii-text-weight: {{ bs.font_weight }};
+    --ii-text-color: {{ bs.text_color }};
+    --ii-padding-top: {{ bs.padding_top }}px;
+    --ii-padding-bottom: {{ bs.padding_bottom }}px;
+  "
+  {{ block.shopify_attributes }}
+>
+  {%- if bs.text != blank -%}
+    <div class="inline-image-block__content rte">
+      {{ bs.text | replace: '[image]', inline_image }}
+    </div>
+  {%- endif -%}
+</div>
+
+{% stylesheet %}
+  .inline-image-block {
+    width: 100%;
+    padding-top: var(--ii-padding-top);
+    padding-bottom: var(--ii-padding-bottom);
+  }
+
+  .inline-image-block .inline-image-block__content {
+    font-size: var(--ii-text-size);
+    line-height: var(--ii-line-height);
+    font-weight: var(--ii-text-weight);
+    text-align: var(--ii-text-align);
+    color: var(--ii-text-color);
+    overflow-wrap: break-word;
+  }
+
+  .inline-image-block__content p {
+    font-size: inherit;
+    line-height: inherit;
+    font-weight: inherit;
+    color: inherit;
+    margin: 0;
+  }
+
+  .inline-image-block__content p + p {
+    margin-top: 0.5em;
+  }
+
+  .inline-image-block__content img.inline-image-block__image {
+    display: inline-block;
+    height: var(--ii-image-size);
+    width: auto;
+    max-width: 100%;
+    max-height: none;
+    object-fit: contain;
+    vertical-align: var(--ii-image-align);
+    border-radius: var(--ii-image-radius);
+    margin: 0 var(--ii-image-spacing);
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .inline-image-block__content h1,
+  .inline-image-block__content h2,
+  .inline-image-block__content h3,
+  .inline-image-block__content h4,
+  .inline-image-block__content h5,
+  .inline-image-block__content h6 {
+    color: inherit;
+  }
+
+  @media screen and (max-width: 749px) {
+    .inline-image-block .inline-image-block__content {
+      font-size: var(--ii-mobile-text-size);
+    }
+
+    .inline-image-block__content img.inline-image-block__image {
+      height: var(--ii-mobile-image-size);
+      width: auto;
+    }
+  }
+{% endstylesheet %}
+
+
+{% schema %}
+{
+  "name": "Inline Image",
+  "tag": null,
+  "settings": [
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Rich text",
+      "default": "<p>Discover our [image] amazing collection.</p>",
+      "info": "Add [image] anywhere in your text to display the selected image."
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Inline image"
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "range",
+      "id": "text_size",
+      "label": "Desktop text size",
+      "min": 12,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "mobile_text_size",
+      "label": "Mobile text size",
+      "min": 10,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "default": 24
+    },
+    {
+      "type": "range",
+      "id": "line_height",
+      "label": "Line height",
+      "min": 1,
+      "max": 2.5,
+      "step": 0.1,
+      "default": 1.4
+    },
+    {
+      "type": "select",
+      "id": "font_weight",
+      "label": "Font weight",
+      "options": [
+        {
+          "value": "300",
+          "label": "Light"
+        },
+        {
+          "value": "400",
+          "label": "Regular"
+        },
+        {
+          "value": "500",
+          "label": "Medium"
+        },
+        {
+          "value": "600",
+          "label": "Semi bold"
+        },
+        {
+          "value": "700",
+          "label": "Bold"
+        },
+        {
+          "value": "800",
+          "label": "Extra bold"
+        }
+      ],
+      "default": "400"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#121212"
+    },
+    {
+      "type": "text_alignment",
+      "id": "text_alignment",
+      "label": "Text alignment",
+      "default": "center"
+    },
+    {
+      "type": "header",
+      "content": "Image settings"
+    },
+    {
+      "type": "range",
+      "id": "image_size",
+      "label": "Desktop image size",
+      "min": 25,
+      "max": 300,
+      "step": 5,
+      "unit": "%",
+      "default": 100,
+      "info": "100% matches the surrounding text font size."
+    },
+    {
+      "type": "range",
+      "id": "mobile_image_size",
+      "label": "Mobile image size",
+      "min": 25,
+      "max": 300,
+      "step": 5,
+      "unit": "%",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "image_spacing",
+      "label": "Image horizontal spacing",
+      "min": 0,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "default": 4
+    },
+    {
+      "type": "range",
+      "id": "image_radius",
+      "label": "Image border radius",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "select",
+      "id": "image_alignment",
+      "label": "Image vertical alignment",
+      "options": [
+        {
+          "value": "middle",
+          "label": "Middle"
+        },
+        {
+          "value": "baseline",
+          "label": "Baseline"
+        },
+        {
+          "value": "text-top",
+          "label": "Text top"
+        },
+        {
+          "value": "text-bottom",
+          "label": "Text bottom"
+        }
+      ],
+      "default": "middle"
+    },
+    {
+      "type": "header",
+      "content": "Block spacing"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "Inline Image",
+      "category": "Text"
+    }
+  ]
+}
+{% endschema %}

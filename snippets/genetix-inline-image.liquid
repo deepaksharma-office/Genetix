@@ -1,0 +1,26 @@
+{% doc %}
+  Renders editable text and replaces every [image] token with an inline image or fallback brand text.
+  @param {string} content - Plain text or Shopify rich text content.
+  @param {image} image - Optional merchant-selected inline image.
+  @param {number} [image_scale] - Image height as a percentage of the parent font size.
+  @param {string} [image_alt] - Accessible image alternative text.
+  @param {string} fallback_text - Text shown when no image is selected.
+  @param {string} content_type - Use text to escape plain text, or richtext to preserve Shopify markup.
+  @example
+  {% render 'genetix-inline-image', content: section.settings.heading, image: section.settings.heading_inline_image, image_scale: section.settings.heading_inline_image_scale, image_alt: section.settings.heading_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'text' %}
+{% enddoc %}
+{% liquid
+  assign inline_content = content | default: ''
+  if content_type != 'richtext'
+    assign inline_content = inline_content | escape
+  endif
+  assign inline_fallback = fallback_text | default: 'GENETIX PEPTIDES' | escape
+  assign inline_scale = image_scale | default: 100 | divided_by: 100.0
+%}
+{% if image != blank %}
+  {% capture inline_style %}--genetix-inline-scale:{{ inline_scale }};{% endcapture %}
+  {% capture inline_markup %}{{ image | image_url: width: 600 | image_tag: class: 'genetix-inline-image', widths: '200, 400, 600', sizes: '8em', loading: 'lazy', alt: image_alt, style: inline_style }}{% endcapture %}
+{% else %}
+  {% assign inline_markup = inline_fallback %}
+{% endif %}
+{{ inline_content | replace: '[image]', inline_markup }}

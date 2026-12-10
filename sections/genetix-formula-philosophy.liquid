@@ -1,0 +1,279 @@
+﻿{{ 'genetix-ingredient.css' | asset_url | stylesheet_tag }}
+<section id="{{ section.settings.anchor_id | default: section.id }}" class="gx-ingredient gx-philosophy" style="--gxi-bg:{{ section.settings.background }};--gxi-text:{{ section.settings.text_color }};--gxi-accent:{{ section.settings.accent_color }};--gxi-pt:{{ section.settings.padding_top }}px;--gxi-pb:{{ section.settings.padding_bottom }}px;--gxi-ptm:{{ section.settings.padding_top_mobile }}px;--gxi-pbm:{{ section.settings.padding_bottom_mobile }}px;--gxi-width:{{ section.settings.content_width }}px;--gxi-h-size:{{ section.settings.heading_size }}px;--gxi-h-size-mobile:{{ section.settings.heading_size_mobile }}px;--gxi-body-size:{{ section.settings.body_size }}px;--gxi-gap:{{ section.settings.gap }}px;--gxi-radius:{{ section.settings.radius }}px;--gxi-image-width:{{ section.settings.image_width }}%;"><div class="gxi-wrap"><div class="gxi-split{% if section.settings.image_side == 'right' %} gxi-split--reverse{% endif %}" data-gxi-reveal><div class="gxi-media">{% if section.settings.image %}{% if section.settings.mobile_image %}<picture><source media="(max-width:749px)" srcset="{{ section.settings.mobile_image | image_url: width: 900 }}">{{ section.settings.image | image_url: width: 1500 | image_tag: widths: '500,750,1000,1250,1500', sizes: '(min-width: 750px) 50vw, 100vw', loading: 'lazy', alt: section.settings.image_alt }}</picture>{% else %}{{ section.settings.image | image_url: width: 1500 | image_tag: widths: '500,750,1000,1250,1500', sizes: '(min-width: 750px) 50vw, 100vw', loading: 'lazy', alt: section.settings.image_alt }}{% endif %}{% else %}<div class="gxi-placeholder" aria-hidden="true"><span>FORMULA / 01</span></div>{% endif %}</div><div class="gxi-copy"><p class="gxi-eyebrow">{% render 'genetix-inline-image', content: section.settings.eyebrow, image: section.settings.eyebrow_inline_image, image_scale: section.settings.eyebrow_inline_image_scale, image_alt: section.settings.eyebrow_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'text' %}</p><h2 class="gxi-heading">{% render 'genetix-inline-image', content: section.settings.heading, image: section.settings.heading_inline_image, image_scale: section.settings.heading_inline_image_scale, image_alt: section.settings.heading_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'text' %}</h2><div class="gxi-description rte">{% render 'genetix-inline-image', content: section.settings.description, image: section.settings.description_inline_image, image_scale: section.settings.description_inline_image_scale, image_alt: section.settings.description_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'richtext' %}</div>{% if section.settings.button_label != blank %}<a class="gxi-button" href="{{ section.settings.button_link | default: '#ingredient-overview' }}">{{ section.settings.button_label | escape }}</a>{% endif %}</div></div></div></section>
+{% schema %}
+{
+  "name": "Formulation philosophy",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "WHY WE FORMULATED [image]"
+    },
+    {
+      "type": "image_picker",
+      "id": "eyebrow_inline_image",
+      "label": "Eyebrow inline image"
+    },
+    {
+      "type": "range",
+      "id": "eyebrow_inline_image_scale",
+      "label": "Eyebrow inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow_inline_image_alt",
+      "label": "Eyebrow inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "A More Considered Approach to Skin & Scalp Care."
+    },
+    {
+      "type": "image_picker",
+      "id": "heading_inline_image",
+      "label": "Heading inline image"
+    },
+    {
+      "type": "range",
+      "id": "heading_inline_image_scale",
+      "label": "Heading inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "heading_inline_image_alt",
+      "label": "Heading inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "<p>[image] was developed with a focus on ingredient quality, formulation precision, and a full-size serum experience. Our flagship formula brings together selected peptides, Salmon PDRN+, niacinamide, and hyaluronic acid in a 60 mL bottle.</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "description_inline_image",
+      "label": "Description inline image"
+    },
+    {
+      "type": "range",
+      "id": "description_inline_image_scale",
+      "label": "Description inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "description_inline_image_alt",
+      "label": "Description inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#F7F9FC"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#121E4E"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#3B93C4"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding top",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding top mobile",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding bottom mobile",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_width",
+      "label": "Content width",
+      "min": 300,
+      "max": 1800,
+      "step": 20,
+      "default": 1200,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading size",
+      "min": 20,
+      "max": 120,
+      "step": 1,
+      "default": 48,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "label": "Heading size mobile",
+      "min": 16,
+      "max": 72,
+      "step": 1,
+      "default": 34,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "body_size",
+      "label": "Body size",
+      "min": 12,
+      "max": 36,
+      "step": 1,
+      "default": 17,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "gap",
+      "label": "Gap",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "radius",
+      "label": "Radius",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 12,
+      "unit": "px"
+    },
+    {
+      "type": "text",
+      "id": "anchor_id",
+      "label": "Anchor id",
+      "default": "formula-philosophy"
+    },
+    {
+      "type": "checkbox",
+      "id": "animate",
+      "label": "Animate",
+      "default": true
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "Mobile image"
+    },
+    {
+      "type": "text",
+      "id": "image_alt",
+      "label": "Image alt",
+      "default": "Laboratory and serum"
+    },
+    {
+      "type": "select",
+      "id": "image_side",
+      "label": "Image side",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "range",
+      "id": "image_width",
+      "label": "Image width",
+      "min": 20,
+      "max": 100,
+      "step": 1,
+      "default": 50,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Explore the formula"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Formulation philosophy"
+    }
+  ]
+}
+{% endschema %}
+

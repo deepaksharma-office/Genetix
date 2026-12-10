@@ -1,0 +1,311 @@
+﻿{{ 'genetix-ingredient.css' | asset_url | stylesheet_tag }}
+<section id="{{ section.settings.anchor_id | default: section.id }}" class="gx-ingredient gx-hero{% if section.settings.animate %} gx-reveal-enabled{% endif %}" style="--gxi-bg:{{ section.settings.background }};--gxi-text:{{ section.settings.text_color }};--gxi-accent:{{ section.settings.accent_color }};--gxi-pt:{{ section.settings.padding_top }}px;--gxi-pb:{{ section.settings.padding_bottom }}px;--gxi-ptm:{{ section.settings.padding_top_mobile }}px;--gxi-pbm:{{ section.settings.padding_bottom_mobile }}px;--gxi-width:{{ section.settings.content_width }}px;--gxi-h-size:{{ section.settings.heading_size | default: 48 }}px;--gxi-h-size-mobile:{{ section.settings.heading_size_mobile | default: 34 }}px;--gxi-body-size:{{ section.settings.body_size | default: 17 }}px;--gxi-gap:{{ section.settings.gap | default: 32 }}px;--gxi-radius:{{ section.settings.radius | default: 12 }}px;--gxi-hero-height:{{ section.settings.hero_height }}px;--gxi-hero-height-mobile:{{ section.settings.hero_height_mobile }}px;--gxi-overlay:{{ section.settings.overlay_opacity | divided_by: 100.0 }};--gxi-product-width:{{ section.settings.product_width }}%;"><div class="gxi-wrap">
+<div class="gxi-hero__backdrop">{% if section.settings.background_image %}{{ section.settings.background_image | image_url: width: 2400 | image_tag: class: 'gxi-hero__image', widths: '750, 1100, 1500, 2000, 2400', sizes: '100vw', loading: 'eager', fetchpriority: 'high', alt: '' }}{% endif %}<span class="gxi-hero__overlay"></span></div><div class="gxi-hero__content" data-gxi-reveal>{% if section.settings.eyebrow != blank %}<p class="gxi-eyebrow">{% render 'genetix-inline-image', content: section.settings.eyebrow, image: section.settings.eyebrow_inline_image, image_scale: section.settings.eyebrow_inline_image_scale, image_alt: section.settings.eyebrow_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'text' %}</p>{% endif %}<h1 class="gxi-heading">{% render 'genetix-inline-image', content: section.settings.heading, image: section.settings.heading_inline_image, image_scale: section.settings.heading_inline_image_scale, image_alt: section.settings.heading_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'text' %}</h1><div class="gxi-description rte">{% render 'genetix-inline-image', content: section.settings.description, image: section.settings.description_inline_image, image_scale: section.settings.description_inline_image_scale, image_alt: section.settings.description_inline_image_alt, fallback_text: 'GENETIX PEPTIDES', content_type: 'richtext' %}</div><div class="gxi-actions"><a class="gxi-button" href="#{{ section.settings.primary_target | remove: '#' | escape }}">{{ section.settings.primary_label | escape }}</a><a class="gxi-button gxi-button--outline" href="#{{ section.settings.secondary_target | remove: '#' | escape }}">{{ section.settings.secondary_label | escape }}</a></div></div>{% if section.settings.product_image %}{{ section.settings.product_image | image_url: width: 1000 | image_tag: class: 'gxi-hero__product', widths: '400, 600, 800, 1000', sizes: '(min-width: 750px) 35vw, 70vw', loading: 'eager', alt: section.settings.product_image_alt }}{% endif %}</div></section>
+{% schema %}
+{
+  "name": "Ingredient hero",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "THE SCIENCE BEHIND THE FORMULA"
+    },
+    {
+      "type": "image_picker",
+      "id": "eyebrow_inline_image",
+      "label": "Eyebrow inline image"
+    },
+    {
+      "type": "range",
+      "id": "eyebrow_inline_image_scale",
+      "label": "Eyebrow inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow_inline_image_alt",
+      "label": "Eyebrow inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Purity. Precision. Performance."
+    },
+    {
+      "type": "image_picker",
+      "id": "heading_inline_image",
+      "label": "Heading inline image"
+    },
+    {
+      "type": "range",
+      "id": "heading_inline_image_scale",
+      "label": "Heading inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "heading_inline_image_alt",
+      "label": "Heading inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "<p>Discover the science behind [image] and our advanced GHK-Cu + Salmon PDRN+ Skin &amp; Scalp Serum. A formulation developed around high-purity cosmetic-grade raw materials and a considered approach to skin and scalp care.</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "description_inline_image",
+      "label": "Description inline image"
+    },
+    {
+      "type": "range",
+      "id": "description_inline_image_scale",
+      "label": "Description inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "description_inline_image_alt",
+      "label": "Description inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#F7F9FC"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#121E4E"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#3B93C4"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding top",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding top mobile",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding bottom mobile",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_width",
+      "label": "Content width",
+      "min": 300,
+      "max": 1800,
+      "step": 20,
+      "default": 1200,
+      "unit": "px"
+    },
+    {
+      "type": "checkbox",
+      "id": "animate",
+      "label": "Animate",
+      "default": true
+    },
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Background image"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "Mobile image"
+    },
+    {
+      "type": "image_picker",
+      "id": "product_image",
+      "label": "Product image"
+    },
+    {
+      "type": "text",
+      "id": "product_image_alt",
+      "label": "Product image alt",
+      "default": "GENETIX PEPTIDES serum"
+    },
+    {
+      "type": "range",
+      "id": "hero_height",
+      "label": "Hero height",
+      "min": 300,
+      "max": 1200,
+      "step": 10,
+      "default": 700,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "hero_height_mobile",
+      "label": "Hero height mobile",
+      "min": 250,
+      "max": 900,
+      "step": 10,
+      "default": 550,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "label": "Overlay opacity",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 30,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "primary_label",
+      "label": "Primary label",
+      "default": "Explore the Ingredients"
+    },
+    {
+      "type": "text",
+      "id": "primary_target",
+      "label": "Primary target",
+      "default": "ingredient-overview"
+    },
+    {
+      "type": "text",
+      "id": "secondary_label",
+      "label": "Secondary label",
+      "default": "Join the VIP List"
+    },
+    {
+      "type": "text",
+      "id": "secondary_target",
+      "label": "Secondary target",
+      "default": "vip-access"
+    },
+    {
+      "type": "text",
+      "id": "anchor_id",
+      "label": "Anchor id",
+      "default": "ingredient-hero"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading size",
+      "min": 20,
+      "max": 120,
+      "step": 1,
+      "default": 48,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "label": "Heading size mobile",
+      "min": 16,
+      "max": 72,
+      "step": 1,
+      "default": 34,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "body_size",
+      "label": "Body size",
+      "min": 12,
+      "max": 36,
+      "step": 1,
+      "default": 17,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "gap",
+      "label": "Gap",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "radius",
+      "label": "Radius",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 12,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "product_width",
+      "label": "Product width",
+      "min": 20,
+      "max": 100,
+      "step": 1,
+      "default": 36,
+      "unit": "%"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Ingredient hero"
+    }
+  ]
+}
+{% endschema %}

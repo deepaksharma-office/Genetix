@@ -1,0 +1,332 @@
+{{ 'genetix-ingredient.css' | asset_url | stylesheet_tag }}
+<section id="{{ section.settings.anchor_id | default: section.id }}" class="gx-ingredient gx-compare" style="--gxi-bg:{{ section.settings.background }};--gxi-text:{{ section.settings.text_color }};--gxi-accent:{{ section.settings.accent_color }};--gxi-pt:{{ section.settings.padding_top }}px;--gxi-pb:{{ section.settings.padding_bottom }}px;--gxi-ptm:{{ section.settings.padding_top_mobile }}px;--gxi-pbm:{{ section.settings.padding_bottom_mobile }}px;--gxi-width:{{ section.settings.content_width }}px;--gxi-h-size:{{ section.settings.heading_size }}px;--gxi-h-size-mobile:{{ section.settings.heading_size_mobile }}px;--gxi-body-size:{{ section.settings.body_size }}px;--gxi-gap:{{ section.settings.gap }}px;--gxi-radius:{{ section.settings.radius }}px;"><div class="gxi-wrap"><div class="gxi-table-scroll"{% if section.settings.highlight_brand %} data-highlight-brand{% endif %} role="region" aria-label="Formula comparison" tabindex="0"><table class="gxi-table"><thead><tr><th scope="col">Feature</th><th scope="col">{% render 'genetix-inline-image', content: section.settings.brand_heading, image: section.settings.brand_heading_inline_image, image_scale: section.settings.brand_heading_inline_image_scale, fallback_text: 'GENETIX PEPTIDES', content_type: 'text' %}</th><th scope="col">{{ section.settings.standard_heading | escape }}</th></tr></thead><tbody>{% for block in section.blocks %}<tr {{ block.shopify_attributes }}><th scope="row">{{ block.settings.feature | escape }}</th><td>{{ block.settings.brand_value | escape }}</td><td>{{ block.settings.standard_value | escape }}</td></tr>{% endfor %}</tbody></table></div>{% if section.settings.disclaimer != blank %}<p class="gxi-note">{{ section.settings.disclaimer | escape }}</p>{% endif %}</div></section>
+{% schema %}
+{
+  "name": "Formula comparison",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "THE SCIENCE BEHIND THE FORMULA"
+    },
+    {
+      "type": "image_picker",
+      "id": "eyebrow_inline_image",
+      "label": "Eyebrow inline image"
+    },
+    {
+      "type": "range",
+      "id": "eyebrow_inline_image_scale",
+      "label": "Eyebrow inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow_inline_image_alt",
+      "label": "Eyebrow inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "More Than a Standard Serum Experience."
+    },
+    {
+      "type": "image_picker",
+      "id": "heading_inline_image",
+      "label": "Heading inline image"
+    },
+    {
+      "type": "range",
+      "id": "heading_inline_image_scale",
+      "label": "Heading inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "heading_inline_image_alt",
+      "label": "Heading inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "<p>Discover the formulation details and full-size bottle behind [image].</p>"
+    },
+    {
+      "type": "image_picker",
+      "id": "description_inline_image",
+      "label": "Description inline image"
+    },
+    {
+      "type": "range",
+      "id": "description_inline_image_scale",
+      "label": "Description inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "description_inline_image_alt",
+      "label": "Description inline image alt",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+      "default": "#F7F9FC"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#121E4E"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#3B93C4"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding top",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding bottom",
+      "min": 0,
+      "max": 200,
+      "step": 4,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Padding top mobile",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Padding bottom mobile",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_width",
+      "label": "Content width",
+      "min": 300,
+      "max": 1800,
+      "step": 20,
+      "default": 1200,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Heading size",
+      "min": 20,
+      "max": 120,
+      "step": 1,
+      "default": 48,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "label": "Heading size mobile",
+      "min": 16,
+      "max": 72,
+      "step": 1,
+      "default": 34,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "body_size",
+      "label": "Body size",
+      "min": 12,
+      "max": 36,
+      "step": 1,
+      "default": 17,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "gap",
+      "label": "Gap",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "radius",
+      "label": "Radius",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 12,
+      "unit": "px"
+    },
+    {
+      "type": "text",
+      "id": "anchor_id",
+      "label": "Anchor id",
+      "default": "formula-compare"
+    },
+    {
+      "type": "checkbox",
+      "id": "animate",
+      "label": "Animate",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "brand_heading",
+      "label": "Brand heading",
+      "default": "GENETIX PEPTIDES"
+    },
+    {
+      "type": "image_picker",
+      "id": "brand_heading_inline_image",
+      "label": "Brand heading inline image"
+    },
+    {
+      "type": "range",
+      "id": "brand_heading_inline_image_scale",
+      "label": "Brand heading inline image scale",
+      "min": 50,
+      "max": 200,
+      "step": 5,
+      "default": 100,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "standard_heading",
+      "label": "Standard heading",
+      "default": "Standard 1 oz Format"
+    },
+    {
+      "type": "checkbox",
+      "id": "highlight_brand",
+      "label": "Highlight brand",
+      "default": true
+    },
+    {
+      "type": "textarea",
+      "id": "disclaimer",
+      "label": "Disclaimer",
+      "default": "Product details and prices may change; refer to the current product page. Mobile visitors can scroll the table horizontally."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Formula comparison",
+      "blocks": [
+        {
+          "type": "row",
+          "settings": {
+            "feature": "Bottle size",
+            "brand_value": "60 mL",
+            "standard_value": "30 mL"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "feature": "Bottle volume",
+            "brand_value": "2 oz",
+            "standard_value": "1 oz"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "feature": "Featured formulation",
+            "brand_value": "GHK-Cu + Salmon PDRN+",
+            "standard_value": "Varies by product"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "feature": "VIP Founders pricing",
+            "brand_value": "$159",
+            "standard_value": "Not applicable"
+          }
+        },
+        {
+          "type": "row",
+          "settings": {
+            "feature": "Regular retail pricing",
+            "brand_value": "$189",
+            "standard_value": "Varies by product"
+          }
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "name": "Row",
+      "settings": [
+        {
+          "type": "text",
+          "id": "feature",
+          "label": "Feature",
+          "default": "Bottle size"
+        },
+        {
+          "type": "text",
+          "id": "brand_value",
+          "label": "Brand value",
+          "default": "60 mL / 2 oz"
+        },
+        {
+          "type": "text",
+          "id": "standard_value",
+          "label": "Standard value",
+          "default": "30 mL / 1 oz"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
