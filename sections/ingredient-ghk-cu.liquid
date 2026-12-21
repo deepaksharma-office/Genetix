@@ -1,0 +1,57 @@
+﻿{% comment %}
+  GHK-Cu ingredient section.
+  @example
+  Edit the section content and image using the Theme Editor.
+{% endcomment %}
+<section id="gx-{{ section.id }}" class="gx-ingredient gx-ingredient-ghk-cu" style="--gx-width:{{ section.settings.section_width }}px;--gx-bg:{{ section.settings.background }};--gx-text:{{ section.settings.text_color }};--gx-head:{{ section.settings.heading_color }};--gx-pt:{{ section.settings.padding_top }}px;--gx-pb:{{ section.settings.padding_bottom }}px;--gx-px:{{ section.settings.padding_x }}px;--gx-pxm:{{ section.settings.padding_x_mobile }}px;--gx-gap:{{ section.settings.content_gap }}px;--gx-gapm:{{ section.settings.content_gap_mobile }}px;--gx-title:{{ section.settings.heading_size }}px;--gx-titlem:{{ section.settings.heading_size_mobile }}px;--gx-body:{{ section.settings.body_size }}px;--gx-bodym:{{ section.settings.body_size_mobile }}px">
+<style>#gx-{{ section.id }}{background:var(--gx-bg);color:var(--gx-text);padding:var(--gx-pt) var(--gx-px) var(--gx-pb)}#gx-{{ section.id }} .inner{max-width:var(--gx-width);margin:auto;display:grid;gap:var(--gx-gap);align-items:center}#gx-{{ section.id }} h1,#gx-{{ section.id }} h2{color:var(--gx-head);font-size:var(--gx-title)}#gx-{{ section.id }} p,#gx-{{ section.id }} li{font-size:var(--gx-body);line-height:1.65}#gx-{{ section.id }} .ingredient-placeholder{aspect-ratio:4/3;width:{{ section.settings.image_width }}%;overflow:hidden}#gx-{{ section.id }} svg{width:100%;height:100%}@media(max-width:760px){#gx-{{ section.id }}{padding-inline:var(--gx-pxm)}#gx-{{ section.id }} .inner{gap:var(--gx-gapm)}#gx-{{ section.id }} h1,#gx-{{ section.id }} h2{font-size:var(--gx-titlem)}#gx-{{ section.id }} p,#gx-{{ section.id }} li{font-size:var(--gx-bodym)}}</style>
+<div class="inner">
+{% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'lazy' }}{% else %}<div class="ingredient-placeholder">{{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}</div>{% endif %}
+<div class="ingredient-copy"><h2>{{ section.settings.heading | escape }}</h2>{{ section.settings.content }}</div>
+</div></section>
+{% schema %}
+{"name":"GHK-Cu","settings":[{"type":"text","id":"heading","label":"Heading","default":"COPPER TRIPEPTIDE-1 â€” GHK-Cu"},{"type":"richtext","id":"content","label":"Content","default":"&lt;section class="ingredient-detail tint" id="ghk-cu" aria-labelledby="ghk-title"&gt;
+  &lt;div class="inner"&gt;
+    &lt;div class="intro"&gt;
+      &lt;figure class="intro-media flush"&gt;
+        
+      &lt;/figure&gt;
+      &lt;div class="intro-text"&gt;
+        
+        &lt;p class="tagline"&gt;Sourced from 99% Pure Cosmetic-Grade Crystals&lt;/p&gt;
+        &lt;p class="subtitle"&gt;Peptide Care for Skin, Scalp &amp;amp; Hair-Follicle Support&lt;/p&gt;
+        
+        &lt;p&gt;Copper Tripeptide-1, commonly known as GHK-Cu, combines copper with a peptide made from three amino acids: glycine, histidine, and lysine. The GHK peptide occurs naturally in the human body and has a strong affinity for copper.&lt;/p&gt;
+        &lt;p&gt;In skincare, GHK-Cu is valued for its skin-conditioning properties and research into collagen, elastin, visible signs of aging, and hair-follicle activity.&lt;/p&gt;
+        
+        &lt;p&gt;GHK-Cu is a key ingredient in our skin and scalp formula. We selected it for its conditioning properties and promising research into smoother, firmer-looking skin and hair-growth support. It complements our other ingredients to provide comprehensive care for the skin and scalp.&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="detail-extra"&gt;
+      &lt;div class="detail-columns"&gt;
+        &lt;div&gt;
+          
+          &lt;ul class="bullets"&gt;
+            &lt;li&gt;Collagen support: Laboratory studies show that GHK-Cu can encourage collagen production in skin cells. Collagen provides structural support and contributes to skinâ€™s strength and firmness.&lt;/li&gt;
+            &lt;li&gt;Elastin support: Cell studies have also demonstrated increased elastin production. Elastin helps skin stretch and rebound, making this research relevant to maintaining a supple, resilient appearance.&lt;/li&gt;
+            &lt;li&gt;Smoother-looking skin: Early human research on specific GHK-Cu skincare formulations has reported improvements in wrinkle appearance, supporting its potential for addressing visible signs of aging.&lt;/li&gt;
+            &lt;li&gt;Antioxidant potential: Laboratory research has demonstrated activity against certain processes involved in oxidative damage, contributing to scientific interest in GHK-Cu for skin care.&lt;/li&gt;
+            &lt;li&gt;Skin conditioning: GHK-Cu contributes to formulas designed to maintain skin in good condition and complement daily moisturizing care.&lt;/li&gt;
+          &lt;/ul&gt;
+        &lt;/div&gt;
+        &lt;div&gt;
+          
+          &lt;ul class="bullets"&gt;
+            &lt;li&gt;Scalp conditioning: Provides peptide-based skin conditioning for the scalp, complementing the moisturizing ingredients in our formula.&lt;/li&gt;
+            &lt;li&gt;Hair-follicle activity: Experimental research with GHK-Cu formulations has shown effects on biological signals involved in regulating follicle activity and hair growth.&lt;/li&gt;
+            &lt;li&gt;Active growth-phase support: Animal research using a specialized GHK-Cu delivery system has reported increased hair growth and encouraged follicles to enter the anagen phaseâ€”the active stage of the hair-growth cycle.&lt;/li&gt;
+            &lt;li&gt;Promising hair-count and thickness findings: A small human study of topical GHK-Cu reported improvements in eyebrow hair count and thickness after 12 weeks, adding to the research into its hair-growth potential.&lt;/li&gt;
+          &lt;/ul&gt;
+          
+          &lt;p&gt;We formulate with 99% pure, cosmetic-grade GHK-Cu crystals. This purity specification applies to the raw ingredient selected for our skin and scalp formula.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;"},{"type":"image_picker","id":"image","label":"Image"},{"type":"range","id":"section_width","label":"Maximum content width","min":600,"max":2600,"step":20,"default":1600,"unit":"px"},{"type":"color","id":"background","label":"Background","default":"#ffffff"},{"type":"color","id":"heading_color","label":"Heading color","default":"#173d4c"},{"type":"color","id":"text_color","label":"Text color","default":"#25343a"},{"type":"range","id":"padding_top","label":"Desktop top padding","min":0,"max":200,"step":2,"default":60,"unit":"px"},{"type":"range","id":"padding_bottom","label":"Desktop bottom padding","min":0,"max":200,"step":2,"default":60,"unit":"px"},{"type":"range","id":"padding_x","label":"Desktop side padding","min":0,"max":100,"step":2,"default":32,"unit":"px"},{"type":"range","id":"padding_x_mobile","label":"Mobile side padding","min":0,"max":100,"step":2,"default":20,"unit":"px"},{"type":"range","id":"content_gap","label":"Desktop content gap","min":0,"max":120,"step":2,"default":32,"unit":"px"},{"type":"range","id":"content_gap_mobile","label":"Mobile content gap","min":0,"max":120,"step":2,"default":24,"unit":"px"},{"type":"range","id":"heading_size","label":"Desktop heading size","min":16,"max":80,"step":1,"default":36,"unit":"px"},{"type":"range","id":"heading_size_mobile","label":"Mobile heading size","min":16,"max":60,"step":1,"default":28,"unit":"px"},{"type":"range","id":"body_size","label":"Desktop body size","min":12,"max":30,"step":1,"default":16,"unit":"px"},{"type":"range","id":"body_size_mobile","label":"Mobile body size","min":12,"max":24,"step":1,"default":14,"unit":"px"},{"type":"range","id":"image_width","label":"Image width","min":20,"max":100,"step":1,"default":68,"unit":"%"}],"presets":[{"name":"GHK-Cu"}]}
+{% endschema %}
