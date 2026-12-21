@@ -1,64 +1,375 @@
-﻿{% comment %}
-  PDRN+ ingredient section.
+{% comment %}
+  Section contract.
+  Renders pdrn+ content from the supplied Ingredients reference with configurable layout and color settings.
   @example
-  Edit the section content and image using the Theme Editor.
+  <!-- Add this section to the Ingredients page template. -->
 {% endcomment %}
-<section id="gx-{{ section.id }}" class="gx-ingredient gx-ingredient-pdrn" style="--gx-width:{{ section.settings.section_width }}px;--gx-bg:{{ section.settings.background }};--gx-text:{{ section.settings.text_color }};--gx-head:{{ section.settings.heading_color }};--gx-pt:{{ section.settings.padding_top }}px;--gx-pb:{{ section.settings.padding_bottom }}px;--gx-px:{{ section.settings.padding_x }}px;--gx-pxm:{{ section.settings.padding_x_mobile }}px;--gx-gap:{{ section.settings.content_gap }}px;--gx-gapm:{{ section.settings.content_gap_mobile }}px;--gx-title:{{ section.settings.heading_size }}px;--gx-titlem:{{ section.settings.heading_size_mobile }}px;--gx-body:{{ section.settings.body_size }}px;--gx-bodym:{{ section.settings.body_size_mobile }}px">
-<style>#gx-{{ section.id }}{background:var(--gx-bg);color:var(--gx-text);padding:var(--gx-pt) var(--gx-px) var(--gx-pb)}#gx-{{ section.id }} .inner{max-width:var(--gx-width);margin:auto;display:grid;gap:var(--gx-gap);align-items:center}#gx-{{ section.id }} h1,#gx-{{ section.id }} h2{color:var(--gx-head);font-size:var(--gx-title)}#gx-{{ section.id }} p,#gx-{{ section.id }} li{font-size:var(--gx-body);line-height:1.65}#gx-{{ section.id }} .ingredient-placeholder{aspect-ratio:4/3;width:{{ section.settings.image_width }}%;overflow:hidden}#gx-{{ section.id }} svg{width:100%;height:100%}@media(max-width:760px){#gx-{{ section.id }}{padding-inline:var(--gx-pxm)}#gx-{{ section.id }} .inner{gap:var(--gx-gapm)}#gx-{{ section.id }} h1,#gx-{{ section.id }} h2{font-size:var(--gx-titlem)}#gx-{{ section.id }} p,#gx-{{ section.id }} li{font-size:var(--gx-bodym)}}</style>
+<section id="pdrn" class="ingredients-page ingredient-detail tint" data-section-id="{{ section.id }}" aria-labelledby="pdrn-title" style="--ig-bg:{{ section.settings.background }};--ig-heading:{{ section.settings.heading_color }};--ig-text:{{ section.settings.text_color }};--ig-accent:{{ section.settings.accent_color }};--ig-width:{{ section.settings.section_width | default: 1320 }}px;--ig-edge:max(0px, calc(5.9vw + {{ section.settings.padding_x | default: 80 }}px - 80px));--ig-edge-mobile:max(0px, calc(6vw + {{ section.settings.padding_x_mobile | default: 24 }}px - 24px));--ig-pt:{{ section.settings.padding_top | default: 68 }}px;--ig-pb:{{ section.settings.padding_bottom | default: 68 }}px;--ig-ptm:{{ section.settings.padding_top_mobile | default: 40 }}px;--ig-pbm:{{ section.settings.padding_bottom_mobile | default: 40 }}px;--ig-h:{{ section.settings.heading_size | default: 33 }}px;--ig-hm:{{ section.settings.heading_size_mobile | default: 29 }}px;--ig-sub:{{ section.settings.subheading_size | default: 23 }}px;--ig-subm:{{ section.settings.subheading_size_mobile | default: 18 }}px;--ig-body:{{ section.settings.body_size | default: 17 }}px;--ig-bodym:{{ section.settings.body_size_mobile | default: 14 }}px;--ig-gap:{{ section.settings.content_gap | default: 52 }}px;--ig-gapm:{{ section.settings.content_gap_mobile | default: 24 }}px;--ig-image:{{ section.settings.image_width | default: 92 }}%">
 <div class="inner">
-{% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'lazy' }}{% else %}<div class="ingredient-placeholder">{{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}</div>{% endif %}
-<div class="ingredient-copy"><h2>{{ section.settings.heading | escape }}</h2>{{ section.settings.content }}</div>
-</div></section>
-{% schema %}
-{"name":"PDRN+","settings":[{"type":"text","id":"heading","label":"Heading","default":"PDRN+ â€” WILDTYPEâ€™S MARINE CELLULAR COMPLEXâ„¢"},{"type":"richtext","id":"content","label":"Content","default":"&lt;section class="ingredient-detail tint" id="pdrn" aria-labelledby="pdrn-title"&gt;
-  &lt;div class="inner"&gt;
-    &lt;div class="intro"&gt;
-      &lt;figure class="intro-media"&gt;
-        
-      &lt;/figure&gt;
-      &lt;div class="intro-text"&gt;
-        
-        &lt;p class="ingredient-name"&gt;Ingredient Name: Salmon Mesenchymal Cell Conditioned Media&lt;/p&gt;
-        &lt;p&gt;Our formula features Marine Cellular Complexâ„¢ (PDRN+) by Wildtype, a complex produced through cultivated salmon cells.&lt;/p&gt;
-        &lt;p&gt;It contains salmon-derived PDRN, peptides, growth factors, native exosomes, structural proteins, and antioxidants. We selected this ingredient to complement our GHK-Cu, PAL-150, niacinamide, and sodium hyaluronate, bringing a broad range of marine-derived components to our skin and scalp formula.&lt;/p&gt;
-      &lt;/div&gt;
-    &lt;/div&gt;
-    &lt;div class="detail-extra"&gt;
-      &lt;div class="wide-copy"&gt;
-        &lt;div class="details-label"&gt;PDRN+ â€” SALMON MESENCHYMAL CELL CONDITIONED MEDIA&lt;/div&gt;
-        &lt;p&gt;Marine-Derived Skin Conditioning &amp;amp; Renewal Research&lt;/p&gt;
-        
-        &lt;p&gt;PDRN+ is a complex produced through the cultivation of salmon cells. As these cells grow, they release molecules into their surrounding nutrient medium. This conditioned medium is collected to create an ingredient containing a broad range of cell-derived components.&lt;/p&gt;
-        &lt;p&gt;The supplier describes this complex as containing salmon-derived PDRN, peptides, proteins, growth factors, native exosomes, and antioxidants.&lt;/p&gt;
-      &lt;/div&gt;
-      &lt;div class="detail-columns"&gt;
-        &lt;div&gt;
-          
-          &lt;ul class="bullets"&gt;
-            &lt;li&gt;Salmon-derived PDRN: Polydeoxyribonucleotidesâ€”fragments of DNA studied for their biological activity in skin research.&lt;/li&gt;
-            &lt;li&gt;Peptides and proteins: Cell-produced molecules that include fragments of structural proteins and molecules associated with cellular signaling.&lt;/li&gt;
-            &lt;li&gt;Growth factors: Signaling proteins associated with processes such as cell activity, tissue maintenance, and renewal.&lt;/li&gt;
-            &lt;li&gt;Native exosomes: Small, cell-produced vesicles that carry biological cargo, including proteins and nucleic acids.&lt;/li&gt;
-            &lt;li&gt;Structural components: The supplier identifies collagen, laminin, fibronectin, and other proteins associated with the extracellular matrix.&lt;/li&gt;
-            &lt;li&gt;Antioxidants and nutrients: Additional components reported by the supplier include amino acids, vitamins, minerals, and antioxidants such as glutathione.&lt;/li&gt;
-          &lt;/ul&gt;
-        &lt;/div&gt;
-        &lt;div&gt;
-          
-          &lt;ul class="bullets"&gt;
-            &lt;li&gt;Collagen support: Supplier-reported laboratory studies on cultured human skin cells found increased type I procollagen production, providing a research basis for interest in skin firmness.&lt;/li&gt;
-            &lt;li&gt;Elasticity support: The same laboratory program reported increased elastin production. Elastin contributes to skinâ€™s ability to stretch and rebound.&lt;/li&gt;
-            &lt;li&gt;Calming potential: Laboratory testing reported reductions in inflammation-associated signals, including IL-6. This supports further exploration of the complex in skincare focused on comfort and environmental-stress care.&lt;/li&gt;
-            &lt;li&gt;Renewal-related activity: In a laboratory scratch assay, the complex increased skin-cell migrationâ€”a process studied in tissue-repair research.&lt;/li&gt;
-          &lt;/ul&gt;
-        &lt;/div&gt;
-      &lt;/div&gt;
-      &lt;div class="wide-copy"&gt;
-        
-        &lt;p&gt;We selected PDRN+ to complement our GHK-Cu copper peptide, PAL-150 peptide complex, niacinamide, and hydrating sodium hyaluronate base.&lt;/p&gt;
-        &lt;p&gt;It adds a broad mixture of marine-derived components to our skin and scalp formula, supporting our focus on skin conditioning and the research behind smoother, firmer, more supple-looking skin.&lt;/p&gt;
-      &lt;/div&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
-&lt;/section&gt;"},{"type":"image_picker","id":"image","label":"Image"},{"type":"range","id":"section_width","label":"Maximum content width","min":600,"max":2600,"step":20,"default":1600,"unit":"px"},{"type":"color","id":"background","label":"Background","default":"#ffffff"},{"type":"color","id":"heading_color","label":"Heading color","default":"#173d4c"},{"type":"color","id":"text_color","label":"Text color","default":"#25343a"},{"type":"range","id":"padding_top","label":"Desktop top padding","min":0,"max":200,"step":2,"default":60,"unit":"px"},{"type":"range","id":"padding_bottom","label":"Desktop bottom padding","min":0,"max":200,"step":2,"default":60,"unit":"px"},{"type":"range","id":"padding_x","label":"Desktop side padding","min":0,"max":100,"step":2,"default":32,"unit":"px"},{"type":"range","id":"padding_x_mobile","label":"Mobile side padding","min":0,"max":100,"step":2,"default":20,"unit":"px"},{"type":"range","id":"content_gap","label":"Desktop content gap","min":0,"max":120,"step":2,"default":32,"unit":"px"},{"type":"range","id":"content_gap_mobile","label":"Mobile content gap","min":0,"max":120,"step":2,"default":24,"unit":"px"},{"type":"range","id":"heading_size","label":"Desktop heading size","min":16,"max":80,"step":1,"default":36,"unit":"px"},{"type":"range","id":"heading_size_mobile","label":"Mobile heading size","min":16,"max":60,"step":1,"default":28,"unit":"px"},{"type":"range","id":"body_size","label":"Desktop body size","min":12,"max":30,"step":1,"default":16,"unit":"px"},{"type":"range","id":"body_size_mobile","label":"Mobile body size","min":12,"max":24,"step":1,"default":14,"unit":"px"},{"type":"range","id":"image_width","label":"Image width","min":20,"max":100,"step":1,"default":68,"unit":"%"}],"presets":[{"name":"PDRN+"}]}
-{% endschema %}
+    <div class="intro">
+      <figure class="intro-media">
+        {% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1400 | image_tag: widths: '350, 700, 1000, 1400', sizes: '(max-width: 760px) 90vw, 45vw', loading: 'lazy', alt: section.settings.image_alt }}{% else %}<div class="image-placeholder" role="img" aria-label="Image placeholder: {{ section.settings.image_alt | escape }}"></div>{% endif %}
+      </figure>
+      <div class="intro-text"><h2 id="pdrn-title">{{ section.settings.heading | escape }}</h2><p class="ingredient-name">{{ section.settings.ingredient_name | escape }}</p>{{ section.settings.intro_content }}</div>
+    </div>
+    <div class="detail-extra">
+      <div class="wide-copy"><p class="details-label">{{ section.settings.details_label | escape }}</p>{{ section.settings.wide_copy_1 }}</div>
+      <div class="detail-columns"><div>{{ section.settings.column_1_before }}<ul class="bullets">{% for block in section.blocks %}{% if block.type == 'benefit' and block.settings.column == 'column_1' %}<li {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</li>{% endif %}{% endfor %}</ul></div><div>{{ section.settings.column_2_before }}<ul class="bullets">{% for block in section.blocks %}{% if block.type == 'benefit' and block.settings.column == 'column_2' %}<li {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</li>{% endif %}{% endfor %}</ul></div></div>
+      <div class="wide-copy">{{ section.settings.wide_copy_2 }}</div>
+    </div>
+  </div>
+</section>
+{% schema %}{
+  "name": "PDRN+",
+  "settings": [
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background Color",
+      "default": "#eaf6fd"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#0f343e"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#28444e"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent Color",
+      "default": "#237d88"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "range",
+      "id": "section_width",
+      "label": "Maximum Content Width",
+      "min": 600,
+      "max": 2600,
+      "step": 20,
+      "default": 1320,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Desktop Top Padding",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "default": 68,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Desktop Bottom Padding",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "default": 68,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Mobile Top Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Mobile Bottom Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_x",
+      "label": "Desktop Side Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_x_mobile",
+      "label": "Mobile Side Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 24,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Desktop Heading Size",
+      "min": 24,
+      "max": 96,
+      "step": 1,
+      "default": 33,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "label": "Mobile Heading Size",
+      "min": 20,
+      "max": 60,
+      "step": 1,
+      "default": 29,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "subheading_size",
+      "label": "Desktop Subheading Size",
+      "min": 14,
+      "max": 36,
+      "step": 1,
+      "default": 23,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "subheading_size_mobile",
+      "label": "Mobile Subheading Size",
+      "min": 14,
+      "max": 28,
+      "step": 1,
+      "default": 18,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "body_size",
+      "label": "Desktop Body Text Size",
+      "min": 12,
+      "max": 22,
+      "step": 1,
+      "default": 17,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "body_size_mobile",
+      "label": "Mobile Body Text Size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "default": 14,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_gap",
+      "label": "Desktop Content Gap",
+      "min": 16,
+      "max": 100,
+      "step": 2,
+      "default": 52,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_gap_mobile",
+      "label": "Mobile Content Gap",
+      "min": 8,
+      "max": 48,
+      "step": 2,
+      "default": 24,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "image_width",
+      "label": "Image Width",
+      "min": 50,
+      "max": 100,
+      "step": 1,
+      "default": 68,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "ingredient_name",
+      "label": "Ingredient Name",
+      "default": "Ingredient Name: Salmon Mesenchymal Cell Conditioned Media"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Ingredient Heading",
+      "default": "PDRN+ — WILDTYPE’S MARINE CELLULAR COMPLEX™"
+    },
+    {
+      "type": "richtext",
+      "id": "intro_content",
+      "label": "Introduction Content",
+      "default": "<p>Our formula features Marine Cellular Complex™ (PDRN+) by Wildtype, a complex produced through cultivated salmon cells.</p>\n        <p>It contains salmon-derived PDRN, peptides, growth factors, native exosomes, structural proteins, and antioxidants. We selected this ingredient to complement our GHK-Cu, PAL-150, niacinamide, and sodium hyaluronate, bringing a broad range of marine-derived components to our skin and scalp formula.</p>"
+    },
+    {
+      "type": "text",
+      "id": "image_alt",
+      "label": "Image Alt Text",
+      "default": "Pink Marine Cellular Complex droplet with a DNA helix"
+    },
+    {
+      "type": "richtext",
+      "id": "wide_copy_1",
+      "label": "Wide Copy 1",
+      "default": "<p>Marine-Derived Skin Conditioning &amp; Renewal Research</p>\n        <h3>What is PDRN+?</h3>\n        <p>PDRN+ is a complex produced through the cultivation of salmon cells. As these cells grow, they release molecules into their surrounding nutrient medium. This conditioned medium is collected to create an ingredient containing a broad range of cell-derived components.</p>\n        <p>The supplier describes this complex as containing salmon-derived PDRN, peptides, proteins, growth factors, native exosomes, and antioxidants.</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "wide_copy_2",
+      "label": "Wide Copy 2",
+      "default": "<h3>Why we use it in our formula</h3>\n        <p>We selected PDRN+ to complement our GHK-Cu copper peptide, PAL-150 peptide complex, niacinamide, and hydrating sodium hyaluronate base.</p>\n        <p>It adds a broad mixture of marine-derived components to our skin and scalp formula, supporting our focus on skin conditioning and the research behind smoother, firmer, more supple-looking skin.</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "column_1_before",
+      "label": "Column 1 Content Before Benefits",
+      "default": "<h3>What the complex contains</h3>"
+    },
+    {
+      "type": "richtext",
+      "id": "column_2_before",
+      "label": "Column 2 Content Before Benefits",
+      "default": "<h3>Potential benefits and research</h3>"
+    },
+    {
+      "type": "text",
+      "id": "details_label",
+      "label": "Details Label",
+      "default": "PDRN+ — SALMON MESENCHYMAL CELL CONDITIONED MEDIA"
+    }
+  ],
+  "presets": [
+    {
+      "name": "PDRN+",
+      "blocks": [
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Salmon-derived PDRN: Polydeoxyribonucleotides—fragments of DNA studied for their biological activity in skin research."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Peptides and proteins: Cell-produced molecules that include fragments of structural proteins and molecules associated with cellular signaling."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Growth factors: Signaling proteins associated with processes such as cell activity, tissue maintenance, and renewal."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Native exosomes: Small, cell-produced vesicles that carry biological cargo, including proteins and nucleic acids."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Structural components: The supplier identifies collagen, laminin, fibronectin, and other proteins associated with the extracellular matrix."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Antioxidants and nutrients: Additional components reported by the supplier include amino acids, vitamins, minerals, and antioxidants such as glutathione."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Collagen support: Supplier-reported laboratory studies on cultured human skin cells found increased type I procollagen production, providing a research basis for interest in skin firmness."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Elasticity support: The same laboratory program reported increased elastin production. Elastin contributes to skin’s ability to stretch and rebound."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Calming potential: Laboratory testing reported reductions in inflammation-associated signals, including IL-6. This supports further exploration of the complex in skincare focused on comfort and environmental-stress care."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Renewal-related activity: In a laboratory scratch assay, the complex increased skin-cell migration—a process studied in tissue-repair research."
+          }
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "benefit",
+      "name": "Benefit item",
+      "settings": [
+        {
+          "type": "select",
+          "id": "column",
+          "label": "Benefit Group",
+          "options": [
+            {
+              "value": "column_1",
+              "label": "What the complex contains"
+            },
+            {
+              "value": "column_2",
+              "label": "Potential benefits and research"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Benefit Text"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 24
+}{% endschema %}

@@ -1,64 +1,372 @@
-﻿{% comment %}
-  PAL-150 ingredient section.
+{% comment %}
+  Section contract.
+  Renders pal-150 content from the supplied Ingredients reference with configurable layout and color settings.
   @example
-  Edit the section content and image using the Theme Editor.
+  <!-- Add this section to the Ingredients page template. -->
 {% endcomment %}
-<section id="gx-{{ section.id }}" class="gx-ingredient gx-ingredient-pal-150" style="--gx-width:{{ section.settings.section_width }}px;--gx-bg:{{ section.settings.background }};--gx-text:{{ section.settings.text_color }};--gx-head:{{ section.settings.heading_color }};--gx-pt:{{ section.settings.padding_top }}px;--gx-pb:{{ section.settings.padding_bottom }}px;--gx-px:{{ section.settings.padding_x }}px;--gx-pxm:{{ section.settings.padding_x_mobile }}px;--gx-gap:{{ section.settings.content_gap }}px;--gx-gapm:{{ section.settings.content_gap_mobile }}px;--gx-title:{{ section.settings.heading_size }}px;--gx-titlem:{{ section.settings.heading_size_mobile }}px;--gx-body:{{ section.settings.body_size }}px;--gx-bodym:{{ section.settings.body_size_mobile }}px">
-<style>#gx-{{ section.id }}{background:var(--gx-bg);color:var(--gx-text);padding:var(--gx-pt) var(--gx-px) var(--gx-pb)}#gx-{{ section.id }} .inner{max-width:var(--gx-width);margin:auto;display:grid;gap:var(--gx-gap);align-items:center}#gx-{{ section.id }} h1,#gx-{{ section.id }} h2{color:var(--gx-head);font-size:var(--gx-title)}#gx-{{ section.id }} p,#gx-{{ section.id }} li{font-size:var(--gx-body);line-height:1.65}#gx-{{ section.id }} .ingredient-placeholder{aspect-ratio:4/3;width:{{ section.settings.image_width }}%;overflow:hidden}#gx-{{ section.id }} svg{width:100%;height:100%}@media(max-width:760px){#gx-{{ section.id }}{padding-inline:var(--gx-pxm)}#gx-{{ section.id }} .inner{gap:var(--gx-gapm)}#gx-{{ section.id }} h1,#gx-{{ section.id }} h2{font-size:var(--gx-titlem)}#gx-{{ section.id }} p,#gx-{{ section.id }} li{font-size:var(--gx-bodym)}}</style>
+<section id="pal-150" class="ingredients-page ingredient-detail" data-section-id="{{ section.id }}" aria-labelledby="pal-title" style="--ig-bg:{{ section.settings.background }};--ig-heading:{{ section.settings.heading_color }};--ig-text:{{ section.settings.text_color }};--ig-accent:{{ section.settings.accent_color }};--ig-width:{{ section.settings.section_width | default: 1320 }}px;--ig-edge:max(0px, calc(5.9vw + {{ section.settings.padding_x | default: 80 }}px - 80px));--ig-edge-mobile:max(0px, calc(6vw + {{ section.settings.padding_x_mobile | default: 24 }}px - 24px));--ig-pt:{{ section.settings.padding_top | default: 68 }}px;--ig-pb:{{ section.settings.padding_bottom | default: 68 }}px;--ig-ptm:{{ section.settings.padding_top_mobile | default: 40 }}px;--ig-pbm:{{ section.settings.padding_bottom_mobile | default: 40 }}px;--ig-h:{{ section.settings.heading_size | default: 33 }}px;--ig-hm:{{ section.settings.heading_size_mobile | default: 29 }}px;--ig-sub:{{ section.settings.subheading_size | default: 23 }}px;--ig-subm:{{ section.settings.subheading_size_mobile | default: 18 }}px;--ig-body:{{ section.settings.body_size | default: 17 }}px;--ig-bodym:{{ section.settings.body_size_mobile | default: 14 }}px;--ig-gap:{{ section.settings.content_gap | default: 52 }}px;--ig-gapm:{{ section.settings.content_gap_mobile | default: 24 }}px;--ig-image:{{ section.settings.image_width | default: 92 }}%">
 <div class="inner">
-{% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'lazy' }}{% else %}<div class="ingredient-placeholder">{{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}</div>{% endif %}
-<div class="ingredient-copy"><h2>{{ section.settings.heading | escape }}</h2>{{ section.settings.content }}</div>
-</div></section>
-{% schema %}
-{"name":"PAL-150","settings":[{"type":"text","id":"heading","label":"Heading","default":"PAL-150 DUAL PEPTIDE COMPLEX"},{"type":"richtext","id":"content","label":"Content","default":"&lt;section class="ingredient-detail" id="pal-150" aria-labelledby="pal-title"&gt;
-  &lt;div class="inner"&gt;
-    &lt;div class="intro"&gt;
-      &lt;div class="intro-text"&gt;
-        
-        &lt;p class="tagline"&gt;Collagen Support â€¢ Firmness &amp;amp; Elasticity â€¢ Smoother-Looking Skin&lt;/p&gt;
-        
-        &lt;p&gt;PAL-150 combines two complementary skincare peptides: Palmitoyl Tripeptide-1 and Palmitoyl Tetrapeptide-7. This pairing is used in formulations focused on fine lines, wrinkles, skin firmness, and overall skin conditioning.&lt;/p&gt;
-        &lt;p&gt;Both are palmitoylated peptides, meaning their amino-acid chains are linked to palmitic acid, a fatty acid used to adapt the peptides for topical cosmetic formulations.&lt;/p&gt;
-        
-        &lt;p&gt;We selected PAL-150 to complement our GHK-Cu copper peptide, niacinamide, and hydrating sodium hyaluronate base. It adds complementary peptide activity to our approach to smoother, firmer, more supple-looking skin.&lt;/p&gt;
-      &lt;/div&gt;
-      &lt;figure class="intro-media"&gt;
-        
-      &lt;/figure&gt;
-    &lt;/div&gt;
-    &lt;div class="detail-extra"&gt;
-      &lt;div class="detail-columns"&gt;
-        &lt;div&gt;
-          
-          &lt;p class="subheading"&gt;Collagen &amp;amp; Skin-Matrix Support&lt;/p&gt;
-          &lt;p&gt;Palmitoyl Tripeptide-1, also called Pal-GHK, contains three amino acidsâ€”glycine, histidine, and lysineâ€”linked to palmitic acid. It is used as a signaling peptide in skincare, with research focused on the production of components of the skinâ€™s extracellular matrix: the network surrounding skin cells that provides structural support.&lt;/p&gt;
-          
-          &lt;ul class="bullets"&gt;
-            &lt;li&gt;Collagen support: Laboratory research has shown increased collagen production in skin cells treated with Palmitoyl Tripeptide-1. Collagen helps give skin strength and structure, making this activity relevant to skincare focused on firmness and visible aging. Recent cell research also reported increased type III collagen following UV exposure.&lt;/li&gt;
-            &lt;li&gt;Support for moisture-binding components: Ingredient-supplier research describes stimulation of glycosaminoglycan synthesis. Glycosaminoglycans are components of the skinâ€™s matrix that bind water and contribute to its hydrated, supple character. This provides a rationale for using the peptide in formulas focused on skin smoothness and fullness.&lt;/li&gt;
-            &lt;li&gt;Fine-line and wrinkle-care potential: Its collagen-related activity is one reason Palmitoyl Tripeptide-1 is used in products designed to soften the appearance of fine lines and wrinkles and improve skin texture.&lt;/li&gt;
-            &lt;li&gt;Skin conditioning: Adds peptide-based conditioning to formulations intended to maintain a smooth, well-cared-for appearance.&lt;/li&gt;
-          &lt;/ul&gt;
-        &lt;/div&gt;
-        &lt;div&gt;
-          
-          &lt;p class="subheading"&gt;Skin-Stress Response &amp;amp; Resilience Support&lt;/p&gt;
-          &lt;p&gt;Palmitoyl Tetrapeptide-7, also called Pal-GQPR, contains four amino acidsâ€”glycine, glutamine, proline, and arginineâ€”linked to palmitic acid. Its research includes both collagen-related activity and the skinâ€™s response to environmental stress.&lt;/p&gt;
-          
-          &lt;ul class="bullets"&gt;
-            &lt;li&gt;Calming potential: Preclinical research has examined its effects on inflammatory signaling. In a mouse-skin study, a gel containing Palmitoyl Tetrapeptide-7 reduced levels of IL-6 and IL-1Î² following exposure to airborne particulate matter. These are signaling molecules involved in inflammatory responses. The findings provide a research basis for its use in formulas focused on skin comfort and environmental-stress care.&lt;/li&gt;
-            &lt;li&gt;Collagen-related support: Recent laboratory research reported increased type III collagen in UV-exposed skin cells treated with Palmitoyl Tetrapeptide-7. Type III collagen forms part of the skinâ€™s structural network, contributing to its resilience.&lt;/li&gt;
-            &lt;li&gt;Firmness and elasticity care: Palmitoyl Tetrapeptide-7 is used in cosmetic ingredients developed to improve the appearance of firmness and elasticity, supporting a more supple-looking complexion.&lt;/li&gt;
-            &lt;li&gt;Smoother, conditioned skin: Its cosmetic role includes skin conditioning and smoothing, complementing formulas focused on visible signs of aging.&lt;/li&gt;
-          &lt;/ul&gt;
-        &lt;/div&gt;
-      &lt;/div&gt;
-      &lt;div class="wide-copy"&gt;
-        
-        &lt;p&gt;The peptides bring overlapping and complementary areas of research to PAL-150. Palmitoyl Tripeptide-1 contributes collagen-focused signaling and interest in the skinâ€™s moisture-binding matrix. Palmitoyl Tetrapeptide-7 adds research into skin-stress responses alongside its own collagen-related activity.&lt;/p&gt;
-        &lt;p&gt;Together, they make PAL-150 a peptide complex selected for fine-line care, firmness, elasticity, smoother texture, and overall skin conditioning.&lt;/p&gt;
-      &lt;/div&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
-&lt;/section&gt;"},{"type":"image_picker","id":"image","label":"Image"},{"type":"range","id":"section_width","label":"Maximum content width","min":600,"max":2600,"step":20,"default":1600,"unit":"px"},{"type":"color","id":"background","label":"Background","default":"#ffffff"},{"type":"color","id":"heading_color","label":"Heading color","default":"#173d4c"},{"type":"color","id":"text_color","label":"Text color","default":"#25343a"},{"type":"range","id":"padding_top","label":"Desktop top padding","min":0,"max":200,"step":2,"default":60,"unit":"px"},{"type":"range","id":"padding_bottom","label":"Desktop bottom padding","min":0,"max":200,"step":2,"default":60,"unit":"px"},{"type":"range","id":"padding_x","label":"Desktop side padding","min":0,"max":100,"step":2,"default":32,"unit":"px"},{"type":"range","id":"padding_x_mobile","label":"Mobile side padding","min":0,"max":100,"step":2,"default":20,"unit":"px"},{"type":"range","id":"content_gap","label":"Desktop content gap","min":0,"max":120,"step":2,"default":32,"unit":"px"},{"type":"range","id":"content_gap_mobile","label":"Mobile content gap","min":0,"max":120,"step":2,"default":24,"unit":"px"},{"type":"range","id":"heading_size","label":"Desktop heading size","min":16,"max":80,"step":1,"default":36,"unit":"px"},{"type":"range","id":"heading_size_mobile","label":"Mobile heading size","min":16,"max":60,"step":1,"default":28,"unit":"px"},{"type":"range","id":"body_size","label":"Desktop body size","min":12,"max":30,"step":1,"default":16,"unit":"px"},{"type":"range","id":"body_size_mobile","label":"Mobile body size","min":12,"max":24,"step":1,"default":14,"unit":"px"},{"type":"range","id":"image_width","label":"Image width","min":20,"max":100,"step":1,"default":68,"unit":"%"}],"presets":[{"name":"PAL-150"}]}
-{% endschema %}
+    <div class="intro">
+      <div class="intro-text"><h2 id="pal-title">{{ section.settings.heading | escape }}</h2><p class="tagline">{{ section.settings.tagline | escape }}</p>{{ section.settings.intro_content }}</div>
+      <figure class="intro-media">
+        {% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1400 | image_tag: widths: '350, 700, 1000, 1400', sizes: '(max-width: 760px) 90vw, 45vw', loading: 'lazy', alt: section.settings.image_alt }}{% else %}<div class="image-placeholder" role="img" aria-label="Image placeholder: {{ section.settings.image_alt | escape }}"></div>{% endif %}
+      </figure>
+    </div>
+    <div class="detail-extra">
+      <div class="detail-columns"><div>{{ section.settings.column_1_before }}<p class="subheading">{{ section.settings.column_1_subheading | escape }}</p>{{ section.settings.column_1_between }}<ul class="bullets">{% for block in section.blocks %}{% if block.type == 'benefit' and block.settings.column == 'column_1' %}<li {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</li>{% endif %}{% endfor %}</ul></div><div>{{ section.settings.column_2_before }}<p class="subheading">{{ section.settings.column_2_subheading | escape }}</p>{{ section.settings.column_2_between }}<ul class="bullets">{% for block in section.blocks %}{% if block.type == 'benefit' and block.settings.column == 'column_2' %}<li {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</li>{% endif %}{% endfor %}</ul></div></div>
+      <div class="wide-copy">{{ section.settings.wide_copy_1 }}</div>
+    </div>
+  </div>
+</section>
+{% schema %}{
+  "name": "PAL-150",
+  "settings": [
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#0f343e"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#28444e"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent Color",
+      "default": "#237d88"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "range",
+      "id": "section_width",
+      "label": "Maximum Content Width",
+      "min": 600,
+      "max": 2600,
+      "step": 20,
+      "default": 1320,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Desktop Top Padding",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "default": 68,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Desktop Bottom Padding",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "default": 68,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Mobile Top Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Mobile Bottom Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_x",
+      "label": "Desktop Side Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_x_mobile",
+      "label": "Mobile Side Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 24,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Desktop Heading Size",
+      "min": 24,
+      "max": 96,
+      "step": 1,
+      "default": 33,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "label": "Mobile Heading Size",
+      "min": 20,
+      "max": 60,
+      "step": 1,
+      "default": 29,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "subheading_size",
+      "label": "Desktop Subheading Size",
+      "min": 14,
+      "max": 36,
+      "step": 1,
+      "default": 23,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "subheading_size_mobile",
+      "label": "Mobile Subheading Size",
+      "min": 14,
+      "max": 28,
+      "step": 1,
+      "default": 18,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "body_size",
+      "label": "Desktop Body Text Size",
+      "min": 12,
+      "max": 22,
+      "step": 1,
+      "default": 17,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "body_size_mobile",
+      "label": "Mobile Body Text Size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "default": 14,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_gap",
+      "label": "Desktop Content Gap",
+      "min": 16,
+      "max": 100,
+      "step": 2,
+      "default": 52,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_gap_mobile",
+      "label": "Mobile Content Gap",
+      "min": 8,
+      "max": 48,
+      "step": 2,
+      "default": 24,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "image_width",
+      "label": "Image Width",
+      "min": 50,
+      "max": 100,
+      "step": 1,
+      "default": 87,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "tagline",
+      "label": "Tagline",
+      "default": "Collagen Support • Firmness & Elasticity • Smoother-Looking Skin"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Ingredient Heading",
+      "default": "PAL-150 DUAL PEPTIDE COMPLEX"
+    },
+    {
+      "type": "richtext",
+      "id": "intro_content",
+      "label": "Introduction Content",
+      "default": "<h3>What is PAL-150?</h3>\n        <p>PAL-150 combines two complementary skincare peptides: Palmitoyl Tripeptide-1 and Palmitoyl Tetrapeptide-7. This pairing is used in formulations focused on fine lines, wrinkles, skin firmness, and overall skin conditioning.</p>\n        <p>Both are palmitoylated peptides, meaning their amino-acid chains are linked to palmitic acid, a fatty acid used to adapt the peptides for topical cosmetic formulations.</p>\n        <h3>Why we use it in our formula</h3>\n        <p>We selected PAL-150 to complement our GHK-Cu copper peptide, niacinamide, and hydrating sodium hyaluronate base. It adds complementary peptide activity to our approach to smoother, firmer, more supple-looking skin.</p>"
+    },
+    {
+      "type": "text",
+      "id": "image_alt",
+      "label": "Image Alt Text",
+      "default": "Blue and silver dual peptide molecular structures on a reflective glass dish"
+    },
+    {
+      "type": "richtext",
+      "id": "wide_copy_1",
+      "label": "Wide Copy 1",
+      "default": "<h3>Why these two peptides are paired</h3>\n        <p>The peptides bring overlapping and complementary areas of research to PAL-150. Palmitoyl Tripeptide-1 contributes collagen-focused signaling and interest in the skin’s moisture-binding matrix. Palmitoyl Tetrapeptide-7 adds research into skin-stress responses alongside its own collagen-related activity.</p>\n        <p>Together, they make PAL-150 a peptide complex selected for fine-line care, firmness, elasticity, smoother texture, and overall skin conditioning.</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "column_1_before",
+      "label": "Column 1 Content Before Benefits",
+      "default": "<h4>PALMITOYL TRIPEPTIDE-1</h4>"
+    },
+    {
+      "type": "richtext",
+      "id": "column_2_before",
+      "label": "Column 2 Content Before Benefits",
+      "default": "<h4>PALMITOYL TETRAPEPTIDE-7</h4>"
+    },
+    {
+      "type": "text",
+      "id": "column_1_subheading",
+      "label": "Column 1 Subheading",
+      "default": "Collagen & Skin-Matrix Support"
+    },
+    {
+      "type": "richtext",
+      "id": "column_1_between",
+      "label": "Column 1 Introductory Copy",
+      "default": "<p>Palmitoyl Tripeptide-1, also called Pal-GHK, contains three amino acids—glycine, histidine, and lysine—linked to palmitic acid. It is used as a signaling peptide in skincare, with research focused on the production of components of the skin’s extracellular matrix: the network surrounding skin cells that provides structural support.</p>\n          <h3>Individual benefits and research</h3>"
+    },
+    {
+      "type": "text",
+      "id": "column_2_subheading",
+      "label": "Column 2 Subheading",
+      "default": "Skin-Stress Response & Resilience Support"
+    },
+    {
+      "type": "richtext",
+      "id": "column_2_between",
+      "label": "Column 2 Introductory Copy",
+      "default": "<p>Palmitoyl Tetrapeptide-7, also called Pal-GQPR, contains four amino acids—glycine, glutamine, proline, and arginine—linked to palmitic acid. Its research includes both collagen-related activity and the skin’s response to environmental stress.</p>\n          <h3>Individual benefits and research</h3>"
+    }
+  ],
+  "presets": [
+    {
+      "name": "PAL-150",
+      "blocks": [
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Collagen support: Laboratory research has shown increased collagen production in skin cells treated with Palmitoyl Tripeptide-1. Collagen helps give skin strength and structure, making this activity relevant to skincare focused on firmness and visible aging. Recent cell research also reported increased type III collagen following UV exposure."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Support for moisture-binding components: Ingredient-supplier research describes stimulation of glycosaminoglycan synthesis. Glycosaminoglycans are components of the skin’s matrix that bind water and contribute to its hydrated, supple character. This provides a rationale for using the peptide in formulas focused on skin smoothness and fullness."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Fine-line and wrinkle-care potential: Its collagen-related activity is one reason Palmitoyl Tripeptide-1 is used in products designed to soften the appearance of fine lines and wrinkles and improve skin texture."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Skin conditioning: Adds peptide-based conditioning to formulations intended to maintain a smooth, well-cared-for appearance."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Calming potential: Preclinical research has examined its effects on inflammatory signaling. In a mouse-skin study, a gel containing Palmitoyl Tetrapeptide-7 reduced levels of IL-6 and IL-1β following exposure to airborne particulate matter. These are signaling molecules involved in inflammatory responses. The findings provide a research basis for its use in formulas focused on skin comfort and environmental-stress care."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Collagen-related support: Recent laboratory research reported increased type III collagen in UV-exposed skin cells treated with Palmitoyl Tetrapeptide-7. Type III collagen forms part of the skin’s structural network, contributing to its resilience."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Firmness and elasticity care: Palmitoyl Tetrapeptide-7 is used in cosmetic ingredients developed to improve the appearance of firmness and elasticity, supporting a more supple-looking complexion."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Smoother, conditioned skin: Its cosmetic role includes skin conditioning and smoothing, complementing formulas focused on visible signs of aging."
+          }
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "benefit",
+      "name": "Benefit item",
+      "settings": [
+        {
+          "type": "select",
+          "id": "column",
+          "label": "Benefit Group",
+          "options": [
+            {
+              "value": "column_1",
+              "label": "PALMITOYL TRIPEPTIDE-1"
+            },
+            {
+              "value": "column_2",
+              "label": "PALMITOYL TETRAPEPTIDE-7"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Benefit Text"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 24
+}{% endschema %}

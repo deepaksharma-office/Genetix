@@ -1,35 +1,282 @@
-﻿{% comment %}
-  Supporting ingredients ingredient section.
+{% comment %}
+  Section contract.
+  Renders supporting ingredients content from the supplied Ingredients reference with configurable layout and color settings.
   @example
-  Edit the section content and image using the Theme Editor.
+  <!-- Add this section to the Ingredients page template. -->
 {% endcomment %}
-<section id="gx-{{ section.id }}" class="gx-ingredient gx-ingredients-support-grid" style="--gx-width:{{ section.settings.section_width }}px;--gx-bg:{{ section.settings.background }};--gx-text:{{ section.settings.text_color }};--gx-head:{{ section.settings.heading_color }};--gx-pt:{{ section.settings.padding_top }}px;--gx-pb:{{ section.settings.padding_bottom }}px;--gx-px:{{ section.settings.padding_x }}px;--gx-pxm:{{ section.settings.padding_x_mobile }}px;--gx-gap:{{ section.settings.content_gap }}px;--gx-gapm:{{ section.settings.content_gap_mobile }}px;--gx-title:{{ section.settings.heading_size }}px;--gx-titlem:{{ section.settings.heading_size_mobile }}px;--gx-body:{{ section.settings.body_size }}px;--gx-bodym:{{ section.settings.body_size_mobile }}px">
-<style>#gx-{{ section.id }}{background:var(--gx-bg);color:var(--gx-text);padding:var(--gx-pt) var(--gx-px) var(--gx-pb)}#gx-{{ section.id }} .inner{max-width:var(--gx-width);margin:auto;display:grid;gap:var(--gx-gap);align-items:center}#gx-{{ section.id }} h1,#gx-{{ section.id }} h2{color:var(--gx-head);font-size:var(--gx-title)}#gx-{{ section.id }} p,#gx-{{ section.id }} li{font-size:var(--gx-body);line-height:1.65}#gx-{{ section.id }} .ingredient-placeholder{aspect-ratio:4/3;width:{{ section.settings.image_width }}%;overflow:hidden}#gx-{{ section.id }} svg{width:100%;height:100%}@media(max-width:760px){#gx-{{ section.id }}{padding-inline:var(--gx-pxm)}#gx-{{ section.id }} .inner{gap:var(--gx-gapm)}#gx-{{ section.id }} h1,#gx-{{ section.id }} h2{font-size:var(--gx-titlem)}#gx-{{ section.id }} p,#gx-{{ section.id }} li{font-size:var(--gx-bodym)}}</style>
+<section id="supporting-ingredients" class="ingredients-page support-index" data-section-id="{{ section.id }}" aria-labelledby="supporting-title" style="--ig-bg:{{ section.settings.background }};--ig-heading:{{ section.settings.heading_color }};--ig-text:{{ section.settings.text_color }};--ig-accent:{{ section.settings.accent_color }};--ig-width:{{ section.settings.section_width | default: 1320 }}px;--ig-edge:max(0px, calc(5.9vw + {{ section.settings.padding_x | default: 80 }}px - 80px));--ig-edge-mobile:max(0px, calc(6vw + {{ section.settings.padding_x_mobile | default: 24 }}px - 24px));--ig-pt:{{ section.settings.padding_top | default: 68 }}px;--ig-pb:{{ section.settings.padding_bottom | default: 68 }}px;--ig-ptm:{{ section.settings.padding_top_mobile | default: 40 }}px;--ig-pbm:{{ section.settings.padding_bottom_mobile | default: 40 }}px;--ig-h:{{ section.settings.heading_size | default: 33 }}px;--ig-hm:{{ section.settings.heading_size_mobile | default: 29 }}px;--ig-body:{{ section.settings.body_size | default: 17 }}px;--ig-bodym:{{ section.settings.body_size_mobile | default: 14 }}px;--ig-gap:{{ section.settings.content_gap | default: 52 }}px;--ig-gapm:{{ section.settings.content_gap_mobile | default: 24 }}px;--ig-image:{{ section.settings.image_width | default: 92 }}%;--ig-card-image:{{ section.settings.image_width | default: 42 }}%;--ig-card-image-mobile:{{ section.settings.image_width_mobile | default: 72 }}%;--ig-grid-gap:{{ section.settings.content_gap | default: 38 }}px;--ig-row-gap-mobile:{{ section.settings.content_gap_mobile | default: 26 }}px;--ig-column-gap-mobile:{{ section.settings.column_gap_mobile | default: 16 }}px">
 <div class="inner">
-{% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'lazy' }}{% else %}<div class="ingredient-placeholder">{{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}</div>{% endif %}
-<div class="ingredient-copy"><h2>{{ section.settings.heading | escape }}</h2>{{ section.settings.content }}</div>
-</div></section>
-{% schema %}
-{"name":"Supporting ingredients","settings":[{"type":"text","id":"heading","label":"Heading","default":"Supporting Ingredients:"},{"type":"richtext","id":"content","label":"Content","default":"&lt;section class="support-index" id="supporting-ingredients" aria-labelledby="supporting-title"&gt;
-  &lt;div class="inner"&gt;
-    
-    &lt;div class="support-grid"&gt;
-        
-        
-        &lt;p&gt;The Foundation of Our Formula&lt;/p&gt;
-        
-      
-        
-        
-        &lt;p&gt;Hydration and Softness&lt;/p&gt;
-        
-      
-        
-        
-        &lt;p&gt;Formula Preservation&lt;/p&gt;
-        
-      
-    &lt;/div&gt;
-  &lt;/div&gt;
-&lt;/section&gt;"},{"type":"image_picker","id":"image","label":"Image"},{"type":"range","id":"section_width","label":"Maximum content width","min":600,"max":2600,"step":20,"default":1600,"unit":"px"},{"type":"color","id":"background","label":"Background","default":"#ffffff"},{"type":"color","id":"heading_color","label":"Heading color","default":"#173d4c"},{"type":"color","id":"text_color","label":"Text color","default":"#25343a"},{"type":"range","id":"padding_top","label":"Desktop top padding","min":0,"max":200,"step":2,"default":60,"unit":"px"},{"type":"range","id":"padding_bottom","label":"Desktop bottom padding","min":0,"max":200,"step":2,"default":60,"unit":"px"},{"type":"range","id":"padding_x","label":"Desktop side padding","min":0,"max":100,"step":2,"default":32,"unit":"px"},{"type":"range","id":"padding_x_mobile","label":"Mobile side padding","min":0,"max":100,"step":2,"default":20,"unit":"px"},{"type":"range","id":"content_gap","label":"Desktop content gap","min":0,"max":120,"step":2,"default":32,"unit":"px"},{"type":"range","id":"content_gap_mobile","label":"Mobile content gap","min":0,"max":120,"step":2,"default":24,"unit":"px"},{"type":"range","id":"heading_size","label":"Desktop heading size","min":16,"max":80,"step":1,"default":36,"unit":"px"},{"type":"range","id":"heading_size_mobile","label":"Mobile heading size","min":16,"max":60,"step":1,"default":28,"unit":"px"},{"type":"range","id":"body_size","label":"Desktop body size","min":12,"max":30,"step":1,"default":16,"unit":"px"},{"type":"range","id":"body_size_mobile","label":"Mobile body size","min":12,"max":24,"step":1,"default":14,"unit":"px"},{"type":"range","id":"image_width","label":"Image width","min":20,"max":100,"step":1,"default":68,"unit":"%"}],"presets":[{"name":"Supporting ingredients"}]}
-{% endschema %}
+    <h2 id="supporting-title">{{ section.settings.heading | escape }}</h2>
+    <div class="support-grid">
+{% for block in section.blocks %}
+  {% if block.settings.link != blank %}<a class="index-card" href="{{ block.settings.link }}" {{ block.shopify_attributes }}>{% else %}<div class="index-card" {{ block.shopify_attributes }}>{% endif %}
+    {% if block.settings.image != blank %}{{ block.settings.image | image_url: width: 1400 | image_tag: widths: '350, 700, 1000, 1400', sizes: '(max-width: 760px) 45vw, 18vw', loading: 'lazy', alt: block.settings.image_alt }}{% else %}<div class="image-placeholder" role="img" aria-label="Image placeholder: {{ block.settings.image_alt | escape }}"></div>{% endif %}
+    <h3>{{ block.settings.title | escape }}</h3><p>{{ block.settings.description | escape }}</p><span class="card-arrow" aria-hidden="true">↓</span>
+  {% if block.settings.link != blank %}</a>{% else %}</div>{% endif %}
+{% endfor %}
+      </div>
+  </div>
+</section>
+{% schema %}{
+  "name": "Supporting ingredients",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Supporting Ingredients:"
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#0f343e"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#28444e"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent Color",
+      "default": "#237d88"
+    },
+    {
+      "type": "range",
+      "id": "section_width",
+      "label": "Maximum Content Width",
+      "min": 600,
+      "max": 2600,
+      "step": 20,
+      "default": 1320,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Desktop Top Padding",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "default": 56,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Desktop Bottom Padding",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "default": 68,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Mobile Top Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Mobile Bottom Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 32,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_x",
+      "label": "Desktop Side Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_x_mobile",
+      "label": "Mobile Side Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 24,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Desktop Heading Size",
+      "min": 24,
+      "max": 96,
+      "step": 1,
+      "default": 35,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "body_size",
+      "label": "Desktop Body Text Size",
+      "min": 12,
+      "max": 22,
+      "step": 1,
+      "default": 17,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "body_size_mobile",
+      "label": "Mobile Body Text Size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "default": 13,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_gap",
+      "label": "Desktop Content Gap",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "default": 38,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "image_width",
+      "label": "Desktop Image Width",
+      "min": 20,
+      "max": 100,
+      "step": 1,
+      "default": 42,
+      "unit": "%"
+    },
+    {
+      "type": "range",
+      "id": "content_gap_mobile",
+      "label": "Mobile Row Gap",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "default": 26,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "column_gap_mobile",
+      "label": "Mobile Column Gap",
+      "min": 8,
+      "max": 48,
+      "step": 2,
+      "default": 16,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "label": "Mobile Heading Size",
+      "min": 20,
+      "max": 60,
+      "step": 1,
+      "default": 29,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "image_width_mobile",
+      "label": "Mobile Image Width",
+      "min": 30,
+      "max": 100,
+      "step": 2,
+      "default": 72,
+      "unit": "%"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Supporting ingredients",
+      "blocks": [
+        {
+          "type": "ingredient_card",
+          "settings": {
+            "title": "Purified Water",
+            "description": "The Foundation of Our Formula",
+            "image_alt": "A purified water drop above a reflective glass surface",
+            "link": "#purified-water"
+          }
+        },
+        {
+          "type": "ingredient_card",
+          "settings": {
+            "title": "Glycerin",
+            "description": "Hydration and Softness",
+            "image_alt": "Clear glycerin flowing onto polished glass",
+            "link": "#glycerin"
+          }
+        },
+        {
+          "type": "ingredient_card",
+          "settings": {
+            "title": "Phenoxyethanol",
+            "description": "Formula Preservation",
+            "image_alt": "A clear phenoxyethanol droplet falling from a pipette",
+            "link": "#phenoxyethanol"
+          }
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "ingredient_card",
+      "name": "Ingredient card",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Description"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "image_alt",
+          "label": "Image Alt Text"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Card Link"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 20
+}{% endschema %}

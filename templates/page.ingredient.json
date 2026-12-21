@@ -1,150 +1,527 @@
-﻿/* Auto-generated Shopify page template. */
 {
-    "sections":  {
-                     "ingredientshero":  {
-                                             "blocks":  {
-
-                                                        },
-                                             "block_order":  [
-
-                                                             ],
-                                             "type":  "ingredients-hero",
-                                             "settings":  {
-
-                                                          }
-                                         },
-                     "ingredientsprimarygrid":  {
-                                                    "blocks":  {
-
-                                                               },
-                                                    "block_order":  [
-
-                                                                    ],
-                                                    "type":  "ingredients-primary-grid",
-                                                    "settings":  {
-
-                                                                 }
-                                                },
-                     "ingredientssupportgrid":  {
-                                                    "blocks":  {
-
-                                                               },
-                                                    "block_order":  [
-
-                                                                    ],
-                                                    "type":  "ingredients-support-grid",
-                                                    "settings":  {
-
-                                                                 }
-                                                },
-                     "ingredientghkcu":  {
-                                             "blocks":  {
-
-                                                        },
-                                             "block_order":  [
-
-                                                             ],
-                                             "type":  "ingredient-ghk-cu",
-                                             "settings":  {
-
-                                                          }
-                                         },
-                     "ingredientpal150":  {
-                                              "blocks":  {
-
-                                                         },
-                                              "block_order":  [
-
-                                                              ],
-                                              "type":  "ingredient-pal-150",
-                                              "settings":  {
-
-                                                           }
-                                          },
-                     "ingredientniacinamide":  {
-                                                   "blocks":  {
-
-                                                              },
-                                                   "block_order":  [
-
-                                                                   ],
-                                                   "type":  "ingredient-niacinamide",
-                                                   "settings":  {
-
-                                                                }
-                                               },
-                     "ingredientsodiumhyaluronate":  {
-                                                         "blocks":  {
-
-                                                                    },
-                                                         "block_order":  [
-
-                                                                         ],
-                                                         "type":  "ingredient-sodium-hyaluronate",
-                                                         "settings":  {
-
-                                                                      }
-                                                     },
-                     "ingredientpdrn":  {
-                                            "blocks":  {
-
-                                                       },
-                                            "block_order":  [
-
-                                                            ],
-                                            "type":  "ingredient-pdrn",
-                                            "settings":  {
-
-                                                         }
-                                        },
-                     "ingredientpurifiedwater":  {
-                                                     "blocks":  {
-
-                                                                },
-                                                     "block_order":  [
-
-                                                                     ],
-                                                     "type":  "ingredient-purified-water",
-                                                     "settings":  {
-
-                                                                  }
-                                                 },
-                     "ingredientglycerin":  {
-                                                "blocks":  {
-
-                                                           },
-                                                "block_order":  [
-
-                                                                ],
-                                                "type":  "ingredient-glycerin",
-                                                "settings":  {
-
-                                                             }
-                                            },
-                     "ingredientphenoxyethanol":  {
-                                                      "blocks":  {
-
-                                                                 },
-                                                      "block_order":  [
-
-                                                                      ],
-                                                      "type":  "ingredient-phenoxyethanol",
-                                                      "settings":  {
-
-                                                                   }
-                                                  }
-                 },
-    "order":  [
-                  "ingredientshero",
-                  "ingredientsprimarygrid",
-                  "ingredientssupportgrid",
-                  "ingredientghkcu",
-                  "ingredientpal150",
-                  "ingredientniacinamide",
-                  "ingredientsodiumhyaluronate",
-                  "ingredientpdrn",
-                  "ingredientpurifiedwater",
-                  "ingredientglycerin",
-                  "ingredientphenoxyethanol"
-              ]
+  "sections": {
+    "ingredientshero": {
+      "blocks": {},
+      "block_order": [],
+      "type": "ingredients-hero",
+      "settings": {}
+    },
+    "ingredientsprimarygrid": {
+      "blocks": {
+        "card_1": {
+          "type": "ingredient_card",
+          "settings": {
+            "title": "GHK-Cu",
+            "description": "Peptide Care for Skin, Scalp & Hair-Follicle Support",
+            "image_alt": "Blue GHK-Cu powder and a blue liquid droplet on polished glass",
+            "link": "#ghk-cu"
+          }
+        },
+        "card_2": {
+          "type": "ingredient_card",
+          "settings": {
+            "title": "PAL-150",
+            "description": "Collagen Support • Firmness & Elasticity • Smoother-Looking Skin",
+            "image_alt": "Blue and silver PAL-150 molecular structures",
+            "link": "#pal-150"
+          }
+        },
+        "card_3": {
+          "type": "ingredient_card",
+          "settings": {
+            "title": "NIACINAMIDE",
+            "description": "Barrier Support • Hydration • Smoother, More Even-Looking Skin",
+            "image_alt": "White niacinamide powder and clear droplets on glass",
+            "link": "#niacinamide"
+          }
+        },
+        "card_4": {
+          "type": "ingredient_card",
+          "settings": {
+            "title": "SODIUM HYALURONATE",
+            "description": "Hydration • Smoother-Looking Skin • Scalp Comfort",
+            "image_alt": "Clear sodium hyaluronate gel",
+            "link": "#sodium-hyaluronate"
+          }
+        },
+        "card_5": {
+          "type": "ingredient_card",
+          "settings": {
+            "title": "PDRN+",
+            "description": "Marine-Derived Skin Conditioning & Renewal Research",
+            "image_alt": "Pink PDRN+ droplet with a DNA helix",
+            "link": "#pdrn"
+          }
+        }
+      },
+      "block_order": [
+        "card_1",
+        "card_2",
+        "card_3",
+        "card_4",
+        "card_5"
+      ],
+      "type": "ingredients-primary-grid",
+      "settings": {}
+    },
+    "ingredientssupportgrid": {
+      "blocks": {
+        "card_1": {
+          "type": "ingredient_card",
+          "settings": {
+            "title": "Purified Water",
+            "description": "The Foundation of Our Formula",
+            "image_alt": "A purified water drop above a reflective glass surface",
+            "link": "#purified-water"
+          }
+        },
+        "card_2": {
+          "type": "ingredient_card",
+          "settings": {
+            "title": "Glycerin",
+            "description": "Hydration and Softness",
+            "image_alt": "Clear glycerin flowing onto polished glass",
+            "link": "#glycerin"
+          }
+        },
+        "card_3": {
+          "type": "ingredient_card",
+          "settings": {
+            "title": "Phenoxyethanol",
+            "description": "Formula Preservation",
+            "image_alt": "A clear phenoxyethanol droplet falling from a pipette",
+            "link": "#phenoxyethanol"
+          }
+        }
+      },
+      "block_order": [
+        "card_1",
+        "card_2",
+        "card_3"
+      ],
+      "type": "ingredients-support-grid",
+      "settings": {}
+    },
+    "ingredientghkcu": {
+      "blocks": {
+        "benefit_1": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Collagen support: Laboratory studies show that GHK-Cu can encourage collagen production in skin cells. Collagen provides structural support and contributes to skin’s strength and firmness."
+          }
+        },
+        "benefit_2": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Elastin support: Cell studies have also demonstrated increased elastin production. Elastin helps skin stretch and rebound, making this research relevant to maintaining a supple, resilient appearance."
+          }
+        },
+        "benefit_3": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Smoother-looking skin: Early human research on specific GHK-Cu skincare formulations has reported improvements in wrinkle appearance, supporting its potential for addressing visible signs of aging."
+          }
+        },
+        "benefit_4": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Antioxidant potential: Laboratory research has demonstrated activity against certain processes involved in oxidative damage, contributing to scientific interest in GHK-Cu for skin care."
+          }
+        },
+        "benefit_5": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Skin conditioning: GHK-Cu contributes to formulas designed to maintain skin in good condition and complement daily moisturizing care."
+          }
+        },
+        "benefit_6": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Scalp conditioning: Provides peptide-based skin conditioning for the scalp, complementing the moisturizing ingredients in our formula."
+          }
+        },
+        "benefit_7": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Hair-follicle activity: Experimental research with GHK-Cu formulations has shown effects on biological signals involved in regulating follicle activity and hair growth."
+          }
+        },
+        "benefit_8": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Active growth-phase support: Animal research using a specialized GHK-Cu delivery system has reported increased hair growth and encouraged follicles to enter the anagen phase—the active stage of the hair-growth cycle."
+          }
+        },
+        "benefit_9": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Promising hair-count and thickness findings: A small human study of topical GHK-Cu reported improvements in eyebrow hair count and thickness after 12 weeks, adding to the research into its hair-growth potential."
+          }
+        }
+      },
+      "block_order": [
+        "benefit_1",
+        "benefit_2",
+        "benefit_3",
+        "benefit_4",
+        "benefit_5",
+        "benefit_6",
+        "benefit_7",
+        "benefit_8",
+        "benefit_9"
+      ],
+      "type": "ingredient-ghk-cu",
+      "settings": {}
+    },
+    "ingredientpal150": {
+      "blocks": {
+        "benefit_1": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Collagen support: Laboratory research has shown increased collagen production in skin cells treated with Palmitoyl Tripeptide-1. Collagen helps give skin strength and structure, making this activity relevant to skincare focused on firmness and visible aging. Recent cell research also reported increased type III collagen following UV exposure."
+          }
+        },
+        "benefit_2": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Support for moisture-binding components: Ingredient-supplier research describes stimulation of glycosaminoglycan synthesis. Glycosaminoglycans are components of the skin’s matrix that bind water and contribute to its hydrated, supple character. This provides a rationale for using the peptide in formulas focused on skin smoothness and fullness."
+          }
+        },
+        "benefit_3": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Fine-line and wrinkle-care potential: Its collagen-related activity is one reason Palmitoyl Tripeptide-1 is used in products designed to soften the appearance of fine lines and wrinkles and improve skin texture."
+          }
+        },
+        "benefit_4": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Skin conditioning: Adds peptide-based conditioning to formulations intended to maintain a smooth, well-cared-for appearance."
+          }
+        },
+        "benefit_5": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Calming potential: Preclinical research has examined its effects on inflammatory signaling. In a mouse-skin study, a gel containing Palmitoyl Tetrapeptide-7 reduced levels of IL-6 and IL-1β following exposure to airborne particulate matter. These are signaling molecules involved in inflammatory responses. The findings provide a research basis for its use in formulas focused on skin comfort and environmental-stress care."
+          }
+        },
+        "benefit_6": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Collagen-related support: Recent laboratory research reported increased type III collagen in UV-exposed skin cells treated with Palmitoyl Tetrapeptide-7. Type III collagen forms part of the skin’s structural network, contributing to its resilience."
+          }
+        },
+        "benefit_7": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Firmness and elasticity care: Palmitoyl Tetrapeptide-7 is used in cosmetic ingredients developed to improve the appearance of firmness and elasticity, supporting a more supple-looking complexion."
+          }
+        },
+        "benefit_8": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Smoother, conditioned skin: Its cosmetic role includes skin conditioning and smoothing, complementing formulas focused on visible signs of aging."
+          }
+        }
+      },
+      "block_order": [
+        "benefit_1",
+        "benefit_2",
+        "benefit_3",
+        "benefit_4",
+        "benefit_5",
+        "benefit_6",
+        "benefit_7",
+        "benefit_8"
+      ],
+      "type": "ingredient-pal-150",
+      "settings": {}
+    },
+    "ingredientniacinamide": {
+      "blocks": {
+        "benefit_1": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Supports the moisture barrier: Helps support the production of ceramides and other natural skin lipids that keep the protective barrier functioning well."
+          }
+        },
+        "benefit_2": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Helps retain hydration: Reduces moisture loss, helping dry skin feel softer and more comfortable."
+          }
+        },
+        "benefit_3": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Promotes a more even complexion: Helps reduce the appearance of dark spots and uneven skin tone with consistent use."
+          }
+        },
+        "benefit_4": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Reduces visible redness: Can help soften the appearance of red blotchiness for a more even-looking complexion."
+          }
+        },
+        "benefit_5": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Improves the appearance of fine lines and texture: Supports smoother-looking skin and can help make fine lines less noticeable over time."
+          }
+        },
+        "benefit_6": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Helps reduce excess shine: Can help reduce surface oiliness, making it useful for oily and combination skin."
+          }
+        }
+      },
+      "block_order": [
+        "benefit_1",
+        "benefit_2",
+        "benefit_3",
+        "benefit_4",
+        "benefit_5",
+        "benefit_6"
+      ],
+      "type": "ingredient-niacinamide",
+      "settings": {}
+    },
+    "ingredientsodiumhyaluronate": {
+      "blocks": {
+        "benefit_1": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Supports hydration: Attracts and binds water, helping maintain moisture in the skin’s outer layers."
+          }
+        },
+        "benefit_2": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Promotes a plumper appearance: Improved hydration helps skin look fuller, smoother, and refreshed."
+          }
+        },
+        "benefit_3": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Softens the appearance of dehydration lines: Moisture replenishment can make fine surface lines associated with dryness less noticeable."
+          }
+        },
+        "benefit_4": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Supports softness and suppleness: Helps dry skin feel more flexible and comfortable, with a smoother surface texture."
+          }
+        },
+        "benefit_5": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Scalp hydration: Provides moisture-binding care for scalp skin, supporting a well-hydrated surface."
+          }
+        },
+        "benefit_6": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Dryness-related comfort: Helps support hydration where the scalp feels dry or tight."
+          }
+        },
+        "benefit_7": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Conditioning support: Complements the other ingredients in our formula as part of a moisturizing scalp-care routine."
+          }
+        }
+      },
+      "block_order": [
+        "benefit_1",
+        "benefit_2",
+        "benefit_3",
+        "benefit_4",
+        "benefit_5",
+        "benefit_6",
+        "benefit_7"
+      ],
+      "type": "ingredient-sodium-hyaluronate",
+      "settings": {}
+    },
+    "ingredientpdrn": {
+      "blocks": {
+        "benefit_1": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Salmon-derived PDRN: Polydeoxyribonucleotides—fragments of DNA studied for their biological activity in skin research."
+          }
+        },
+        "benefit_2": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Peptides and proteins: Cell-produced molecules that include fragments of structural proteins and molecules associated with cellular signaling."
+          }
+        },
+        "benefit_3": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Growth factors: Signaling proteins associated with processes such as cell activity, tissue maintenance, and renewal."
+          }
+        },
+        "benefit_4": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Native exosomes: Small, cell-produced vesicles that carry biological cargo, including proteins and nucleic acids."
+          }
+        },
+        "benefit_5": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Structural components: The supplier identifies collagen, laminin, fibronectin, and other proteins associated with the extracellular matrix."
+          }
+        },
+        "benefit_6": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Antioxidants and nutrients: Additional components reported by the supplier include amino acids, vitamins, minerals, and antioxidants such as glutathione."
+          }
+        },
+        "benefit_7": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Collagen support: Supplier-reported laboratory studies on cultured human skin cells found increased type I procollagen production, providing a research basis for interest in skin firmness."
+          }
+        },
+        "benefit_8": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Elasticity support: The same laboratory program reported increased elastin production. Elastin contributes to skin’s ability to stretch and rebound."
+          }
+        },
+        "benefit_9": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Calming potential: Laboratory testing reported reductions in inflammation-associated signals, including IL-6. This supports further exploration of the complex in skincare focused on comfort and environmental-stress care."
+          }
+        },
+        "benefit_10": {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Renewal-related activity: In a laboratory scratch assay, the complex increased skin-cell migration—a process studied in tissue-repair research."
+          }
+        }
+      },
+      "block_order": [
+        "benefit_1",
+        "benefit_2",
+        "benefit_3",
+        "benefit_4",
+        "benefit_5",
+        "benefit_6",
+        "benefit_7",
+        "benefit_8",
+        "benefit_9",
+        "benefit_10"
+      ],
+      "type": "ingredient-pdrn",
+      "settings": {}
+    },
+    "ingredientpurifiedwater": {
+      "blocks": {},
+      "block_order": [],
+      "type": "ingredient-purified-water",
+      "settings": {}
+    },
+    "ingredientglycerin": {
+      "blocks": {
+        "benefit_1": {
+          "type": "benefit",
+          "settings": {
+            "text": "Helps maintain hydration."
+          }
+        },
+        "benefit_2": {
+          "type": "benefit",
+          "settings": {
+            "text": "Softens dry, rough-feeling skin."
+          }
+        },
+        "benefit_3": {
+          "type": "benefit",
+          "settings": {
+            "text": "Supports a comfortable, moisturized scalp."
+          }
+        },
+        "benefit_4": {
+          "type": "benefit",
+          "settings": {
+            "text": "Complements sodium hyaluronate as part of the formula’s moisturizing base."
+          }
+        }
+      },
+      "block_order": [
+        "benefit_1",
+        "benefit_2",
+        "benefit_3",
+        "benefit_4"
+      ],
+      "type": "ingredient-glycerin",
+      "settings": {}
+    },
+    "ingredientphenoxyethanol": {
+      "blocks": {},
+      "block_order": [],
+      "type": "ingredient-phenoxyethanol",
+      "settings": {}
+    }
+  },
+  "order": [
+    "ingredientshero",
+    "ingredientsprimarygrid",
+    "ingredientssupportgrid",
+    "ingredientghkcu",
+    "ingredientpal150",
+    "ingredientniacinamide",
+    "ingredientsodiumhyaluronate",
+    "ingredientpdrn",
+    "ingredientpurifiedwater",
+    "ingredientglycerin",
+    "ingredientphenoxyethanol"
+  ]
 }

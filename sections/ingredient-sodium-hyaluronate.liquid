@@ -1,56 +1,340 @@
-﻿{% comment %}
-  Sodium hyaluronate ingredient section.
+{% comment %}
+  Section contract.
+  Renders sodium hyaluronate content from the supplied Ingredients reference with configurable layout and color settings.
   @example
-  Edit the section content and image using the Theme Editor.
+  <!-- Add this section to the Ingredients page template. -->
 {% endcomment %}
-<section id="gx-{{ section.id }}" class="gx-ingredient gx-ingredient-sodium-hyaluronate" style="--gx-width:{{ section.settings.section_width }}px;--gx-bg:{{ section.settings.background }};--gx-text:{{ section.settings.text_color }};--gx-head:{{ section.settings.heading_color }};--gx-pt:{{ section.settings.padding_top }}px;--gx-pb:{{ section.settings.padding_bottom }}px;--gx-px:{{ section.settings.padding_x }}px;--gx-pxm:{{ section.settings.padding_x_mobile }}px;--gx-gap:{{ section.settings.content_gap }}px;--gx-gapm:{{ section.settings.content_gap_mobile }}px;--gx-title:{{ section.settings.heading_size }}px;--gx-titlem:{{ section.settings.heading_size_mobile }}px;--gx-body:{{ section.settings.body_size }}px;--gx-bodym:{{ section.settings.body_size_mobile }}px">
-<style>#gx-{{ section.id }}{background:var(--gx-bg);color:var(--gx-text);padding:var(--gx-pt) var(--gx-px) var(--gx-pb)}#gx-{{ section.id }} .inner{max-width:var(--gx-width);margin:auto;display:grid;gap:var(--gx-gap);align-items:center}#gx-{{ section.id }} h1,#gx-{{ section.id }} h2{color:var(--gx-head);font-size:var(--gx-title)}#gx-{{ section.id }} p,#gx-{{ section.id }} li{font-size:var(--gx-body);line-height:1.65}#gx-{{ section.id }} .ingredient-placeholder{aspect-ratio:4/3;width:{{ section.settings.image_width }}%;overflow:hidden}#gx-{{ section.id }} svg{width:100%;height:100%}@media(max-width:760px){#gx-{{ section.id }}{padding-inline:var(--gx-pxm)}#gx-{{ section.id }} .inner{gap:var(--gx-gapm)}#gx-{{ section.id }} h1,#gx-{{ section.id }} h2{font-size:var(--gx-titlem)}#gx-{{ section.id }} p,#gx-{{ section.id }} li{font-size:var(--gx-bodym)}}</style>
+<section id="sodium-hyaluronate" class="ingredients-page ingredient-detail" data-section-id="{{ section.id }}" aria-labelledby="sodium-title" style="--ig-bg:{{ section.settings.background }};--ig-heading:{{ section.settings.heading_color }};--ig-text:{{ section.settings.text_color }};--ig-accent:{{ section.settings.accent_color }};--ig-width:{{ section.settings.section_width | default: 1320 }}px;--ig-edge:max(0px, calc(5.9vw + {{ section.settings.padding_x | default: 80 }}px - 80px));--ig-edge-mobile:max(0px, calc(6vw + {{ section.settings.padding_x_mobile | default: 24 }}px - 24px));--ig-pt:{{ section.settings.padding_top | default: 68 }}px;--ig-pb:{{ section.settings.padding_bottom | default: 68 }}px;--ig-ptm:{{ section.settings.padding_top_mobile | default: 40 }}px;--ig-pbm:{{ section.settings.padding_bottom_mobile | default: 40 }}px;--ig-h:{{ section.settings.heading_size | default: 33 }}px;--ig-hm:{{ section.settings.heading_size_mobile | default: 29 }}px;--ig-sub:{{ section.settings.subheading_size | default: 23 }}px;--ig-subm:{{ section.settings.subheading_size_mobile | default: 18 }}px;--ig-body:{{ section.settings.body_size | default: 17 }}px;--ig-bodym:{{ section.settings.body_size_mobile | default: 14 }}px;--ig-gap:{{ section.settings.content_gap | default: 52 }}px;--ig-gapm:{{ section.settings.content_gap_mobile | default: 24 }}px;--ig-image:{{ section.settings.image_width | default: 92 }}%">
 <div class="inner">
-{% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'lazy' }}{% else %}<div class="ingredient-placeholder">{{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}</div>{% endif %}
-<div class="ingredient-copy"><h2>{{ section.settings.heading | escape }}</h2>{{ section.settings.content }}</div>
-</div></section>
-{% schema %}
-{"name":"Sodium hyaluronate","settings":[{"type":"text","id":"heading","label":"Heading","default":"SODIUM HYALURONATE â€” A FORM OF HYALURONIC ACID"},{"type":"richtext","id":"content","label":"Content","default":"&lt;section class="ingredient-detail" id="sodium-hyaluronate" aria-labelledby="sodium-title"&gt;
-  &lt;div class="inner"&gt;
-    &lt;div class="intro"&gt;
-      &lt;div class="intro-text"&gt;
-        
-        &lt;p class="tagline"&gt;Hydration â€¢ Smoother-Looking Skin â€¢ Scalp Comfort&lt;/p&gt;
-        
-        &lt;p&gt;Sodium hyaluronate is the sodium-salt form of hyaluronic acid, a moisture-binding substance naturally present in the skin. It functions as a humectant, meaning it attracts and holds water to help maintain hydration.&lt;/p&gt;
-        &lt;p&gt;Its ability to bind moisture makes it a valuable ingredient in products designed to keep skin looking plump and feeling soft, supple, and comfortable.&lt;/p&gt;
-        
-        &lt;p&gt;We use sodium hyaluronate as a hydrating component of our formulaâ€™s carrier base. It brings moisture-binding benefits while helping create a smooth medium for applying our ingredients across the skin and scalp.&lt;/p&gt;
-        &lt;p&gt;It complements our copper peptides, niacinamide, and other selected ingredients by making hydration a central part of the formula.&lt;/p&gt;
-      &lt;/div&gt;
-      &lt;figure class="intro-media"&gt;
-        
-      &lt;/figure&gt;
-    &lt;/div&gt;
-    &lt;div class="detail-extra"&gt;
-      &lt;div class="detail-columns"&gt;
-        &lt;div&gt;
-          
-          &lt;ul class="bullets"&gt;
-            &lt;li&gt;Supports hydration: Attracts and binds water, helping maintain moisture in the skinâ€™s outer layers.&lt;/li&gt;
-            &lt;li&gt;Promotes a plumper appearance: Improved hydration helps skin look fuller, smoother, and refreshed.&lt;/li&gt;
-            &lt;li&gt;Softens the appearance of dehydration lines: Moisture replenishment can make fine surface lines associated with dryness less noticeable.&lt;/li&gt;
-            &lt;li&gt;Supports softness and suppleness: Helps dry skin feel more flexible and comfortable, with a smoother surface texture.&lt;/li&gt;
-          &lt;/ul&gt;
-        &lt;/div&gt;
-        &lt;div&gt;
-          
-          &lt;p&gt;We include sodium hyaluronate in scalp care based on the same moisture-binding properties that benefit facial skin.&lt;/p&gt;
-          &lt;ul class="bullets"&gt;
-            &lt;li&gt;Scalp hydration: Provides moisture-binding care for scalp skin, supporting a well-hydrated surface.&lt;/li&gt;
-            &lt;li&gt;Dryness-related comfort: Helps support hydration where the scalp feels dry or tight.&lt;/li&gt;
-            &lt;li&gt;Conditioning support: Complements the other ingredients in our formula as part of a moisturizing scalp-care routine.&lt;/li&gt;
-          &lt;/ul&gt;
-          
-          &lt;p&gt;Sodium hyaluronate forms part of the water-based medium used to apply our ingredients. Its water-binding and gel-forming properties support smooth application while providing hydration of its own.&lt;/p&gt;
-        &lt;/div&gt;
-      &lt;/div&gt;
-    &lt;/div&gt;
-  &lt;/div&gt;
-&lt;/section&gt;"},{"type":"image_picker","id":"image","label":"Image"},{"type":"range","id":"section_width","label":"Maximum content width","min":600,"max":2600,"step":20,"default":1600,"unit":"px"},{"type":"color","id":"background","label":"Background","default":"#ffffff"},{"type":"color","id":"heading_color","label":"Heading color","default":"#173d4c"},{"type":"color","id":"text_color","label":"Text color","default":"#25343a"},{"type":"range","id":"padding_top","label":"Desktop top padding","min":0,"max":200,"step":2,"default":60,"unit":"px"},{"type":"range","id":"padding_bottom","label":"Desktop bottom padding","min":0,"max":200,"step":2,"default":60,"unit":"px"},{"type":"range","id":"padding_x","label":"Desktop side padding","min":0,"max":100,"step":2,"default":32,"unit":"px"},{"type":"range","id":"padding_x_mobile","label":"Mobile side padding","min":0,"max":100,"step":2,"default":20,"unit":"px"},{"type":"range","id":"content_gap","label":"Desktop content gap","min":0,"max":120,"step":2,"default":32,"unit":"px"},{"type":"range","id":"content_gap_mobile","label":"Mobile content gap","min":0,"max":120,"step":2,"default":24,"unit":"px"},{"type":"range","id":"heading_size","label":"Desktop heading size","min":16,"max":80,"step":1,"default":36,"unit":"px"},{"type":"range","id":"heading_size_mobile","label":"Mobile heading size","min":16,"max":60,"step":1,"default":28,"unit":"px"},{"type":"range","id":"body_size","label":"Desktop body size","min":12,"max":30,"step":1,"default":16,"unit":"px"},{"type":"range","id":"body_size_mobile","label":"Mobile body size","min":12,"max":24,"step":1,"default":14,"unit":"px"},{"type":"range","id":"image_width","label":"Image width","min":20,"max":100,"step":1,"default":68,"unit":"%"}],"presets":[{"name":"Sodium hyaluronate"}]}
-{% endschema %}
+    <div class="intro">
+      <div class="intro-text"><h2 id="sodium-title">{{ section.settings.heading | escape }}</h2><p class="tagline">{{ section.settings.tagline | escape }}</p>{{ section.settings.intro_content }}</div>
+      <figure class="intro-media">
+        {% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1400 | image_tag: widths: '350, 700, 1000, 1400', sizes: '(max-width: 760px) 90vw, 45vw', loading: 'lazy', alt: section.settings.image_alt }}{% else %}<div class="image-placeholder" role="img" aria-label="Image placeholder: {{ section.settings.image_alt | escape }}"></div>{% endif %}
+      </figure>
+    </div>
+    <div class="detail-extra">
+      <div class="detail-columns"><div>{{ section.settings.column_1_before }}<ul class="bullets">{% for block in section.blocks %}{% if block.type == 'benefit' and block.settings.column == 'column_1' %}<li {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</li>{% endif %}{% endfor %}</ul></div><div>{{ section.settings.column_2_before }}<ul class="bullets">{% for block in section.blocks %}{% if block.type == 'benefit' and block.settings.column == 'column_2' %}<li {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</li>{% endif %}{% endfor %}</ul>{{ section.settings.column_2_after }}</div></div>
+    </div>
+  </div>
+</section>
+{% schema %}{
+  "name": "Sodium hyaluronate",
+  "settings": [
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#0f343e"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#28444e"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent Color",
+      "default": "#237d88"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "range",
+      "id": "section_width",
+      "label": "Maximum Content Width",
+      "min": 600,
+      "max": 2600,
+      "step": 20,
+      "default": 1320,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Desktop Top Padding",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "default": 44,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Desktop Bottom Padding",
+      "min": 0,
+      "max": 160,
+      "step": 4,
+      "default": 68,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "label": "Mobile Top Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "label": "Mobile Bottom Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_x",
+      "label": "Desktop Side Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 80,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_x_mobile",
+      "label": "Mobile Side Padding",
+      "min": 0,
+      "max": 100,
+      "step": 2,
+      "default": 24,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size",
+      "label": "Desktop Heading Size",
+      "min": 24,
+      "max": 96,
+      "step": 1,
+      "default": 33,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "heading_size_mobile",
+      "label": "Mobile Heading Size",
+      "min": 20,
+      "max": 60,
+      "step": 1,
+      "default": 29,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "subheading_size",
+      "label": "Desktop Subheading Size",
+      "min": 14,
+      "max": 36,
+      "step": 1,
+      "default": 23,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "subheading_size_mobile",
+      "label": "Mobile Subheading Size",
+      "min": 14,
+      "max": 28,
+      "step": 1,
+      "default": 18,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "body_size",
+      "label": "Desktop Body Text Size",
+      "min": 12,
+      "max": 22,
+      "step": 1,
+      "default": 17,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "body_size_mobile",
+      "label": "Mobile Body Text Size",
+      "min": 12,
+      "max": 20,
+      "step": 1,
+      "default": 14,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_gap",
+      "label": "Desktop Content Gap",
+      "min": 16,
+      "max": 100,
+      "step": 2,
+      "default": 52,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "content_gap_mobile",
+      "label": "Mobile Content Gap",
+      "min": 8,
+      "max": 48,
+      "step": 2,
+      "default": 24,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "image_width",
+      "label": "Image Width",
+      "min": 50,
+      "max": 100,
+      "step": 1,
+      "default": 92,
+      "unit": "%"
+    },
+    {
+      "type": "text",
+      "id": "tagline",
+      "label": "Tagline",
+      "default": "Hydration • Smoother-Looking Skin • Scalp Comfort"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Ingredient Heading",
+      "default": "SODIUM HYALURONATE — A FORM OF HYALURONIC ACID"
+    },
+    {
+      "type": "richtext",
+      "id": "intro_content",
+      "label": "Introduction Content",
+      "default": "<h3>What is sodium hyaluronate?</h3>\n        <p>Sodium hyaluronate is the sodium-salt form of hyaluronic acid, a moisture-binding substance naturally present in the skin. It functions as a humectant, meaning it attracts and holds water to help maintain hydration.</p>\n        <p>Its ability to bind moisture makes it a valuable ingredient in products designed to keep skin looking plump and feeling soft, supple, and comfortable.</p>\n        <h3>Why we use it in our formula</h3>\n        <p>We use sodium hyaluronate as a hydrating component of our formula’s carrier base. It brings moisture-binding benefits while helping create a smooth medium for applying our ingredients across the skin and scalp.</p>\n        <p>It complements our copper peptides, niacinamide, and other selected ingredients by making hydration a central part of the formula.</p>"
+    },
+    {
+      "type": "text",
+      "id": "image_alt",
+      "label": "Image Alt Text",
+      "default": "Translucent sodium hyaluronate gel on a reflective circular glass dish"
+    },
+    {
+      "type": "richtext",
+      "id": "column_1_before",
+      "label": "Column 1 Content Before Benefits",
+      "default": "<h3>Benefits for the skin</h3>"
+    },
+    {
+      "type": "richtext",
+      "id": "column_2_before",
+      "label": "Column 2 Content Before Benefits",
+      "default": "<h3>Benefits for the scalp</h3>\n          <p>We include sodium hyaluronate in scalp care based on the same moisture-binding properties that benefit facial skin.</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "column_2_after",
+      "label": "Column 2 Content After Benefits",
+      "default": "<h3>Its role as a hydrating carrier</h3>\n          <p>Sodium hyaluronate forms part of the water-based medium used to apply our ingredients. Its water-binding and gel-forming properties support smooth application while providing hydration of its own.</p>"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Sodium hyaluronate",
+      "blocks": [
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Supports hydration: Attracts and binds water, helping maintain moisture in the skin’s outer layers."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Promotes a plumper appearance: Improved hydration helps skin look fuller, smoother, and refreshed."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Softens the appearance of dehydration lines: Moisture replenishment can make fine surface lines associated with dryness less noticeable."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_1",
+            "text": "Supports softness and suppleness: Helps dry skin feel more flexible and comfortable, with a smoother surface texture."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Scalp hydration: Provides moisture-binding care for scalp skin, supporting a well-hydrated surface."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Dryness-related comfort: Helps support hydration where the scalp feels dry or tight."
+          }
+        },
+        {
+          "type": "benefit",
+          "settings": {
+            "column": "column_2",
+            "text": "Conditioning support: Complements the other ingredients in our formula as part of a moisturizing scalp-care routine."
+          }
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "type": "benefit",
+      "name": "Benefit item",
+      "settings": [
+        {
+          "type": "select",
+          "id": "column",
+          "label": "Benefit Group",
+          "options": [
+            {
+              "value": "column_1",
+              "label": "Benefits for the skin"
+            },
+            {
+              "value": "column_2",
+              "label": "Benefits for the scalp"
+            }
+          ]
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Benefit Text"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 24
+}{% endschema %}
