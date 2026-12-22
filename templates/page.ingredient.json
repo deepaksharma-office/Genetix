@@ -50,6 +50,7 @@
           "settings": {
             "title": "GHK-Cu",
             "description": "Peptide Care for Skin, Scalp & Hair-Follicle Support",
+            "image": "shopify://shop_images/1b64b12b0829c66115817897fa98409fdd5275bd.png",
             "image_alt": "Blue GHK-Cu powder and a blue liquid droplet on polished glass",
             "link": "#ghk-cu"
           }
@@ -59,6 +60,7 @@
           "settings": {
             "title": "PAL-150",
             "description": "Collagen Support • Firmness & Elasticity • Smoother-Looking Skin",
+            "image": "shopify://shop_images/26de80b536f268fff460af58bb6131a287bc07f6.png",
             "image_alt": "Blue and silver PAL-150 molecular structures",
             "link": "#pal-150"
           }
@@ -77,6 +79,7 @@
           "settings": {
             "title": "SODIUM HYALURONATE",
             "description": "Hydration • Smoother-Looking Skin • Scalp Comfort",
+            "image": "shopify://shop_images/c407ffd99085a7aa715f09db25c242aa40fe720e.png",
             "image_alt": "Clear sodium hyaluronate gel",
             "link": "#sodium-hyaluronate"
           }
@@ -86,6 +89,7 @@
           "settings": {
             "title": "PDRN+",
             "description": "Marine-Derived Skin Conditioning & Renewal Research",
+            "image": "shopify://shop_images/5df92d33d35abe4ad42ee78e93c6f8ba1bba0adc.png",
             "image_alt": "Pink PDRN+ droplet with a DNA helix",
             "link": "#pdrn"
           }
