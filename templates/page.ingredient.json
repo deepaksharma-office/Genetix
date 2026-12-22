@@ -70,6 +70,7 @@
           "settings": {
             "title": "NIACINAMIDE",
             "description": "Barrier Support • Hydration • Smoother, More Even-Looking Skin",
+            "image": "shopify://shop_images/000576bd1d302b2f93ac64230ae60b5cf2cc62c3.png",
             "image_alt": "White niacinamide powder and clear droplets on glass",
             "link": "#niacinamide"
           }
@@ -133,6 +134,7 @@
           "settings": {
             "title": "Purified Water",
             "description": "The Foundation of Our Formula",
+            "image": "shopify://shop_images/57936f2b7d9c431938f71e9c3dd0b71d6563374e.png",
             "image_alt": "A purified water drop above a reflective glass surface",
             "link": "#purified-water"
           }
@@ -142,6 +144,7 @@
           "settings": {
             "title": "Glycerin",
             "description": "Hydration and Softness",
+            "image": "shopify://shop_images/8a7d5762cf04eab8f32d1ff2f0b08c0674814671.png",
             "image_alt": "Clear glycerin flowing onto polished glass",
             "link": "#glycerin"
           }
@@ -151,6 +154,7 @@
           "settings": {
             "title": "Phenoxyethanol",
             "description": "Formula Preservation",
+            "image": "shopify://shop_images/d85b1aa8a5356236c7cb53c627becd8f4446db4c.png",
             "image_alt": "A clear phenoxyethanol droplet falling from a pipette",
             "link": "#phenoxyethanol"
           }
