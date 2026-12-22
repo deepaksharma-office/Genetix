@@ -272,6 +272,7 @@
         "heading_color": "#0f343e",
         "text_color": "#28444e",
         "accent_color": "#237d88",
+        "image": "shopify://shop_images/3ea95f5b01ca5fb2bb896e8e34eee37446cf6b6a.png",
         "section_width": 1320,
         "padding_top": 68,
         "padding_bottom": 68,
@@ -291,11 +292,11 @@
         "tagline": "Sourced from 99% Pure Cosmetic-Grade Crystals",
         "subtitle": "Peptide Care for Skin, Scalp & Hair-Follicle Support",
         "heading": "COPPER TRIPEPTIDE-1 — GHK-Cu",
-        "intro_content": "<h3>What is GHK-Cu?</h3>\n        <p>Copper Tripeptide-1, commonly known as GHK-Cu, combines copper with a peptide made from three amino acids: glycine, histidine, and lysine. The GHK peptide occurs naturally in the human body and has a strong affinity for copper.</p>\n        <p>In skincare, GHK-Cu is valued for its skin-conditioning properties and research into collagen, elastin, visible signs of aging, and hair-follicle activity.</p>\n        <h3>Why we use it in our formula</h3>\n        <p>GHK-Cu is a key ingredient in our skin and scalp formula. We selected it for its conditioning properties and promising research into smoother, firmer-looking skin and hair-growth support. It complements our other ingredients to provide comprehensive care for the skin and scalp.</p>",
+        "intro_content": "<h3>What is GHK-Cu?</h3><p>Copper Tripeptide-1, commonly known as GHK-Cu, combines copper with a peptide made from three amino acids: glycine, histidine, and lysine. The GHK peptide occurs naturally in the human body and has a strong affinity for copper.</p><p>In skincare, GHK-Cu is valued for its skin-conditioning properties and research into collagen, elastin, visible signs of aging, and hair-follicle activity.</p><h3>Why we use it in our formula</h3><p>GHK-Cu is a key ingredient in our skin and scalp formula. We selected it for its conditioning properties and promising research into smoother, firmer-looking skin and hair-growth support. It complements our other ingredients to provide comprehensive care for the skin and scalp.</p>",
         "image_alt": "GHK-Cu blue copper peptide crystals with a blue liquid droplet",
         "column_1_before": "<h3>Potential benefits for the skin</h3>",
         "column_2_before": "<h3>Potential benefits for the scalp and hair</h3>",
-        "column_2_after": "<h3>Our ingredient source</h3>\n          <p>We formulate with 99% pure, cosmetic-grade GHK-Cu crystals. This purity specification applies to the raw ingredient selected for our skin and scalp formula.</p>"
+        "column_2_after": "<h3>Our ingredient source</h3><p>We formulate with 99% pure, cosmetic-grade GHK-Cu crystals. This purity specification applies to the raw ingredient selected for our skin and scalp formula.</p>"
       }
     },
     "ingredientpal150": {
@@ -373,6 +374,7 @@
         "heading_color": "#0f343e",
         "text_color": "#28444e",
         "accent_color": "#237d88",
+        "image": "shopify://shop_images/6c0c6dc6906e0cf8f514e7ce801cecdc41d60cde.png",
         "section_width": 1320,
         "padding_top": 68,
         "padding_bottom": 68,
@@ -391,15 +393,15 @@
         "image_width": 87,
         "tagline": "Collagen Support • Firmness & Elasticity • Smoother-Looking Skin",
         "heading": "PAL-150 DUAL PEPTIDE COMPLEX",
-        "intro_content": "<h3>What is PAL-150?</h3>\n        <p>PAL-150 combines two complementary skincare peptides: Palmitoyl Tripeptide-1 and Palmitoyl Tetrapeptide-7. This pairing is used in formulations focused on fine lines, wrinkles, skin firmness, and overall skin conditioning.</p>\n        <p>Both are palmitoylated peptides, meaning their amino-acid chains are linked to palmitic acid, a fatty acid used to adapt the peptides for topical cosmetic formulations.</p>\n        <h3>Why we use it in our formula</h3>\n        <p>We selected PAL-150 to complement our GHK-Cu copper peptide, niacinamide, and hydrating sodium hyaluronate base. It adds complementary peptide activity to our approach to smoother, firmer, more supple-looking skin.</p>",
+        "intro_content": "<h3>What is PAL-150?</h3><p>PAL-150 combines two complementary skincare peptides: Palmitoyl Tripeptide-1 and Palmitoyl Tetrapeptide-7. This pairing is used in formulations focused on fine lines, wrinkles, skin firmness, and overall skin conditioning.</p><p>Both are palmitoylated peptides, meaning their amino-acid chains are linked to palmitic acid, a fatty acid used to adapt the peptides for topical cosmetic formulations.</p><h3>Why we use it in our formula</h3><p>We selected PAL-150 to complement our GHK-Cu copper peptide, niacinamide, and hydrating sodium hyaluronate base. It adds complementary peptide activity to our approach to smoother, firmer, more supple-looking skin.</p>",
         "image_alt": "Blue and silver dual peptide molecular structures on a reflective glass dish",
-        "wide_copy_1": "<h3>Why these two peptides are paired</h3>\n        <p>The peptides bring overlapping and complementary areas of research to PAL-150. Palmitoyl Tripeptide-1 contributes collagen-focused signaling and interest in the skin’s moisture-binding matrix. Palmitoyl Tetrapeptide-7 adds research into skin-stress responses alongside its own collagen-related activity.</p>\n        <p>Together, they make PAL-150 a peptide complex selected for fine-line care, firmness, elasticity, smoother texture, and overall skin conditioning.</p>",
+        "wide_copy_1": "<h3>Why these two peptides are paired</h3><p>The peptides bring overlapping and complementary areas of research to PAL-150. Palmitoyl Tripeptide-1 contributes collagen-focused signaling and interest in the skin’s moisture-binding matrix. Palmitoyl Tetrapeptide-7 adds research into skin-stress responses alongside its own collagen-related activity.</p><p>Together, they make PAL-150 a peptide complex selected for fine-line care, firmness, elasticity, smoother texture, and overall skin conditioning.</p>",
         "column_1_before": "<h4>PALMITOYL TRIPEPTIDE-1</h4>",
         "column_2_before": "<h4>PALMITOYL TETRAPEPTIDE-7</h4>",
         "column_1_subheading": "Collagen & Skin-Matrix Support",
-        "column_1_between": "<p>Palmitoyl Tripeptide-1, also called Pal-GHK, contains three amino acids—glycine, histidine, and lysine—linked to palmitic acid. It is used as a signaling peptide in skincare, with research focused on the production of components of the skin’s extracellular matrix: the network surrounding skin cells that provides structural support.</p>\n          <h3>Individual benefits and research</h3>",
+        "column_1_between": "<p>Palmitoyl Tripeptide-1, also called Pal-GHK, contains three amino acids—glycine, histidine, and lysine—linked to palmitic acid. It is used as a signaling peptide in skincare, with research focused on the production of components of the skin’s extracellular matrix: the network surrounding skin cells that provides structural support.</p><h3>Individual benefits and research</h3>",
         "column_2_subheading": "Skin-Stress Response & Resilience Support",
-        "column_2_between": "<p>Palmitoyl Tetrapeptide-7, also called Pal-GQPR, contains four amino acids—glycine, glutamine, proline, and arginine—linked to palmitic acid. Its research includes both collagen-related activity and the skin’s response to environmental stress.</p>\n          <h3>Individual benefits and research</h3>"
+        "column_2_between": "<p>Palmitoyl Tetrapeptide-7, also called Pal-GQPR, contains four amino acids—glycine, glutamine, proline, and arginine—linked to palmitic acid. Its research includes both collagen-related activity and the skin’s response to environmental stress.</p><h3>Individual benefits and research</h3>"
       }
     },
     "ingredientniacinamide": {
@@ -461,6 +463,7 @@
         "heading_color": "#0f343e",
         "text_color": "#28444e",
         "accent_color": "#237d88",
+        "image": "shopify://shop_images/ccd99119669ff65d49ea4c252254812b4cbdd2f6.png",
         "section_width": 1320,
         "padding_top": 68,
         "padding_bottom": 68,
@@ -479,9 +482,9 @@
         "image_width": 72,
         "tagline": "Barrier Support • Hydration • Smoother, More Even-Looking Skin",
         "heading": "NIACINAMIDE — VITAMIN B3",
-        "intro_content": "<h3>What is niacinamide?</h3>\n        <p>Niacinamide is a form of vitamin B3 that helps support the skin’s protective moisture barrier and improve its overall appearance. It offers several complementary benefits, from moisture retention to a more even complexion.</p>\n        <h3>Why we use it in our formula</h3>\n        <p>We include niacinamide to help skin retain moisture, feel smoother, and look more balanced. Its combination of barrier support and visible skin benefits makes it a valuable ingredient in our skin and scalp care formula.</p>",
+        "intro_content": "<h3>What is niacinamide?</h3><p>Niacinamide is a form of vitamin B3 that helps support the skin’s protective moisture barrier and improve its overall appearance. It offers several complementary benefits, from moisture retention to a more even complexion.</p><h3>Why we use it in our formula</h3><p>We include niacinamide to help skin retain moisture, feel smoother, and look more balanced. Its combination of barrier support and visible skin benefits makes it a valuable ingredient in our skin and scalp care formula.</p>",
         "image_alt": "Fine white niacinamide powder and clear droplets on glass",
-        "wide_copy_1": "<h3>Why we include it for scalp care</h3>\n        <p>The scalp needs moisture-barrier care just like facial skin. Drawing on niacinamide’s established benefits for skin, we include it to support scalp hydration and barrier care, with the goal of keeping scalp skin comfortable and well moisturized.</p>",
+        "wide_copy_1": "<h3>Why we include it for scalp care</h3><p>The scalp needs moisture-barrier care just like facial skin. Drawing on niacinamide’s established benefits for skin, we include it to support scalp hydration and barrier care, with the goal of keeping scalp skin comfortable and well moisturized.</p>",
         "benefits_heading": "Benefits for the skin"
       }
     },
@@ -552,6 +555,7 @@
         "heading_color": "#0f343e",
         "text_color": "#28444e",
         "accent_color": "#237d88",
+        "image": "shopify://shop_images/30845903f3d1511738871cd0b93ce62e3c2ce712.png",
         "section_width": 1320,
         "padding_top": 44,
         "padding_bottom": 68,
@@ -570,11 +574,11 @@
         "image_width": 92,
         "tagline": "Hydration • Smoother-Looking Skin • Scalp Comfort",
         "heading": "SODIUM HYALURONATE — A FORM OF HYALURONIC ACID",
-        "intro_content": "<h3>What is sodium hyaluronate?</h3>\n        <p>Sodium hyaluronate is the sodium-salt form of hyaluronic acid, a moisture-binding substance naturally present in the skin. It functions as a humectant, meaning it attracts and holds water to help maintain hydration.</p>\n        <p>Its ability to bind moisture makes it a valuable ingredient in products designed to keep skin looking plump and feeling soft, supple, and comfortable.</p>\n        <h3>Why we use it in our formula</h3>\n        <p>We use sodium hyaluronate as a hydrating component of our formula’s carrier base. It brings moisture-binding benefits while helping create a smooth medium for applying our ingredients across the skin and scalp.</p>\n        <p>It complements our copper peptides, niacinamide, and other selected ingredients by making hydration a central part of the formula.</p>",
+        "intro_content": "<h3>What is sodium hyaluronate?</h3><p>Sodium hyaluronate is the sodium-salt form of hyaluronic acid, a moisture-binding substance naturally present in the skin. It functions as a humectant, meaning it attracts and holds water to help maintain hydration.</p><p>Its ability to bind moisture makes it a valuable ingredient in products designed to keep skin looking plump and feeling soft, supple, and comfortable.</p><h3>Why we use it in our formula</h3><p>We use sodium hyaluronate as a hydrating component of our formula’s carrier base. It brings moisture-binding benefits while helping create a smooth medium for applying our ingredients across the skin and scalp.</p><p>It complements our copper peptides, niacinamide, and other selected ingredients by making hydration a central part of the formula.</p>",
         "image_alt": "Translucent sodium hyaluronate gel on a reflective circular glass dish",
         "column_1_before": "<h3>Benefits for the skin</h3>",
-        "column_2_before": "<h3>Benefits for the scalp</h3>\n          <p>We include sodium hyaluronate in scalp care based on the same moisture-binding properties that benefit facial skin.</p>",
-        "column_2_after": "<h3>Its role as a hydrating carrier</h3>\n          <p>Sodium hyaluronate forms part of the water-based medium used to apply our ingredients. Its water-binding and gel-forming properties support smooth application while providing hydration of its own.</p>"
+        "column_2_before": "<h3>Benefits for the scalp</h3><p>We include sodium hyaluronate in scalp care based on the same moisture-binding properties that benefit facial skin.</p>",
+        "column_2_after": "<h3>Its role as a hydrating carrier</h3><p>Sodium hyaluronate forms part of the water-based medium used to apply our ingredients. Its water-binding and gel-forming properties support smooth application while providing hydration of its own.</p>"
       }
     },
     "ingredientpdrn": {
@@ -668,6 +672,7 @@
         "heading_color": "#0f343e",
         "text_color": "#28444e",
         "accent_color": "#237d88",
+        "image": "shopify://shop_images/2bd9292b3d9ffe5d8499e5ed5783ec7f51048d04.png",
         "section_width": 1320,
         "padding_top": 68,
         "padding_bottom": 68,
@@ -686,10 +691,10 @@
         "image_width": 68,
         "ingredient_name": "Ingredient Name: Salmon Mesenchymal Cell Conditioned Media",
         "heading": "PDRN+ — WILDTYPE’S MARINE CELLULAR COMPLEX™",
-        "intro_content": "<p>Our formula features Marine Cellular Complex™ (PDRN+) by Wildtype, a complex produced through cultivated salmon cells.</p>\n        <p>It contains salmon-derived PDRN, peptides, growth factors, native exosomes, structural proteins, and antioxidants. We selected this ingredient to complement our GHK-Cu, PAL-150, niacinamide, and sodium hyaluronate, bringing a broad range of marine-derived components to our skin and scalp formula.</p>",
+        "intro_content": "<p>Our formula features Marine Cellular Complex™ (PDRN+) by Wildtype, a complex produced through cultivated salmon cells.</p><p>It contains salmon-derived PDRN, peptides, growth factors, native exosomes, structural proteins, and antioxidants. We selected this ingredient to complement our GHK-Cu, PAL-150, niacinamide, and sodium hyaluronate, bringing a broad range of marine-derived components to our skin and scalp formula.</p>",
         "image_alt": "Pink Marine Cellular Complex droplet with a DNA helix",
-        "wide_copy_1": "<p>Marine-Derived Skin Conditioning &amp; Renewal Research</p>\n        <h3>What is PDRN+?</h3>\n        <p>PDRN+ is a complex produced through the cultivation of salmon cells. As these cells grow, they release molecules into their surrounding nutrient medium. This conditioned medium is collected to create an ingredient containing a broad range of cell-derived components.</p>\n        <p>The supplier describes this complex as containing salmon-derived PDRN, peptides, proteins, growth factors, native exosomes, and antioxidants.</p>",
-        "wide_copy_2": "<h3>Why we use it in our formula</h3>\n        <p>We selected PDRN+ to complement our GHK-Cu copper peptide, PAL-150 peptide complex, niacinamide, and hydrating sodium hyaluronate base.</p>\n        <p>It adds a broad mixture of marine-derived components to our skin and scalp formula, supporting our focus on skin conditioning and the research behind smoother, firmer, more supple-looking skin.</p>",
+        "wide_copy_1": "<p>Marine-Derived Skin Conditioning & Renewal Research</p><h3>What is PDRN+?</h3><p>PDRN+ is a complex produced through the cultivation of salmon cells. As these cells grow, they release molecules into their surrounding nutrient medium. This conditioned medium is collected to create an ingredient containing a broad range of cell-derived components.</p><p>The supplier describes this complex as containing salmon-derived PDRN, peptides, proteins, growth factors, native exosomes, and antioxidants.</p>",
+        "wide_copy_2": "<h3>Why we use it in our formula</h3><p>We selected PDRN+ to complement our GHK-Cu copper peptide, PAL-150 peptide complex, niacinamide, and hydrating sodium hyaluronate base.</p><p>It adds a broad mixture of marine-derived components to our skin and scalp formula, supporting our focus on skin conditioning and the research behind smoother, firmer, more supple-looking skin.</p>",
         "column_1_before": "<h3>What the complex contains</h3>",
         "column_2_before": "<h3>Potential benefits and research</h3>",
         "details_label": "PDRN+ — SALMON MESENCHYMAL CELL CONDITIONED MEDIA"
@@ -702,6 +707,7 @@
         "heading_color": "#0f343e",
         "text_color": "#28444e",
         "accent_color": "#237d88",
+        "image": "shopify://shop_images/e79c897d0dd187faea90723301defbebd5c085aa.png",
         "section_width": 1320,
         "padding_top": 48,
         "padding_bottom": 48,
@@ -721,7 +727,7 @@
         "minimum_height": 550,
         "ingredient_name": "Ingredient name: Water (Aqua)",
         "heading": "Purified Water — The Foundation of Our Formula",
-        "intro_content": "<p>Purified water forms the liquid base of our formula. It helps dissolve water-soluble ingredients and provides a medium for applying the formula across the skin and scalp.</p>\n      <p>Why we use it: To bring our ingredients together in a water-based formula that spreads easily during application.</p>",
+        "intro_content": "<p>Purified water forms the liquid base of our formula. It helps dissolve water-soluble ingredients and provides a medium for applying the formula across the skin and scalp.</p><p>Why we use it: To bring our ingredients together in a water-based formula that spreads easily during application.</p>",
         "image_alt": "A clear purified water droplet falling into a reflective pool"
       }
     },
@@ -764,6 +770,7 @@
         "heading_color": "#0f343e",
         "text_color": "#28444e",
         "accent_color": "#237d88",
+        "image": "shopify://shop_images/0931f4acddbc62335741d12cb4b698df0c6a06e2.png",
         "section_width": 1320,
         "padding_top": 48,
         "padding_bottom": 48,
@@ -796,6 +803,7 @@
         "heading_color": "#0f343e",
         "text_color": "#28444e",
         "accent_color": "#237d88",
+        "image": "shopify://shop_images/def16fc1f3d9d9285842fa6da6f6c624ec2466ac.png",
         "section_width": 1320,
         "padding_top": 48,
         "padding_bottom": 48,
