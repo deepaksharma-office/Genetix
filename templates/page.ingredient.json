@@ -826,6 +826,33 @@
         "intro_content": "<p>Phenoxyethanol is a cosmetic preservative that helps inhibit microbial growth within the product.</p>",
         "image_alt": "Clear phenoxyethanol dripping from a pipette onto a glass dish"
       }
+    },
+     "genetix_newsletter": {
+      "type": "genetix-newsletter",
+      "settings": {
+        "image": "shopify://shop_images/ef7a204eecad8294f92f65a9558141e230facf17.png",
+        "image_alt": "",
+        "image_width": 360,
+        "image_width_mobile": 260,
+        "eyebrow": "PRIVATE ACCESS / GENETIX PEPTIDES",
+        "eyebrow_inline_image_scale": 100,
+        "eyebrow_inline_image_alt": "GENETIX",
+        "heading": "GENETIX PEPTIDES: Clinical Cellular Matrix.",
+        "heading_inline_image_scale": 100,
+        "heading_inline_image_alt": "GENETIX",
+        "text": "<p>Join our VIP Mailing List for new product updates, official launch dates, exclusive access to upcoming giveaways, and priority allocation on our high-purity GHK-Cu topical production runs.</p>",
+        "placeholder": "Your email address",
+        "button_label": "Join the VIP list",
+        "fine_print": "<p>By subscribing, you agree to receive GENETIX email updates. You can unsubscribe at any time.</p>",
+        "fine_print_inline_image_scale": 100,
+        "fine_print_inline_image_alt": "GENETIX",
+        "background": "#ffffff",
+        "text_color": "#173c48",
+        "button_background": "#153640",
+        "button_color": "#ffffff",
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
     }
   },
   "order": [
@@ -839,6 +866,7 @@
     "ingredientpdrn",
     "ingredientpurifiedwater",
     "ingredientglycerin",
-    "ingredientphenoxyethanol"
+    "ingredientphenoxyethanol",
+    "genetix_newsletter"
   ]
 }
