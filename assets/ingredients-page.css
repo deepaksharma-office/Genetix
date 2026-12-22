@@ -1,3 +1,4 @@
+
 @font-face {
   font-family: "Ingredients Poppins";
   src: url("ingredients-poppins.ttf") format("truetype");
@@ -5,11 +6,13 @@
   font-weight: 400;
   font-display: swap;
 }
+
 .ingredients-page {
   --ink: #0f343e;
   --body: #28444e;
   --teal: #237d88;
   --line: #d4e0e3;
+
   box-sizing: border-box;
   position: relative;
   display: block;
@@ -21,103 +24,539 @@
   line-height: 1.55;
   scroll-margin-top: 20px;
 }
-.ingredients-page *, .ingredients-page *::before, .ingredients-page *::after { box-sizing: border-box; }
-.ingredients-page h1, .ingredients-page h2, .ingredients-page h3, .ingredients-page h4,
-.ingredients-page p, .ingredients-page ul, .ingredients-page figure { margin: 0; }
-.ingredients-page h1, .ingredients-page h2, .ingredients-page h3, .ingredients-page h4 {
-  color: var(--ig-heading, var(--ink)); font-weight: 400; line-height: 1.28;
+
+.ingredients-page *,
+.ingredients-page *::before,
+.ingredients-page *::after {
+  box-sizing: border-box;
 }
-.ingredients-page h1 { font-size: clamp(40px, 6vw, var(--ig-h, 90px)); letter-spacing: -.035em; }
-.ingredients-page h2 { font-size: clamp(22px, 2.28vw, var(--ig-h, 33px)); line-height: 1.3; letter-spacing: -.025em; }
-.ingredients-page h3 { color: var(--ig-accent, var(--teal)); font-size: clamp(16px, 1.62vw, var(--ig-sub, 23px)); line-height: 1.35; letter-spacing: -.025em; }
-.ingredients-page h4 { color: var(--ig-accent, var(--teal)); font-size: clamp(14px, 1.32vw, 19px); line-height: 1.4; }
-.ingredients-page p { margin-bottom: .8em; }
-.ingredients-page p:last-child { margin-bottom: 0; }
-.ingredients-page a { color: inherit; text-decoration: none; }
-.ingredients-page a:focus-visible { outline: 2px solid var(--ig-accent, var(--teal)); outline-offset: 5px; }
-.ingredients-page .inner { width: calc(100% - var(--ig-edge, 5.9%) - var(--ig-edge, 5.9%)); max-width: var(--ig-width, 1320px); margin-inline: auto; }
-.ingredients-page .image-placeholder { display: block; width: var(--ig-image, 92%); aspect-ratio: 1; background: #dfe9ec; }
-.ingredients-page.hero { min-height: var(--ig-hero-height, 350px); display: flex; align-items: center; padding: var(--ig-pt, 0) 0 var(--ig-pb, 0); background: var(--ig-bg, #dff1ff); }
-.ingredients-page.hero { overflow: hidden; }
-.ingredients-page.hero .inner { position: relative; z-index: 1; }
-.ingredients-page.hero h1 { max-width: 100%; margin-bottom: var(--ig-gap, .27em); }
-.ingredients-page.hero .hero-art { position: absolute; z-index: 0; inset: 0 0 0 auto; height: 100%; max-width: var(--ig-image, 100%); aspect-ratio: auto; object-fit: contain; }
-.ingredients-page.hero .image-placeholder.hero-art { width: min(48%, var(--ig-image, 100%)); background: #cbe5f5; }
-.ingredients-page.hero .hero-link { display: inline-flex; width: clamp(43px, 5.15vw, 74px); height: clamp(34px, 3.85vw, 55px); align-items: center; justify-content: center; background: #0a3444; color: #fff; font: 400 clamp(var(--ig-body, 17px), 1.85vw, 26px)/1 Arial, sans-serif; transition: background .2s; }
-.ingredients-page.hero .hero-link:hover { background: var(--ig-accent, var(--teal)); }
-.ingredients-page.ingredient-index { padding-block: var(--ig-pt, 60px) var(--ig-pb, 44px); }
-.ingredients-page .index-grid, .ingredients-page .support-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--ig-grid-gap, 38px); }
-.ingredients-page .index-card { display: flex; min-width: 0; flex-direction: column; align-items: flex-start; padding-bottom: .5em; border-bottom: 1px solid var(--line); }
-.ingredients-page .index-card .image-placeholder, .ingredients-page .index-card img { width: var(--ig-card-image, 100%); aspect-ratio: 1; object-fit: contain; margin-bottom: 1.05em; }
-.ingredients-page .index-card h3 { margin-bottom: .5em; color: var(--ink); font-size: var(--ig-h, 19px); line-height: 1.35; letter-spacing: -.01em; }
-.ingredients-page .index-card p { margin-bottom: .75em; font-size: 1em; line-height: 1.55; }
-.ingredients-page .card-arrow { display: inline-block; margin-top: auto; color: var(--ig-accent, var(--teal)); font: 400 1.65em/1 Arial, sans-serif; transition: transform .2s; }
-.ingredients-page .index-card:hover .card-arrow { transform: translateY(3px); }
-.ingredients-page.support-index { padding-block: var(--ig-pt, 56px) var(--ig-pb, 46px); }
-.ingredients-page.support-index h2 { margin-bottom: 1.05em; font-size: clamp(22px, 2.44vw, var(--ig-h, 35px)); }
-.ingredients-page .support-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.ingredients-page .support-grid .index-card .image-placeholder, .ingredients-page .support-grid .index-card img { width: min(var(--ig-card-image, 42%), 100%); margin-bottom: 1.05em; }
-.ingredients-page .support-grid .index-card p { margin-bottom: .15em; }
-.ingredients-page.ingredient-detail { padding-block: var(--ig-pt, 68px) var(--ig-pb, 68px); }
-.ingredients-page.tint { background: var(--ig-bg, #eaf6fd); }
-.ingredients-page .intro { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--ig-gap, 52px); align-items: start; }
-.ingredients-page .intro-media { display: flex; width: 100%; align-items: flex-start; justify-content: center; }
-.ingredients-page .intro-media .image-placeholder, .ingredients-page .intro-media img { width: var(--ig-image, 92%); aspect-ratio: 1; object-fit: contain; }
-.ingredients-page .intro-media.flush { justify-content: flex-start; }
-.ingredients-page .intro-text h2 { margin-bottom: .35em; }
-.ingredients-page .intro-text .tagline, .ingredients-page .ingredient-name { margin-bottom: .65em; color: var(--ig-accent, var(--teal)); font-size: 1em; }
-.ingredients-page .intro-text .subtitle { margin-bottom: 1.35em; }
-.ingredients-page .intro-text h3 { margin: 1.05em 0 .35em; }
-.ingredients-page .intro-text .tagline + h3 { margin-top: .8em; }
-.ingredients-page .intro-text p { line-height: 1.55; }
-.ingredients-page .detail-extra { margin-top: 3.25vw; padding-top: 2.6vw; border-top: 1px solid var(--line); }
-.ingredients-page .detail-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--ig-gap, 52px); }
-.ingredients-page .detail-columns h3, .ingredients-page .wide-copy h3 { margin-bottom: .45em; }
-.ingredients-page .detail-columns h3:not(:first-child) { margin-top: 1.25em; }
-.ingredients-page .detail-columns h4 { margin-bottom: .5em; }
-.ingredients-page .detail-columns .subheading { margin-bottom: 1em; }
-.ingredients-page .bullets { margin: 0; padding: 0; list-style: none; }
-.ingredients-page .bullets li { margin: 0 0 .67em; line-height: 1.55; }
-.ingredients-page .bullets li:last-child { margin-bottom: 0; }
-.ingredients-page .bullets li::before { content: "\2022 "; color: inherit; }
-.ingredients-page .wide-copy { margin-top: 1.25em; }
-.ingredients-page .detail-extra > .wide-copy:first-child { margin-top: 0; }
-.ingredients-page .details-label { margin-bottom: .65em; color: var(--ink); font-size: 1em; line-height: 1.45; }
-.ingredients-page .details-label + p { margin-bottom: 1.55em; }
-.ingredients-page .benefits-heading { margin-bottom: .4em; }
-.ingredients-page .benefits-heading h3 { margin-bottom: .35em; }
-.ingredients-page.simple-detail { min-height: var(--ig-min-height, 550px); }
-.ingredients-page#sodium-hyaluronate { padding-top: var(--ig-pt, 44px); }
-.ingredients-page#sodium-hyaluronate .intro-media { padding-top: 1.5vw; }
-.ingredients-page#phenoxyethanol { min-height: var(--ig-min-height, 550px); }
+
+.ingredients-page h1,
+.ingredients-page h2,
+.ingredients-page h3,
+.ingredients-page h4,
+.ingredients-page p,
+.ingredients-page ul,
+.ingredients-page figure {
+  margin: 0;
+}
+
+.ingredients-page h1,
+.ingredients-page h2,
+.ingredients-page h3,
+.ingredients-page h4 {
+  color: var(--ig-heading, var(--ink));
+  font-weight: 400;
+  line-height: 1.28;
+}
+
+.ingredients-page h1 {
+  font-size: clamp(40px, 6vw, var(--ig-h, 90px));
+  letter-spacing: -.035em;
+}
+
+.ingredients-page h2 {
+  font-size: clamp(22px, 2.28vw, var(--ig-h, 33px));
+  line-height: 1.3;
+  letter-spacing: -.025em;
+}
+
+.ingredients-page h3 {
+  color: var(--ig-accent, var(--teal));
+  font-size: clamp(16px, 1.62vw, var(--ig-sub, 23px));
+  line-height: 1.35;
+  letter-spacing: -.025em;
+}
+
+.ingredients-page h4 {
+  color: var(--ig-accent, var(--teal));
+  font-size: clamp(14px, 1.32vw, 19px);
+  line-height: 1.4;
+}
+
+.ingredients-page p {
+  margin-bottom: .8em;
+}
+
+.ingredients-page p:last-child {
+  margin-bottom: 0;
+}
+
+.ingredients-page a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.ingredients-page a:focus-visible {
+  outline: 2px solid var(--ig-accent, var(--teal));
+  outline-offset: 5px;
+}
+
+.ingredients-page .inner {
+  width: calc(100% - var(--ig-edge, 5.9%) - var(--ig-edge, 5.9%));
+  max-width: var(--ig-width, 1320px);
+  margin-inline: auto;
+}
+
+.ingredients-page .image-placeholder {
+  display: block;
+  width: var(--ig-image, 92%);
+  aspect-ratio: 1;
+  background: #dfe9ec;
+}
+
+/* ================================
+   HERO SECTION
+================================ */
+
+.ingredients-page.hero {
+  min-height: var(--ig-hero-height, 350px);
+  display: flex;
+  align-items: center;
+  padding: var(--ig-pt, 0) 0 var(--ig-pb, 0);
+  background: var(--ig-bg, #dff1ff);
+  overflow: hidden;
+}
+
+/* Main hero content container */
+.ingredients-page.hero .inner {
+  position: relative;
+  z-index: 1;
+}
+
+/* Hero heading */
+.ingredients-page.hero h1 {
+  position: relative;
+  z-index: 2;
+  max-width: 100%;
+  margin-bottom: var(--ig-gap, .27em);
+}
+
+/* Hero image positioned on right */
+.ingredients-page.hero .hero-art {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: min(48%, var(--ig-image, 100%));
+  height: auto;
+  z-index: 0;
+  opacity: 1;
+}
+
+/* Actual image */
+.ingredients-page.hero img.hero-art {
+  display: block;
+  object-fit: contain;
+}
+
+/* Placeholder image */
+.ingredients-page.hero .image-placeholder.hero-art {
+  width: min(48%, var(--ig-image, 100%));
+  aspect-ratio: 1;
+  background: #cbe5f5;
+}
+
+/* Hero arrow button */
+.ingredients-page.hero .hero-link {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  width: clamp(43px, 5.15vw, 74px);
+  height: clamp(34px, 3.85vw, 55px);
+  align-items: center;
+  justify-content: center;
+  background: #0a3444;
+  color: #fff;
+  font: 400 clamp(var(--ig-body, 17px), 1.85vw, 26px)/1 Arial, sans-serif;
+  transition: background .2s;
+}
+
+.ingredients-page.hero .hero-link:hover {
+  background: var(--ig-accent, var(--teal));
+}
+
+/* ================================
+   INGREDIENT INDEX
+================================ */
+
+.ingredients-page.ingredient-index {
+  padding-block: var(--ig-pt, 60px) var(--ig-pb, 44px);
+}
+
+.ingredients-page .index-grid,
+.ingredients-page .support-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--ig-grid-gap, 38px);
+}
+
+.ingredients-page .index-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: .5em;
+  border-bottom: 1px solid var(--line);
+}
+
+.ingredients-page .index-card .image-placeholder,
+.ingredients-page .index-card img {
+  width: var(--ig-card-image, 100%);
+  aspect-ratio: 1;
+  object-fit: contain;
+  margin-bottom: 1.05em;
+}
+
+.ingredients-page .index-card h3 {
+  margin-bottom: .5em;
+  color: var(--ink);
+  font-size: var(--ig-h, 19px);
+  line-height: 1.35;
+  letter-spacing: -.01em;
+}
+
+.ingredients-page .index-card p {
+  margin-bottom: .75em;
+  font-size: 1em;
+  line-height: 1.55;
+}
+
+.ingredients-page .card-arrow {
+  display: inline-block;
+  margin-top: auto;
+  color: var(--ig-accent, var(--teal));
+  font: 400 1.65em/1 Arial, sans-serif;
+  transition: transform .2s;
+}
+
+.ingredients-page .index-card:hover .card-arrow {
+  transform: translateY(3px);
+}
+
+/* ================================
+   SUPPORT INDEX
+================================ */
+
+.ingredients-page.support-index {
+  padding-block: var(--ig-pt, 56px) var(--ig-pb, 46px);
+}
+
+.ingredients-page.support-index h2 {
+  margin-bottom: 1.05em;
+  font-size: clamp(22px, 2.44vw, var(--ig-h, 35px));
+}
+
+.ingredients-page .support-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.ingredients-page .support-grid .index-card .image-placeholder,
+.ingredients-page .support-grid .index-card img {
+  width: min(var(--ig-card-image, 42%), 100%);
+  margin-bottom: 1.05em;
+}
+
+.ingredients-page .support-grid .index-card p {
+  margin-bottom: .15em;
+}
+
+/* ================================
+   INGREDIENT DETAIL
+================================ */
+
+.ingredients-page.ingredient-detail {
+  padding-block: var(--ig-pt, 68px) var(--ig-pb, 68px);
+}
+
+.ingredients-page.tint {
+  background: var(--ig-bg, #eaf6fd);
+}
+
+.ingredients-page .intro {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ig-gap, 52px);
+  align-items: start;
+}
+
+.ingredients-page .intro-media {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.ingredients-page .intro-media .image-placeholder,
+.ingredients-page .intro-media img {
+  width: var(--ig-image, 92%);
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.ingredients-page .intro-media.flush {
+  justify-content: flex-start;
+}
+
+.ingredients-page .intro-text h2 {
+  margin-bottom: .35em;
+}
+
+.ingredients-page .intro-text .tagline,
+.ingredients-page .ingredient-name {
+  margin-bottom: .65em;
+  color: var(--ig-accent, var(--teal));
+  font-size: 1em;
+}
+
+.ingredients-page .intro-text .subtitle {
+  margin-bottom: 1.35em;
+}
+
+.ingredients-page .intro-text h3 {
+  margin: 1.05em 0 .35em;
+}
+
+.ingredients-page .intro-text .tagline + h3 {
+  margin-top: .8em;
+}
+
+.ingredients-page .intro-text p {
+  line-height: 1.55;
+}
+
+.ingredients-page .detail-extra {
+  margin-top: 3.25vw;
+  padding-top: 2.6vw;
+  border-top: 1px solid var(--line);
+}
+
+.ingredients-page .detail-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ig-gap, 52px);
+}
+
+.ingredients-page .detail-columns h3,
+.ingredients-page .wide-copy h3 {
+  margin-bottom: .45em;
+}
+
+.ingredients-page .detail-columns h3:not(:first-child) {
+  margin-top: 1.25em;
+}
+
+.ingredients-page .detail-columns h4 {
+  margin-bottom: .5em;
+}
+
+.ingredients-page .detail-columns .subheading {
+  margin-bottom: 1em;
+}
+
+.ingredients-page .bullets {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ingredients-page .bullets li {
+  margin: 0 0 .67em;
+  line-height: 1.55;
+}
+
+.ingredients-page .bullets li:last-child {
+  margin-bottom: 0;
+}
+
+.ingredients-page .bullets li::before {
+  content: "\2022 ";
+  color: inherit;
+}
+
+.ingredients-page .wide-copy {
+  margin-top: 1.25em;
+}
+
+.ingredients-page .detail-extra > .wide-copy:first-child {
+  margin-top: 0;
+}
+
+.ingredients-page .details-label {
+  margin-bottom: .65em;
+  color: var(--ink);
+  font-size: 1em;
+  line-height: 1.45;
+}
+
+.ingredients-page .details-label + p {
+  margin-bottom: 1.55em;
+}
+
+.ingredients-page .benefits-heading {
+  margin-bottom: .4em;
+}
+
+.ingredients-page .benefits-heading h3 {
+  margin-bottom: .35em;
+}
+
+/* ================================
+   SIMPLE DETAIL SECTIONS
+================================ */
+
+.ingredients-page.simple-detail {
+  min-height: var(--ig-min-height, 550px);
+}
+
+.ingredients-page#sodium-hyaluronate {
+  padding-top: var(--ig-pt, 44px);
+}
+
+.ingredients-page#sodium-hyaluronate .intro-media {
+  padding-top: 1.5vw;
+}
+
+.ingredients-page#phenoxyethanol {
+  min-height: var(--ig-min-height, 550px);
+}
+
+/* ================================
+   LARGE DESKTOP
+================================ */
+
 @media (min-width: 1500px) {
-  .ingredients-page.ingredient-detail { padding-block: 76px; }
-  .ingredients-page .detail-extra { margin-top: 47px; padding-top: 38px; }
+  .ingredients-page.ingredient-detail {
+    padding-block: 76px;
+  }
+
+  .ingredients-page .detail-extra {
+    margin-top: 47px;
+    padding-top: 38px;
+  }
 }
+
+/* ================================
+   MOBILE & TABLET
+================================ */
+
 @media (max-width: 760px) {
-  .ingredients-page { --ig-edge: var(--ig-edge-mobile, 6%); padding-block: var(--ig-ptm, 40px) var(--ig-pbm, 40px); font-size: var(--ig-bodym, 14px); }
-  .ingredients-page h1 { font-size: clamp(37px, 8vw, var(--ig-hm, 54px)); }
-  .ingredients-page h2 { font-size: clamp(23px, 5.5vw, var(--ig-hm, 29px)); }
-  .ingredients-page h3 { font-size: var(--ig-subm, 18px); }
-  .ingredients-page h4 { font-size: 16px; }
-  .ingredients-page.hero { min-height: var(--ig-hero-height-mobile, 250px); padding: var(--ig-ptm, 0) 0 var(--ig-pbm, 0); }
-  .ingredients-page.hero .hero-art { right: -42px; opacity: .85; }
-  .ingredients-page.hero .image-placeholder.hero-art { width: min(55%, var(--ig-image, 100%)); }
-  .ingredients-page.hero h1 { max-width: 64%; margin-bottom: var(--ig-gapm, 14px); }
-  .ingredients-page.hero .hero-link { font-size: clamp(var(--ig-bodym, 17px), 1.85vw, 26px); }
-  .ingredients-page.ingredient-index, .ingredients-page.support-index { padding-block: var(--ig-ptm, 32px) var(--ig-pbm, 32px); }
-  .ingredients-page .index-grid, .ingredients-page .support-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--ig-row-gap-mobile, 26px) var(--ig-column-gap-mobile, 16px); }
-  .ingredients-page .support-grid .index-card .image-placeholder, .ingredients-page .support-grid .index-card img { width: min(var(--ig-card-image-mobile, 72%), 160px); }
-  .ingredients-page .index-card h3 { font-size: var(--ig-hm, 14px); }
-  .ingredients-page .index-card p { font-size: var(--ig-bodym, 13px); }
-  .ingredients-page.ingredient-detail, .ingredients-page#sodium-hyaluronate { padding-block: var(--ig-ptm, 40px) var(--ig-pbm, 40px); }
-  .ingredients-page .intro, .ingredients-page .detail-columns { grid-template-columns: 1fr; gap: var(--ig-gapm, 24px); }
-  .ingredients-page .intro-media { order: -1; justify-content: center; padding: 0 !important; }
-  .ingredients-page .intro-media .image-placeholder, .ingredients-page .intro-media img { width: min(100%, 350px); }
-  .ingredients-page .detail-extra { margin-top: 26px; padding-top: 25px; }
-  .ingredients-page .wide-copy { margin-top: 24px; }
-  .ingredients-page.simple-detail, .ingredients-page#phenoxyethanol { min-height: 0; }
+  .ingredients-page {
+    --ig-edge: var(--ig-edge-mobile, 6%);
+    padding-block: var(--ig-ptm, 40px) var(--ig-pbm, 40px);
+    font-size: var(--ig-bodym, 14px);
+  }
+
+  .ingredients-page h1 {
+    font-size: clamp(37px, 8vw, var(--ig-hm, 54px));
+  }
+
+  .ingredients-page h2 {
+    font-size: clamp(23px, 5.5vw, var(--ig-hm, 29px));
+  }
+
+  .ingredients-page h3 {
+    font-size: var(--ig-subm, 18px);
+  }
+
+  .ingredients-page h4 {
+    font-size: 16px;
+  }
+
+  /* Mobile hero */
+  .ingredients-page.hero {
+    min-height: var(--ig-hero-height-mobile, 250px);
+    padding: var(--ig-ptm, 0) 0 var(--ig-pbm, 0);
+  }
+
+  .ingredients-page.hero .hero-art {
+    right: -42px;
+    width: min(55%, var(--ig-image, 100%));
+    opacity: .85;
+  }
+
+  .ingredients-page.hero .image-placeholder.hero-art {
+    width: min(55%, var(--ig-image, 100%));
+  }
+
+  .ingredients-page.hero h1 {
+    max-width: 64%;
+    margin-bottom: var(--ig-gapm, 14px);
+  }
+
+  .ingredients-page.hero .hero-link {
+    font-size: clamp(var(--ig-bodym, 17px), 1.85vw, 26px);
+  }
+
+  /* Mobile index grids */
+  .ingredients-page.ingredient-index,
+  .ingredients-page.support-index {
+    padding-block: var(--ig-ptm, 32px) var(--ig-pbm, 32px);
+  }
+
+  .ingredients-page .index-grid,
+  .ingredients-page .support-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--ig-row-gap-mobile, 26px) var(--ig-column-gap-mobile, 16px);
+  }
+
+  .ingredients-page .support-grid .index-card .image-placeholder,
+  .ingredients-page .support-grid .index-card img {
+    width: min(var(--ig-card-image-mobile, 72%), 160px);
+  }
+
+  .ingredients-page .index-card h3 {
+    font-size: var(--ig-hm, 14px);
+  }
+
+  .ingredients-page .index-card p {
+    font-size: var(--ig-bodym, 13px);
+  }
+
+  /* Mobile ingredient details */
+  .ingredients-page.ingredient-detail,
+  .ingredients-page#sodium-hyaluronate {
+    padding-block: var(--ig-ptm, 40px) var(--ig-pbm, 40px);
+  }
+
+  .ingredients-page .intro,
+  .ingredients-page .detail-columns {
+    grid-template-columns: 1fr;
+    gap: var(--ig-gapm, 24px);
+  }
+
+  .ingredients-page .intro-media {
+    order: -1;
+    justify-content: center;
+    padding: 0 !important;
+  }
+
+  .ingredients-page .intro-media .image-placeholder,
+  .ingredients-page .intro-media img {
+    width: min(100%, 350px);
+  }
+
+  .ingredients-page .detail-extra {
+    margin-top: 26px;
+    padding-top: 25px;
+  }
+
+  .ingredients-page .wide-copy {
+    margin-top: 24px;
+  }
+
+  .ingredients-page.simple-detail,
+  .ingredients-page#phenoxyethanol {
+    min-height: 0;
+  }
 }
+
+/* ================================
+   REDUCED MOTION
+================================ */
+
 @media (prefers-reduced-motion: reduce) {
-  .ingredients-page * { transition: none !important; }
+  .ingredients-page * {
+    transition: none !important;
+  }
 }
