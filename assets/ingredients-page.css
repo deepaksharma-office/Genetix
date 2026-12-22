@@ -41,7 +41,7 @@
 .ingredients-page.hero { overflow: hidden; }
 .ingredients-page.hero .inner { position: relative; z-index: 1; }
 .ingredients-page.hero h1 { max-width: 100%; margin-bottom: var(--ig-gap, .27em); }
-.ingredients-page.hero .hero-art { position: absolute; z-index: 0; inset: 0 0 0 auto; height: 100%; max-width: var(--ig-image, 100%); aspect-ratio: auto; object-fit: contain; }
+.ingredients-page.hero .hero-art { position: absolute; z-index: 0; right: 0; height: 100%; max-width: var(--ig-image, 100%); aspect-ratio: auto; object-fit: contain; }
 .ingredients-page.hero .image-placeholder.hero-art { width: min(48%, var(--ig-image, 100%)); background: #cbe5f5; }
 .ingredients-page.hero .hero-link { display: inline-flex; width: clamp(43px, 5.15vw, 74px); height: clamp(34px, 3.85vw, 55px); align-items: center; justify-content: center; background: #0a3444; color: #fff; font: 400 clamp(var(--ig-body, 17px), 1.85vw, 26px)/1 Arial, sans-serif; transition: background .2s; }
 .ingredients-page.hero .hero-link:hover { background: var(--ig-accent, var(--teal)); }
