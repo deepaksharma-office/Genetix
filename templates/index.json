@@ -451,7 +451,7 @@
           "type": "accordion",
           "settings": {
             "heading": "Quality & Clinical Testing",
-            "content": "<p>Purified Water, Glycerin, Niacinamide, Copper Tripeptide-1, Sodium Hyaluronate, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Salmon Mesenchymal Cell Conditioned Media (PDRN+), Phenoxyethanol.</p>",
+            "content": "<p>Add product details here.</p>",
             "font_size": 14,
             "color": ""
           }
@@ -460,7 +460,7 @@
           "type": "accordion",
           "settings": {
             "heading": "Shipping & Fulfillment",
-            "content": "<p>Not for internal use. Avoid direct contact with eyes. Discontinue use if irritation occurs. Keep out of reach of children</p>",
+            "content": "<p>Add product details here.</p>",
             "font_size": 14,
             "color": ""
           }
