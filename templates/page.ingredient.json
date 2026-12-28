@@ -7,6 +7,15 @@
  * made to this file may be overwritten.
  * ------------------------------------------------------------
  */
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "ingredientshero": {
@@ -798,62 +807,7 @@
     },
     "ingredientphenoxyethanol": {
       "type": "ingredient-phenoxyethanol",
-      "settings": {
-        "background": "#ffffff",
-        "heading_color": "#0f343e",
-        "text_color": "#28444e",
-        "accent_color": "#237d88",
-        "image": "shopify://shop_images/def16fc1f3d9d9285842fa6da6f6c624ec2466ac.png",
-        "section_width": 1320,
-        "padding_top": 48,
-        "padding_bottom": 48,
-        "padding_top_mobile": 40,
-        "padding_bottom_mobile": 40,
-        "padding_x": 80,
-        "padding_x_mobile": 24,
-        "heading_size": 33,
-        "heading_size_mobile": 29,
-        "subheading_size": 23,
-        "subheading_size_mobile": 18,
-        "body_size": 17,
-        "body_size_mobile": 14,
-        "content_gap": 52,
-        "content_gap_mobile": 24,
-        "image_width": 68,
-        "minimum_height": 550,
-        "ingredient_name": "Ingredient name: Phenoxyethanol",
-        "heading": "Phenoxyethanol — Formula Preservation",
-        "intro_content": "<p>Phenoxyethanol is a cosmetic preservative that helps inhibit microbial growth within the product.</p>",
-        "image_alt": "Clear phenoxyethanol dripping from a pipette onto a glass dish"
-      }
-    },
-     "genetix_newsletter": {
-      "type": "genetix-newsletter",
-      "settings": {
-        "image": "shopify://shop_images/ef7a204eecad8294f92f65a9558141e230facf17.png",
-        "image_alt": "",
-        "image_width": 360,
-        "image_width_mobile": 260,
-        "eyebrow": "PRIVATE ACCESS / GENETIX PEPTIDES",
-        "eyebrow_inline_image_scale": 100,
-        "eyebrow_inline_image_alt": "GENETIX",
-        "heading": "GENETIX PEPTIDES: Clinical Cellular Matrix.",
-        "subheading": "THE FUTURE OF SKIN LONGEVITY.",
-        "heading_inline_image_scale": 100,
-        "heading_inline_image_alt": "GENETIX",
-        "text": "<p>Join our VIP Mailing List for new product updates, official launch dates, exclusive access to upcoming giveaways, and priority allocation on our high-purity GHK-Cu topical production runs.</p>",
-        "placeholder": "Your email address",
-        "button_label": "Join the VIP list",
-        "fine_print": "<p>By subscribing, you agree to receive GENETIX email updates. You can unsubscribe at any time.</p>",
-        "fine_print_inline_image_scale": 100,
-        "fine_print_inline_image_alt": "GENETIX",
-        "background": "#ffffff",
-        "text_color": "#173c48",
-        "button_background": "#153640",
-        "button_color": "#ffffff",
-        "padding_top": 48,
-        "padding_bottom": 48
-      }
+      "settings": {}
     }
   },
   "order": [
