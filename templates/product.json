@@ -124,17 +124,8 @@
         "accordion_77DqHi": {
           "type": "accordion",
           "settings": {
-            "heading": "Use",
-            "content": "<p>Apply 3–5 drops to clean face and neck. For scalp or targeted body areas (arms, thighs, abdomen), apply 10–15 drops or a quarter-sized amount and massage gently until absorbed. Use daily AM/PM.&nbsp;</p>",
-            "font_size": 14,
-            "color": ""
-          }
-        },
-        "accordion_njLTre": {
-          "type": "accordion",
-          "settings": {
-            "heading": "Ingredients",
-            "content": "<p>Purified Water, Glycerin, Niacinamide, Copper Tripeptide-1, Sodium Hyaluronate, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Salmon Mesenchymal Cell Conditioned Media (PDRN+), Phenoxyethanol.&nbsp;</p>",
+            "heading": "Formula & Ingredients",
+            "content": "<p>Ingredients: Purified Water, Glycerin, Niacinamide, Copper Tripeptide-1, Sodium Hyaluronate, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Salmon Mesenchymal Cell Conditioned Media (PDRN+), Phenoxyethanol.&nbsp;</p>",
             "font_size": 14,
             "color": ""
           }
@@ -142,8 +133,8 @@
         "accordion_rLfxMj": {
           "type": "accordion",
           "settings": {
-            "heading": "Caution",
-            "content": "<p>Not for internal use. Avoid direct contact with eyes. Discontinue use if irritation occurs. Keep out of reach of children&nbsp;</p>",
+            "heading": "Quality & Clinical Testing",
+            "content": "<p>Add product details here.</p>",
             "font_size": 14,
             "color": ""
           }
@@ -151,8 +142,17 @@
         "accordion_yCjeCU": {
           "type": "accordion",
           "settings": {
-            "heading": "Distributed By",
-            "content": "<p>GENETIX PEPTIDES &nbsp;Fairfield, NJ 07004 &nbsp;<a href=\"mailto:support@shopgenetixpeptides.com\" target=\"_blank\" title=\"mailto:support@shopgenetixpeptides.com\">support@shopgenetixpeptides.com</a></p>",
+            "heading": "Shipping & Fulfillment",
+            "content": "<p>Add product details here.</p>",
+            "font_size": 14,
+            "color": ""
+          }
+        },
+        "accordion_MRHkFW": {
+          "type": "accordion",
+          "settings": {
+            "heading": "How to Use & Precautions",
+            "content": "<p>Use: Apply 3–5 drops to clean face and neck. For scalp or targeted body areas (arms, thighs, abdomen), apply 10–15 drops or a quarter-sized amount and massage gently until absorbed. Use daily AM/PM.&nbsp;</p><p>Caution: Not for internal use. Avoid direct contact with eyes. Discontinue use if irritation occurs. Keep out of reach of children&nbsp;</p><p>Distributed By: GENETIX PEPTIDES &nbsp;Fairfield, NJ 07004 &nbsp;<a href=\"mailto:support@shopgenetixpeptides.com\" target=\"_blank\" title=\"mailto:support@shopgenetixpeptides.com\">support@shopgenetixpeptides.com</a></p>",
             "font_size": 14,
             "color": ""
           }
@@ -171,7 +171,6 @@
         "buy_button_mQCAqC",
         "appstle_subscription_appstle_subscription_product_page_widget_UiVet6",
         "accordion_77DqHi",
-        "accordion_njLTre",
         "accordion_rLfxMj",
         "accordion_yCjeCU"
       ],
