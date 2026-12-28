@@ -45,26 +45,30 @@
         {{ section.settings.product_image | image_url: width: 900 | image_tag: class: 'genetix-hero__product', widths: '240, 360, 500, 700, 900', sizes: '(min-width: 750px) 35vw, 58vw', loading: 'eager', fetchpriority: 'high', alt: section.settings.product_alt }}
       </div>
     {% endif %}
-    {% if checklist_count > 0 %}
-      <aside class="genetix-hero__verification" aria-label="{{ section.settings.verification_label | escape }}">
-        {% for block in section.blocks %}
-          {% if block.type == 'checklist_heading' and block.settings.heading != blank %}
-            <h2 class="genetix-hero__verification-heading" {{ block.shopify_attributes }}>{{ block.settings.heading | escape }}</h2>
-          {% endif %}
-        {% endfor %}
-        <ul class="genetix-hero__checklist" role="list">
-          {% for block in section.blocks %}
-            {% if block.type == 'check_item' and block.settings.text != blank %}
-              <li class="genetix-hero__check-item" {{ block.shopify_attributes }}>
-                <span class="genetix-hero__check-icon" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><path d="m4 10 4 4 8-9"/></svg></span>
-                <span>{{ block.settings.text | escape }}</span>
-              </li>
-            {% endif %}
-          {% endfor %}
-        </ul>
-      </aside>
-    {% endif %}
   </div>
+  {% if checklist_count > 0 %}
+    <div
+      class="genetix-hero__marquee genetix-hero__marquee--{{ section.settings.marquee_position }}"
+      style="--gx-marquee-speed:{{ section.settings.marquee_speed }}s;--gx-marquee-direction:{% if section.settings.marquee_direction == 'left_to_right' %}reverse{% else %}normal{% endif %};--gx-marquee-background:{{ section.settings.marquee_background_color }};--gx-marquee-color:{{ section.settings.marquee_text_color }};"
+      role="group"
+      aria-label="{{ section.settings.verification_label | escape }}"
+    >
+      <div class="genetix-hero__marquee-track">
+        {% for copy in (1..2) %}
+          <ul class="genetix-hero__marquee-items" role="list"{% if copy == 2 %} aria-hidden="true"{% endif %}>
+            {% for block in section.blocks %}
+              {% if block.type == 'check_item' and block.settings.text != blank %}
+                <li class="genetix-hero__check-item"{% if copy == 1 %} {{ block.shopify_attributes }}{% endif %}>
+                  <span class="genetix-hero__check-icon" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><path d="m4 10 4 4 8-9"/></svg></span>
+                  <span>{{ block.settings.text | escape }}</span>
+                </li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+        {% endfor %}
+      </div>
+    </div>
+  {% endif %}
   {% for block in section.blocks %}{% if block.type == '@app' %}{% render block %}{% endif %}{% endfor %}
 </section>
 {% schema %}
@@ -80,6 +84,11 @@
     { "type": "range", "id": "product_position_x", "label": "Product horizontal position", "min": 45, "max": 95, "step": 1, "unit": "%", "default": 72 },
     { "type": "range", "id": "product_position_y", "label": "Product vertical position", "min": 0, "max": 60, "step": 1, "unit": "%", "default": 8 },
     { "type": "text", "id": "verification_label", "label": "Checklist accessible label", "default": "Clinical verification" },
+    { "type": "range", "id": "marquee_speed", "label": "Marquee duration", "min": 15, "max": 40, "step": 1, "unit": "s", "default": 25 },
+    { "type": "select", "id": "marquee_position", "label": "Marquee position", "options": [{ "value": "bottom", "label": "Bottom" }, { "value": "top", "label": "Top" }], "default": "bottom" },
+    { "type": "select", "id": "marquee_direction", "label": "Marquee direction", "options": [{ "value": "right_to_left", "label": "Right to Left" }, { "value": "left_to_right", "label": "Left to Right" }], "default": "right_to_left" },
+    { "type": "color", "id": "marquee_background_color", "label": "Marquee Background Color", "default": "#FFFFFF", "alpha": true },
+    { "type": "color", "id": "marquee_text_color", "label": "Marquee Text Color", "default": "#000000" },
     { "type": "header", "content": "Floating text" },
     { "type": "text", "id": "floating_text", "label": "Text", "default": "GHK-Cu" },
     { "type": "color", "id": "floating_text_color", "label": "Color", "default": "#9ddfeb" },

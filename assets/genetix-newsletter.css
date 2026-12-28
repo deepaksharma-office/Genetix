@@ -8,7 +8,7 @@
 .genetix-newsletter__image-wrap{width:min(100%,var(--gx-newsletter-image-width));margin:0 auto 24px}
 .genetix-newsletter__image{display:block;width:100%;height:auto}
 .genetix-newsletter__eyebrow{margin-bottom:22px;font-size:9px;font-weight:700;letter-spacing:.02em}
-.genetix-newsletter h2{margin:0;font-size:clamp(25px,2.5vw,38px);font-weight:400;line-height:1.1}
+.genetix-newsletter h2{margin:0;font-size:clamp(25px,2.5vw,38px);font-weight:400;line-height:1.1}.genetix-newsletter__subheading{margin:14px 0 0;font-size:clamp(24px,2.8vw,36px);line-height:1.1}.genetix-newsletter__subheading strong{font-weight:700}
 .genetix-newsletter__intro{max-width:760px;margin:16px auto 0}
 .genetix-newsletter__intro .genetix__copy{max-width:none;color:var(--gx-muted);font-size:16px;line-height:1.55}
 .genetix-newsletter__intro p{margin:0}
@@ -23,5 +23,5 @@
 .genetix-newsletter__fine-print,.genetix-newsletter__message{margin-top:12px;font-size:10px;line-height:1.45}
 .genetix-newsletter__fine-print{color:var(--gx-muted);text-align:center}
 .genetix-newsletter__fine-print p,.genetix-newsletter__message{margin-bottom:0}
-@media(max-width:749px){.genetix-newsletter{border-inline-start-width:1px}.genetix-newsletter__orbit{inset-block-start:-260px;inset-inline-end:-260px;width:500px}.genetix-newsletter__image-wrap{width:min(100%,var(--gx-newsletter-image-width-mobile));margin-bottom:20px}.genetix-newsletter__eyebrow{margin-bottom:16px}.genetix-newsletter h2{font-size:27px}.genetix-newsletter__intro .genetix__copy{font-size:14px}.genetix-newsletter__customer-form{margin-top:34px}.genetix-newsletter__form{grid-template-columns:1fr}.genetix-newsletter__form input,.genetix-newsletter__form button{min-height:52px}}
+@media(max-width:749px){.genetix-newsletter{border-inline-start-width:1px}.genetix-newsletter__orbit{inset-block-start:-260px;inset-inline-end:-260px;width:500px}.genetix-newsletter__image-wrap{width:min(100%,var(--gx-newsletter-image-width-mobile));margin-bottom:20px}.genetix-newsletter__eyebrow{margin-bottom:16px}.genetix-newsletter h2{font-size:27px}.genetix-newsletter__subheading{margin-top:12px;font-size:24px}.genetix-newsletter__intro .genetix__copy{font-size:14px}.genetix-newsletter__customer-form{margin-top:34px}.genetix-newsletter__form{grid-template-columns:1fr}.genetix-newsletter__form input,.genetix-newsletter__form button{min-height:52px}}
 .genetix-newsletter__inline-image{display:inline-block;width:auto;height:var(--gx-inline-image-scale,1em);margin-inline:.1em;vertical-align:-.08em;object-fit:contain}

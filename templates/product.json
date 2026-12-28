@@ -104,6 +104,10 @@
         },
         "buy_button_mQCAqC": {
           "type": "buy_button",
+          "settings": { "show_dynamic_checkout": true }
+        },
+        "appstle_subscription_appstle_subscription_product_page_widget_UiVet6": {
+          "type": "shopify://apps/appstle-subscription/blocks/appstle-subscription-product-page-widget/fe257d39-6f88-4f35-ab08-bd437e3aa94e",
           "settings": {}
         },
         "accordion_77DqHi": {
@@ -145,6 +149,7 @@
         "icon_text_BMB7fj",
         "icon_text_gfmEGR",
         "buy_button_mQCAqC",
+        "appstle_subscription_appstle_subscription_product_page_widget_UiVet6",
         "accordion_77DqHi",
         "accordion_rLfxMj",
         "accordion_yCjeCU"
@@ -368,10 +373,6 @@
               },
               "blocks": {}
             },
-            "appstle_subscription_appstle_subscription_product_page_widget_UiVet6": {
-              "type": "shopify://apps/appstle-subscription/blocks/appstle-subscription-product-page-widget/fe257d39-6f88-4f35-ab08-bd437e3aa94e",
-              "settings": {}
-            },
             "buy_buttons_eYQEYi": {
               "type": "buy-buttons",
               "settings": {
@@ -463,7 +464,6 @@
             "group_icgrde",
             "divider_VJhene",
             "variant_picker_R3rGDr",
-            "appstle_subscription_appstle_subscription_product_page_widget_UiVet6",
             "buy_buttons_eYQEYi",
             "text_aEtTtq"
           ]

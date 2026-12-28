@@ -3,9 +3,11 @@
   @param {block} block - The section block and its settings.
   @param {product} product - The selected product.
   @param {string} section_id - The owning section ID for unique controls.
-  @param {product_form} product_form - The Shopify product form for accelerated checkout.
+  @param {object} product_form - The Shopify product form for accelerated checkout.
+  @param {string} add_label - The section fallback label for the add button.
+  @param {string} purchase_app_markup - Captured app block markup rendered inside the product form.
   @example
-  {% render 'genetix-custom-featured-product-block', block: block, product: product, section_id: section.id %}
+  {% render 'genetix-custom-featured-product-block', block: block, product: product, section_id: section.id, product_form: form, add_label: section.settings.add_label, purchase_app_markup: purchase_app_markup %}
 {% enddoc %}
 {% assign block_color = block.settings.color | default: 'inherit' %}
 {% case block.type %}
@@ -40,6 +42,23 @@
       {% endcase %}
     {% endif %}<span>{{ block.settings.text | escape }}</span></div>
   {% when 'accordion' %}{% assign accordion_id = 'GxcAccordion-' | append: section_id | append: '-' | append: block.id %}<div class="gxc-block gxc-accordion" style="--gxc-block-color:{{ block_color }};--gxc-font-size:{{ block.settings.font_size }}px" {{ block.shopify_attributes }}><button class="gxc-accordion__trigger" type="button" data-accordion-trigger aria-expanded="false" aria-controls="{{ accordion_id }}"><span>{{ block.settings.heading | escape }}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor"/></svg></button><div class="gxc-accordion__panel" id="{{ accordion_id }}" data-accordion-panel><div class="gxc-accordion__body rte">{{ block.settings.content }}</div></div></div>
-  {% when 'buy_button' %}<div class="gxc-block gxc-buy-button" {{ block.shopify_attributes }}>{{ product_form | payment_button }}</div>
+  {% when 'buy_button' %}
+    {% liquid
+      assign purchase_label = add_label | default: 'Add to bag'
+      assign purchase_width = '100%'
+      if block.settings.width == 'auto'
+        assign purchase_width = 'auto'
+      endif
+    %}
+    <div class="gxc-block gxc-purchase" data-button-style="{{ block.settings.button_style | default: 'primary' }}" style="--gxc-purchase-width:{{ purchase_width }};--gxc-purchase-background:{{ block.settings.background | default: '#153640' }};--gxc-purchase-color:{{ block.settings.color | default: '#ffffff' }};--gxc-purchase-border:{{ block.settings.border_color | default: '#153640' }};--gxc-purchase-font-size:{{ block.settings.font_size | default: 10 }}px;--gxc-purchase-padding-block:{{ block.settings.padding_vertical | default: 8 }}px;--gxc-purchase-padding-inline:{{ block.settings.padding_horizontal | default: 12 }}px;--gxc-purchase-radius:{{ block.settings.border_radius | default: 0 }}px" {{ block.shopify_attributes }}>
+      <div class="gxc-purchase__quantity">
+        <button type="button" data-quantity-minus aria-label="Decrease quantity">-</button>
+        <input type="number" name="quantity" value="{{ product.selected_or_first_available_variant.quantity_rule.min | default: 1 }}" min="{{ product.selected_or_first_available_variant.quantity_rule.min | default: 1 }}" step="{{ product.selected_or_first_available_variant.quantity_rule.increment | default: 1 }}" {% if product.selected_or_first_available_variant.quantity_rule.max %}max="{{ product.selected_or_first_available_variant.quantity_rule.max }}"{% endif %} data-quantity-input aria-label="Quantity">
+        <button type="button" data-quantity-plus aria-label="Increase quantity">+</button>
+      </div>
+      {% if purchase_app_markup != blank %}<div class="gxc-purchase__subscription">{{ purchase_app_markup }}</div>{% endif %}
+      <button class="gxc-product__add" type="submit" data-product-submit data-base-label="{{ purchase_label | escape }}" {% unless product.selected_or_first_available_variant.available %}disabled{% endunless %}><span data-button-label>{{ purchase_label | escape }} &#8212; <span data-button-price>{{ product.selected_or_first_available_variant.price | money }}</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      {% if block.settings.show_dynamic_checkout %}<div class="gxc-purchase__dynamic">{{ product_form | payment_button }}</div>{% endif %}
+    </div>
   {% when 'variant' %}{% if product.variants.size > 1 %}<label class="gxc-block gxc-variant" style="--gxc-block-color:{{ block_color }};--gxc-font-size:{{ block.settings.font_size }}px" for="GxcVariant-{{ section_id }}" {{ block.shopify_attributes }}>{{ block.settings.label | escape }}<select id="GxcVariant-{{ section_id }}" data-variant-select>{% for variant in product.variants %}<option value="{{ variant.id }}" data-price="{{ variant.price | money | escape }}" data-compare-price="{{ variant.compare_at_price | money | escape }}" data-has-compare="{% if variant.compare_at_price > variant.price %}true{% else %}false{% endif %}" data-available="{{ variant.available }}" data-min="{{ variant.quantity_rule.min | default: 1 }}" data-max="{{ variant.quantity_rule.max }}" data-step="{{ variant.quantity_rule.increment | default: 1 }}" {% if variant == product.selected_or_first_available_variant %}selected{% endif %}>{{ variant.title | escape }}</option>{% endfor %}</select></label>{% endif %}
 {% endcase %}

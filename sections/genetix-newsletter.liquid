@@ -29,6 +29,7 @@
       {% capture newsletter_heading_image %}{% if section.settings.heading_inline_image != blank %}{{ section.settings.heading_inline_image | image_url: width: 300 | image_tag: class: 'genetix-newsletter__inline-image', widths: '60, 100, 160, 240, 300', sizes: '5em', loading: 'lazy', alt: section.settings.heading_inline_image_alt }}{% endif %}{% endcapture %}
       {% if section.settings.heading_inline_image != blank %}{% if newsletter_heading contains '[image]' %}{% assign newsletter_heading = newsletter_heading | replace: '[image]', newsletter_heading_image %}{% elsif newsletter_heading contains 'GENETIX' %}{% assign newsletter_heading = newsletter_heading | replace: 'GENETIX', newsletter_heading_image %}{% else %}{% assign newsletter_heading = newsletter_heading | append: ' ' | append: newsletter_heading_image %}{% endif %}{% endif %}
       <h2 style="--gx-inline-image-scale:{{ section.settings.heading_inline_image_scale | divided_by: 100.0 }}em;">{{ newsletter_heading }}</h2>
+      {% if section.settings.subheading != blank %}<p class="genetix-newsletter__subheading"><strong>{{ section.settings.subheading | escape }}</strong></p>{% endif %}
       <div class="genetix-newsletter__intro">
         <div class="genetix__copy">{{ section.settings.text }}</div>
       </div>
@@ -85,6 +86,7 @@
     { "type": "image_picker", "id": "heading_inline_image", "label": "Inline heading image" },
     { "type": "range", "id": "heading_inline_image_scale", "label": "Heading image size", "min": 50, "max": 200, "step": 5, "unit": "%", "default": 100, "visible_if": "{{ section.settings.heading_inline_image != blank }}" },
     { "type": "text", "id": "heading_inline_image_alt", "label": "Heading image alt text", "default": "GENETIX", "visible_if": "{{ section.settings.heading_inline_image != blank }}" },
+    { "type": "text", "id": "subheading", "label": "Subheading", "default": "THE FUTURE OF SKIN LONGEVITY." },
     { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Join our VIP Mailing List for new product updates, official launch dates, exclusive access to upcoming giveaways, and priority allocation on our high-purity GHK-Cu topical production runs.</p>" },
     { "type": "text", "id": "placeholder", "label": "Email placeholder", "default": "Your email address" },
     { "type": "text", "id": "button_label", "label": "Button label", "default": "Join the VIP list" },

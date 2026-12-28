@@ -65,7 +65,7 @@ class GenetixProduct extends HTMLElement {
       const buttonPrice = button.querySelector('[data-button-price]');
       const baseLabel = button.dataset.baseLabel || this.dataset.addLabel || '';
       if (label) {
-        label.childNodes[0].textContent = available ? baseLabel : this.dataset.soldOutLabel || '';
+        label.childNodes[0].textContent = available ? `${baseLabel} \u2014 ` : this.dataset.soldOutLabel || '';
       }
       if (buttonPrice) buttonPrice.classList.toggle('hidden', !available);
     }
@@ -130,10 +130,10 @@ class GenetixProduct extends HTMLElement {
   };
 
   onSubmit = async (event) => {
-    event.preventDefault();
-    if (this.pending || !this.form) return;
     const submitter = event.submitter;
-    if (!(submitter instanceof HTMLButtonElement) || submitter.disabled) return;
+    if (!(submitter instanceof HTMLButtonElement) || !submitter.matches('[data-product-submit]')) return;
+    event.preventDefault();
+    if (this.pending || !this.form || submitter.disabled) return;
     const error = this.querySelector('[data-error]');
     const buttons = [...this.querySelectorAll('[data-product-submit]')].filter((button) => button instanceof HTMLButtonElement);
     const data = new FormData(this.form);
