@@ -11,6 +11,20 @@
   "sections": {
     "genetix_hero": {
       "type": "genetix-hero",
+      "blocks": {
+        "image_bzA8gf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Official-metallic-footer-logo.png",
+            "image_alt": "",
+            "size": 450,
+            "font_size_mobile": 280
+          }
+        }
+      },
+      "block_order": [
+        "image_bzA8gf"
+      ],
       "settings": {
         "image": "shopify://shop_images/5f418f923e26afb85bddf322a854ec8c5648d01f.png",
         "image_alt": "",
