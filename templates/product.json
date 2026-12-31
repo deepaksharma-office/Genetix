@@ -9,7 +9,7 @@
  */
 {
   "sections": {
-      "genetix_custom_featured_product_FgaJFm": {
+    "genetix_custom_featured_product_FgaJFm": {
       "type": "genetix-custom-featured-product",
       "blocks": {
         "eyebrow_hUXBfC": {
@@ -104,7 +104,18 @@
         },
         "buy_button_mQCAqC": {
           "type": "buy_button",
-          "settings": { "show_dynamic_checkout": true }
+          "settings": {
+            "show_dynamic_checkout": true,
+            "button_style": "primary",
+            "background": "#153640",
+            "color": "#ffffff",
+            "border_color": "#153640",
+            "font_size": 10,
+            "width": "full",
+            "padding_vertical": 8,
+            "padding_horizontal": 12,
+            "border_radius": 0
+          }
         },
         "appstle_subscription_appstle_subscription_product_page_widget_UiVet6": {
           "type": "shopify://apps/appstle-subscription/blocks/appstle-subscription-product-page-widget/fe257d39-6f88-4f35-ab08-bd437e3aa94e",
@@ -113,8 +124,8 @@
         "accordion_77DqHi": {
           "type": "accordion",
           "settings": {
-            "heading": "Formula & ingredients",
-            "content": "<p>Add product details here.</p>",
+            "heading": "Formula & Ingredients",
+            "content": "<p>Ingredients: Purified Water, Glycerin, Niacinamide, Copper Tripeptide-1, Sodium Hyaluronate, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Salmon Mesenchymal Cell Conditioned Media (PDRN+), Phenoxyethanol.&nbsp;</p>",
             "font_size": 14,
             "color": ""
           }
@@ -122,7 +133,7 @@
         "accordion_rLfxMj": {
           "type": "accordion",
           "settings": {
-            "heading": "Quality & clinical testing",
+            "heading": "Quality & Clinical Testing",
             "content": "<p>Add product details here.</p>",
             "font_size": 14,
             "color": ""
@@ -131,8 +142,17 @@
         "accordion_yCjeCU": {
           "type": "accordion",
           "settings": {
-            "heading": "Shipping & fulfillment",
+            "heading": "Shipping & Fulfillment",
             "content": "<p>Add product details here.</p>",
+            "font_size": 14,
+            "color": ""
+          }
+        },
+        "accordion_MRHkFW": {
+          "type": "accordion",
+          "settings": {
+            "heading": "How to Use & Precautions",
+            "content": "<p>Use: Apply 3–5 drops to clean face and neck. For scalp or targeted body areas (arms, thighs, abdomen), apply 10–15 drops or a quarter-sized amount and massage gently until absorbed. Use daily AM/PM.&nbsp;</p><p>Caution: Not for internal use. Avoid direct contact with eyes. Discontinue use if irritation occurs. Keep out of reach of children&nbsp;</p><p>Distributed By: GENETIX PEPTIDES &nbsp;Fairfield, NJ 07004 &nbsp;<a href=\"mailto:support@shopgenetixpeptides.com\" target=\"_blank\" title=\"mailto:support@shopgenetixpeptides.com\">support@shopgenetixpeptides.com</a></p>",
             "font_size": 14,
             "color": ""
           }
@@ -152,7 +172,8 @@
         "appstle_subscription_appstle_subscription_product_page_widget_UiVet6",
         "accordion_77DqHi",
         "accordion_rLfxMj",
-        "accordion_yCjeCU"
+        "accordion_yCjeCU",
+        "accordion_MRHkFW"
       ],
       "name": "Custom Featured",
       "settings": {

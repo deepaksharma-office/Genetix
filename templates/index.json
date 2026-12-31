@@ -237,6 +237,8 @@
         "marquee_speed": 25,
         "marquee_position": "bottom",
         "marquee_direction": "right_to_left",
+        "marquee_background_color": "#ffffff",
+        "marquee_text_color": "#000000",
         "floating_text": "GHK-Cu",
         "floating_text_color": "#9ddfeb",
         "floating_text_size": 112,
@@ -423,13 +425,24 @@
         },
         "buy_button_mQCAqC": {
           "type": "buy_button",
-          "settings": { "show_dynamic_checkout": true }
+          "settings": {
+            "show_dynamic_checkout": true,
+            "button_style": "primary",
+            "background": "#153640",
+            "color": "#ffffff",
+            "border_color": "#153640",
+            "font_size": 10,
+            "width": "full",
+            "padding_vertical": 8,
+            "padding_horizontal": 12,
+            "border_radius": 0
+          }
         },
         "accordion_77DqHi": {
           "type": "accordion",
           "settings": {
-            "heading": "Formula & ingredients",
-            "content": "<p>Add product details here.</p>",
+            "heading": "Formula & Ingredients",
+            "content": "<p>Ingredients: Purified Water, Glycerin, Niacinamide, Copper Tripeptide-1, Sodium Hyaluronate, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Salmon Mesenchymal Cell Conditioned Media (PDRN+), Phenoxyethanol.&nbsp;</p>",
             "font_size": 14,
             "color": ""
           }
@@ -437,7 +450,7 @@
         "accordion_rLfxMj": {
           "type": "accordion",
           "settings": {
-            "heading": "Quality & clinical testing",
+            "heading": "Quality & Clinical Testing",
             "content": "<p>Add product details here.</p>",
             "font_size": 14,
             "color": ""
@@ -446,8 +459,17 @@
         "accordion_yCjeCU": {
           "type": "accordion",
           "settings": {
-            "heading": "Shipping & fulfillment",
+            "heading": "Shipping & Fulfillment",
             "content": "<p>Add product details here.</p>",
+            "font_size": 14,
+            "color": ""
+          }
+        },
+        "accordion_MRHkFW": {
+          "type": "accordion",
+          "settings": {
+            "heading": "How to Use & Precautions",
+            "content": "<p>Use: Apply 3–5 drops to clean face and neck. For scalp or targeted body areas (arms, thighs, abdomen), apply 10–15 drops or a quarter-sized amount and massage gently until absorbed. Use daily AM/PM.&nbsp;</p><p>Caution: Not for internal use. Avoid direct contact with eyes. Discontinue use if irritation occurs. Keep out of reach of children&nbsp;</p><p>Distributed By: GENETIX PEPTIDES &nbsp;Fairfield, NJ 07004 &nbsp;<a href=\"mailto:support@shopgenetixpeptides.com\" target=\"_blank\" title=\"mailto:support@shopgenetixpeptides.com\">support@shopgenetixpeptides.com</a></p>",
             "font_size": 14,
             "color": ""
           }
@@ -466,7 +488,8 @@
         "buy_button_mQCAqC",
         "accordion_77DqHi",
         "accordion_rLfxMj",
-        "accordion_yCjeCU"
+        "accordion_yCjeCU",
+        "accordion_MRHkFW"
       ],
       "name": "Custom Featured",
       "settings": {
@@ -1158,9 +1181,9 @@
         "eyebrow_inline_image_scale": 100,
         "eyebrow_inline_image_alt": "GENETIX",
         "heading": "GENETIX PEPTIDES: Clinical Cellular Matrix.",
-        "subheading": "THE FUTURE OF SKIN LONGEVITY.",
         "heading_inline_image_scale": 100,
         "heading_inline_image_alt": "GENETIX",
+        "subheading": "THE FUTURE OF SKIN LONGEVITY.",
         "text": "<p>Join our VIP Mailing List for new product updates, official launch dates, exclusive access to upcoming giveaways, and priority allocation on our high-purity GHK-Cu topical production runs.</p>",
         "placeholder": "Your email address",
         "button_label": "Join the VIP list",
