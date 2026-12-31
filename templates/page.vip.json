@@ -40,36 +40,193 @@
     "signature_peptides": {
       "type": "signature-peptides",
       "blocks": {
-        "ghk_cu": {"type":"ingredient","settings":{"image":"shopify://shop_images/1b64b12b0829c66115817897fa98409fdd5275bd.png","image_alt":"Blue GHK-Cu powder and a blue liquid droplet on polished glass","title":"GHK-Cu","subtitle":"Copper Tripeptide-1","description":"<p>We start with cosmetic-grade GHK-Cu crystals. This copper peptide gives the serum its deep blue color.</p>"}},
-        "pal_150": {"type":"ingredient","settings":{"image":"shopify://shop_images/26de80b536f268fff460af58bb6131a287bc07f6.png","image_alt":"Blue and silver PAL-150 molecular structures","title":"PAL-150","subtitle":"Dual peptide complex","description":"<p>We pair Palmitoyl Tripeptide-1 with Palmitoyl Tetrapeptide-7 in a base of sodium hyaluronate.</p>"}}
+        "ghk_cu": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/1b64b12b0829c66115817897fa98409fdd5275bd.png",
+            "image_alt": "Blue GHK-Cu powder and a blue liquid droplet on polished glass",
+            "title": "GHK-Cu",
+            "subtitle": "Copper Tripeptide-1",
+            "description": "<p>We start with cosmetic-grade GHK-Cu crystals. This copper peptide gives the serum its deep blue color.</p>"
+          }
+        },
+        "pal_150": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/26de80b536f268fff460af58bb6131a287bc07f6.png",
+            "image_alt": "Blue and silver PAL-150 molecular structures",
+            "title": "PAL-150",
+            "subtitle": "Dual peptide complex",
+            "description": "<p>We pair Palmitoyl Tripeptide-1 with Palmitoyl Tetrapeptide-7 in a base of sodium hyaluronate.</p>"
+          }
+        }
       },
-      "block_order": ["ghk_cu","pal_150"],
-      "settings": {"width":"contained","content_width":1200,"background":"#f5faff","text_color":"#28445f","heading_color":"#0b2340","accent_color":"#006f99","secondary_color":"#58718b","padding_top":48,"padding_bottom":44,"title_size":48,"body_size":16,"eyebrow_size":13,"subtitle_size":15,"eyebrow":"INSIDE THE FORMULA","heading":"Three signature peptides.","accent_word":"One serum.","description":"We’ll share the key ingredient concentrations at launch."}
+      "block_order": [
+        "ghk_cu",
+        "pal_150"
+      ],
+      "settings": {
+        "width": "contained",
+        "content_width": 1200,
+        "background": "#f5faff",
+        "text_color": "#28445f",
+        "heading_color": "#0b2340",
+        "accent_color": "#006f99",
+        "secondary_color": "#58718b",
+        "padding_top": 48,
+        "padding_bottom": 44,
+        "title_size": 48,
+        "body_size": 16,
+        "eyebrow_size": 13,
+        "subtitle_size": 15,
+        "eyebrow": "INSIDE THE FORMULA",
+        "heading": "Three signature peptides.",
+        "accent_word": "One serum.",
+        "description": "We’ll share the key ingredient concentrations at launch."
+      }
     },
     "supporting_ingredients": {
       "type": "supporting-ingredients",
       "blocks": {
-        "niacinamide": {"type":"ingredient","settings":{"image":"shopify://shop_images/000576bd1d302b2f93ac64230ae60b5cf2cc62c3.png","image_alt":"White niacinamide powder and clear droplets on glass","title":"Niacinamide","subtitle":"Vitamin B3","description":"<p>We chose niacinamide to support the skin’s moisture barrier.</p>"}},
-        "sodium_hyaluronate": {"type":"ingredient","settings":{"image":"shopify://shop_images/c407ffd99085a7aa715f09db25c242aa40fe720e.png","image_alt":"Clear sodium hyaluronate gel","title":"Sodium Hyaluronate","subtitle":"A form of hyaluronic acid","description":"<p>It binds water to help skin retain moisture and forms the hydrating base for all three signature peptides.</p>"}},
-        "pdrn": {"type":"ingredient","settings":{"image":"shopify://shop_images/5df92d33d35abe4ad42ee78e93c6f8ba1bba0adc.png","image_alt":"Pink PDRN+ droplet with a DNA helix","title":"Salmon PDRN+","subtitle":"Wildtype Marine Cellular Complex™ (PDRN+)","description":"<p>This complex contains PDRN and naturally occurring peptides from cultured salmon cells.</p>"}}
+        "niacinamide": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/000576bd1d302b2f93ac64230ae60b5cf2cc62c3.png",
+            "image_alt": "White niacinamide powder and clear droplets on glass",
+            "title": "Niacinamide",
+            "subtitle": "Vitamin B3",
+            "description": "<p>We chose niacinamide to support the skin’s moisture barrier.</p>"
+          }
+        },
+        "sodium_hyaluronate": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/c407ffd99085a7aa715f09db25c242aa40fe720e.png",
+            "image_alt": "Clear sodium hyaluronate gel",
+            "title": "Sodium Hyaluronate",
+            "subtitle": "A form of hyaluronic acid",
+            "description": "<p>It binds water to help skin retain moisture and forms the hydrating base for all three signature peptides.</p>"
+          }
+        },
+        "pdrn": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/5df92d33d35abe4ad42ee78e93c6f8ba1bba0adc.png",
+            "image_alt": "Pink PDRN+ droplet with a DNA helix",
+            "title": "Salmon PDRN+",
+            "subtitle": "Wildtype Marine Cellular Complex™ (PDRN+)",
+            "description": "<p>This complex contains PDRN and naturally occurring peptides from cultured salmon cells.</p>"
+          }
+        }
       },
-      "block_order": ["niacinamide","sodium_hyaluronate","pdrn"],
-      "settings": {"width":"contained","content_width":1200,"background":"#f5faff","text_color":"#28445f","heading_color":"#0b2340","accent_color":"#006f99","secondary_color":"#58718b","padding_top":40,"padding_bottom":40,"title_size":38,"body_size":16,"eyebrow_size":12,"subtitle_size":14,"eyebrow":"","heading":""}
+      "block_order": [
+        "niacinamide",
+        "sodium_hyaluronate",
+        "pdrn"
+      ],
+      "settings": {
+        "width": "contained",
+        "content_width": 1200,
+        "background": "#f5faff",
+        "text_color": "#28445f",
+        "heading_color": "#0b2340",
+        "accent_color": "#006f99",
+        "secondary_color": "#58718b",
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "title_size": 38,
+        "body_size": 16,
+        "eyebrow_size": 12,
+        "subtitle_size": 14,
+        "eyebrow": "",
+        "heading": ""
+      }
     },
     "additional_ingredients": {
       "type": "additional-ingredients",
       "blocks": {
-        "purified_water": {"type":"ingredient","settings":{"image":"shopify://shop_images/57936f2b7d9c431938f71e9c3dd0b71d6563374e.png","image_alt":"A purified water drop above a reflective glass surface","title":"Purified Water","subtitle":"","description":"<p>Dissolves the water-soluble ingredients.</p>"}},
-        "glycerin": {"type":"ingredient","settings":{"image":"shopify://shop_images/8a7d5762cf04eab8f32d1ff2f0b08c0674814671.png","image_alt":"Clear glycerin flowing onto polished glass","title":"Glycerin","subtitle":"","description":"<p>Helps attract and hold moisture.</p>"}},
-        "phenoxyethanol": {"type":"ingredient","settings":{"image":"shopify://shop_images/d85b1aa8a5356236c7cb53c627becd8f4446db4c.png","image_alt":"A clear phenoxyethanol droplet falling from a pipette","title":"Phenoxyethanol","subtitle":"","description":"<p>Helps protect the formula from microbial growth.</p>"}}
+        "purified_water": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/57936f2b7d9c431938f71e9c3dd0b71d6563374e.png",
+            "image_alt": "A purified water drop above a reflective glass surface",
+            "title": "Purified Water",
+            "subtitle": "",
+            "description": "<p>Dissolves the water-soluble ingredients.</p>"
+          }
+        },
+        "glycerin": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/8a7d5762cf04eab8f32d1ff2f0b08c0674814671.png",
+            "image_alt": "Clear glycerin flowing onto polished glass",
+            "title": "Glycerin",
+            "subtitle": "",
+            "description": "<p>Helps attract and hold moisture.</p>"
+          }
+        },
+        "phenoxyethanol": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/d85b1aa8a5356236c7cb53c627becd8f4446db4c.png",
+            "image_alt": "A clear phenoxyethanol droplet falling from a pipette",
+            "title": "Phenoxyethanol",
+            "subtitle": "",
+            "description": "<p>Helps protect the formula from microbial growth.</p>"
+          }
+        }
       },
-      "block_order": ["purified_water","glycerin","phenoxyethanol"],
-      "settings": {"width":"contained","content_width":1200,"background":"#f5faff","text_color":"#28445f","heading_color":"#0b2340","accent_color":"#006f99","secondary_color":"#58718b","padding_top":36,"padding_bottom":36,"title_size":32,"body_size":15,"eyebrow_size":11,"subtitle_size":14,"eyebrow":"","heading":"What else is in the bottle?"}
+      "block_order": [
+        "purified_water",
+        "glycerin",
+        "phenoxyethanol"
+      ],
+      "settings": {
+        "width": "contained",
+        "content_width": 1200,
+        "background": "#f5faff",
+        "text_color": "#28445f",
+        "heading_color": "#0b2340",
+        "accent_color": "#006f99",
+        "secondary_color": "#58718b",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "title_size": 32,
+        "body_size": 15,
+        "eyebrow_size": 11,
+        "subtitle_size": 14,
+        "eyebrow": "",
+        "heading": "What else is in the bottle?"
+      }
     },
     "ingredient_list": {
       "type": "ingredient-list",
-      "settings": {"width":"contained","content_width":1200,"background":"#eaf5fb","text_color":"#28445f","heading_color":"#0b2340","accent_color":"#006f99","secondary_color":"#58718b","padding_top":32,"padding_bottom":36,"title_size":28,"body_size":15,"eyebrow_size":11,"subtitle_size":14,"eyebrow":"","heading":"Ingredient list","ingredients":"Purified Water, Glycerin, Niacinamide, Copper Tripeptide-1, Sodium Hyaluronate, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Salmon Mesenchymal Cell Conditioned Media, Phenoxyethanol.","link_label":"Back to VIP signup"}
+      "settings": {
+        "width": "contained",
+        "content_width": 1200,
+        "background": "#eaf5fb",
+        "text_color": "#28445f",
+        "heading_color": "#0b2340",
+        "accent_color": "#006f99",
+        "secondary_color": "#58718b",
+        "padding_top": 32,
+        "padding_bottom": 36,
+        "title_size": 28,
+        "body_size": 15,
+        "eyebrow_size": 11,
+        "subtitle_size": 14,
+        "eyebrow": "",
+        "heading": "Ingredient list",
+        "ingredients": "Purified Water, Glycerin, Niacinamide, Copper Tripeptide-1, Sodium Hyaluronate, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Salmon Mesenchymal Cell Conditioned Media, Phenoxyethanol.",
+        "link_label": "Back to VIP signup"
+      }
     }
   },
-  "order": ["vip_signup","signature_peptides","supporting_ingredients","additional_ingredients","ingredient_list"]
+  "order": [
+    "vip_signup",
+    "signature_peptides",
+    "supporting_ingredients",
+    "additional_ingredients",
+    "ingredient_list"
+  ]
 }
