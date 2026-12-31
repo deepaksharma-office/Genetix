@@ -1,0 +1,59 @@
+{% comment %}
+  Section contract.
+  Introduces the VIP list and collects email signups through Shopify's customer form.
+  @example
+  <!-- Place below the store's existing hero section. -->
+{% endcomment %}
+{{ 'vip-signup.css' | asset_url | stylesheet_tag }}
+<section id="vip-signup" class="vip-section vip-signup" style="--vip-bg:{{ section.settings.background }};--vip-text:{{ section.settings.text_color }};--vip-heading:{{ section.settings.heading_color }};--vip-accent:{{ section.settings.accent_color }};--vip-secondary:{{ section.settings.secondary_color }};--vip-width:{{ section.settings.content_width }}px;--vip-pt:{{ section.settings.padding_top }}px;--vip-pb:{{ section.settings.padding_bottom }}px;--vip-title:{{ section.settings.title_size }}px;--vip-body:{{ section.settings.body_size }}px;--vip-eyebrow:{{ section.settings.eyebrow_size }}px;--vip-subtitle:{{ section.settings.subtitle_size }}px;" aria-labelledby="vip-signup-title">
+  <div class="vip-section__inner vip-signup__inner{% if section.settings.width == 'full' %} vip-section__inner--wide{% endif %}">
+    <div class="vip-signup__copy">
+      {% if section.settings.eyebrow != blank %}<p class="vip-section__eyebrow">{{ section.settings.eyebrow | escape }}</p>{% endif %}
+      <h2 id="vip-signup-title">{{ section.settings.heading | escape }}</h2>
+      {% if section.settings.description != blank %}<div class="vip-section__description">{{ section.settings.description }}</div>{% endif %}
+      {% if section.settings.formula_label != blank %}<a class="vip-section__text-link" href="#signature-peptides">{{ section.settings.formula_label | escape }} <span aria-hidden="true">↓</span></a>{% endif %}
+    </div>
+    <div class="vip-signup__form-wrap">
+      {% if section.settings.invitation != blank %}<p class="vip-signup__invitation">{{ section.settings.invitation | escape }}</p>{% endif %}
+      {% form 'customer', class: 'vip-signup__form' %}
+        <input type="hidden" name="contact[tags]" value="newsletter, vip">
+        <label class="visually-hidden" for="VipEmail-{{ section.id }}">{{ section.settings.email_label | escape }}</label>
+        <input id="VipEmail-{{ section.id }}" type="email" name="contact[email]" value="{{ form.email }}" placeholder="{{ section.settings.email_placeholder | escape }}" autocomplete="email" autocapitalize="off" spellcheck="false" required {% if form.errors %}aria-invalid="true" aria-describedby="VipMessage-{{ section.id }}"{% endif %}>
+        <button type="submit">{{ section.settings.button_label | escape }} <span aria-hidden="true">→</span></button>
+        {% if section.settings.fine_print != blank %}<p class="vip-signup__fine-print">{{ section.settings.fine_print | escape }}</p>{% endif %}
+        {% if form.posted_successfully? %}<p id="VipMessage-{{ section.id }}" class="vip-signup__message" role="status">{{ section.settings.success_message | escape }}</p>{% elsif form.errors %}<div id="VipMessage-{{ section.id }}" class="vip-signup__message" role="alert">{{ form.errors | default_errors }}</div>{% endif %}
+      {% endform %}
+    </div>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "VIP signup",
+  "settings": [
+    {"type":"select","id":"width","label":"Section width","options":[{"value":"contained","label":"Contained"},{"value":"full","label":"Full width"}],"default":"contained"},
+    {"type":"range","id":"content_width","label":"Content max width","min":800,"max":1600,"step":20,"unit":"px","default":1200},
+    {"type":"color","id":"background","label":"Background","default":"#ffffff"},
+    {"type":"color","id":"text_color","label":"Text color","default":"#28445f"},
+    {"type":"color","id":"heading_color","label":"Heading color","default":"#0b2340"},
+    {"type":"color","id":"accent_color","label":"Accent color","default":"#006f99"},
+    {"type":"color","id":"secondary_color","label":"Secondary text color","default":"#58718b"},
+    {"type":"range","id":"padding_top","label":"Top padding","min":0,"max":160,"step":4,"unit":"px","default":40},
+    {"type":"range","id":"padding_bottom","label":"Bottom padding","min":0,"max":160,"step":4,"unit":"px","default":48},
+    {"type":"range","id":"title_size","label":"Heading size","min":30,"max":72,"step":2,"unit":"px","default":60},
+    {"type":"range","id":"body_size","label":"Body size","min":12,"max":24,"step":1,"unit":"px","default":18},
+    {"type":"range","id":"eyebrow_size","label":"Eyebrow size","min":9,"max":18,"step":1,"unit":"px","default":13},
+    {"type":"range","id":"subtitle_size","label":"Subtitle size","min":12,"max":28,"step":1,"unit":"px","default":18},
+    {"type":"text","id":"eyebrow","label":"Eyebrow","default":"THE FUTURE OF SKIN LONGEVITY IS COMING."},
+    {"type":"text","id":"heading","label":"Heading","default":"Get VIP Updates"},
+    {"type":"richtext","id":"description","label":"Description","default":"<p>Subscribe for updates on our fragrance-free skin and scalp serum and its signature peptide formula.</p>"},
+    {"type":"text","id":"formula_label","label":"Formula link label","default":"Explore the formula"},
+    {"type":"text","id":"invitation","label":"Signup invitation","default":"Subscribe to our VIP list and receive an email from us soon with exclusive updates."},
+    {"type":"text","id":"email_label","label":"Email field label","default":"Email address"},
+    {"type":"text","id":"email_placeholder","label":"Email placeholder","default":"Email address"},
+    {"type":"text","id":"button_label","label":"Button label","default":"Join the VIP List"},
+    {"type":"text","id":"fine_print","label":"Fine print","default":"You can unsubscribe at any time."},
+    {"type":"text","id":"success_message","label":"Success message","default":"Thanks for joining. You’ll receive a VIP email from us soon."}
+  ],
+  "presets":[{"name":"VIP signup"}]
+}
+{% endschema %}

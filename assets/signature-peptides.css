@@ -1,0 +1,14 @@
+.vip-signature{border-bottom:1px solid #d8e7f0;background:var(--vip-bg,#f5faff)}
+.vip-signature__header{max-width:900px;margin:0 auto 34px;text-align:center}
+.vip-signature__header .vip-section__eyebrow{margin-bottom:8px}
+.vip-signature__header h2{font-size:var(--vip-title,48px)}
+.vip-signature__header h2 em{color:var(--vip-accent,#006f99);font-weight:400}
+.vip-signature__intro{margin:12px 0 0;color:var(--vip-secondary,#58718b);font-size:var(--vip-body,16px)}
+.vip-signature__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,72px)}
+.vip-signature__item{display:grid;grid-template-columns:minmax(130px,205px) minmax(0,1fr);align-items:center;gap:22px;min-width:0;padding:6px 0 28px}
+.vip-signature__image{display:block;width:100%;aspect-ratio:1;border-radius:50%;object-fit:cover}
+.vip-signature__item h3{font-size:clamp(25px,1.9em,36px)}
+.vip-signature__subtitle{margin:5px 0 8px;color:var(--vip-accent,#006f99);font-size:var(--vip-subtitle,15px);font-weight:700}
+.vip-signature__description{font-size:var(--vip-body,16px);line-height:1.5}.vip-signature__description p{margin:0}
+@media(max-width:900px){.vip-signature__grid{gap:28px}.vip-signature__item{grid-template-columns:minmax(110px,155px) minmax(0,1fr);gap:16px}}
+@media(max-width:650px){.vip-signature__header{margin-bottom:26px}.vip-signature__header h2{font-size:clamp(30px,8vw,var(--vip-title,42px))}.vip-signature__grid{grid-template-columns:1fr;gap:8px}.vip-signature__item{grid-template-columns:minmax(110px,36%) minmax(0,1fr);padding-bottom:18px;border-bottom:1px solid #d8e7f0}.vip-signature__item:last-child{border-bottom:0}.vip-signature__item h3{font-size:28px}}

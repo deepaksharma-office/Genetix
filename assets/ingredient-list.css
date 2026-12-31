@@ -1,0 +1,9 @@
+.vip-ingredient-list{text-align:center;background:var(--vip-bg,#eaf5fb)}
+.vip-ingredient-list h2{font-size:var(--vip-title,28px)}
+.vip-ingredient-list__eyebrow{margin-bottom:8px}
+.vip-ingredient-list__copy{max-width:760px;margin:10px auto 26px;color:var(--vip-secondary,#58718b);font-size:var(--vip-body,15px);line-height:1.55}
+.vip-ingredient-list__link{display:inline-flex;align-items:center;gap:10px;color:var(--vip-accent,#006f99);font-size:15px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.vip-ingredient-list__link:focus-visible{outline:2px solid var(--vip-accent,#006f99);outline-offset:4px}
+:root:has(.vip-ingredient-list){scroll-behavior:smooth}
+@media(max-width:749px){.vip-ingredient-list h2{font-size:clamp(24px,7vw,var(--vip-title,28px))}.vip-ingredient-list__copy{margin-bottom:22px}}
+@media(prefers-reduced-motion:reduce){:root:has(.vip-ingredient-list){scroll-behavior:auto}}

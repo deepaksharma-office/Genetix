@@ -1,0 +1,11 @@
+.vip-additional{border-block:1px solid #d8e7f0;background:var(--vip-bg,#f5faff)}
+.vip-additional__heading{margin:0 0 24px;text-align:center;font-size:var(--vip-title,32px)}
+.vip-additional__eyebrow,.vip-ingredient-list__eyebrow,.vip-supporting__eyebrow{margin-bottom:8px;text-align:center}
+.vip-additional__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.vip-additional__item{display:grid;grid-template-columns:86px minmax(0,1fr);align-items:center;gap:14px;min-width:0}
+.vip-additional__image{display:block;width:86px;aspect-ratio:1;border-radius:50%;object-fit:cover}
+.vip-additional__item h3{font-size:clamp(18px,1.5vw,23px)}
+.vip-additional__subtitle{margin:2px 0 4px;color:var(--vip-accent,#006f99);font-size:var(--vip-subtitle,14px);font-weight:700}
+.vip-additional__description{margin-top:4px;font-size:var(--vip-body,15px);line-height:1.5}.vip-additional__description p{margin:0}
+@media(max-width:800px){.vip-additional__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+@media(max-width:560px){.vip-additional__heading{font-size:clamp(26px,7vw,var(--vip-title,32px))}.vip-additional__grid{grid-template-columns:1fr}.vip-additional__item{grid-template-columns:72px minmax(0,1fr)}.vip-additional__image{width:72px}}
